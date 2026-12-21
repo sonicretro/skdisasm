@@ -5636,11 +5636,11 @@ loc_4140:
 		bsr.w	Nem_Decomp
 		move.l	#Obj_TitleBanner,(Player_1).w
 		move.l	#Obj_TitleSelection,(Player_2).w
-		move.l	#Obj_TitleCopyright,(Dynamic_object_RAM).w
-		move.l	#Obj_TitleSonicFinger,(Dynamic_object_RAM+object_size).w
-		move.l	#Obj_TitleSonicWink,(Dynamic_object_RAM+(object_size*2)).w
-		move.l	#Obj_TitleTailsPlane,(Dynamic_object_RAM+(object_size*3)).w
-		move.l	#Obj_TitleANDKnuckles,(Dynamic_object_RAM+(object_size*4)).w		; Load all applicable title objects
+		move.l	#Obj_TitleCopyright,(Reserved_object_4).w
+		move.l	#Obj_TitleSonicFinger,(Reserved_object_4+object_size).w
+		move.l	#Obj_TitleSonicWink,(Reserved_object_4+(object_size*2)).w
+		move.l	#Obj_TitleTailsPlane,(Reserved_object_4+(object_size*3)).w
+		move.l	#Obj_TitleANDKnuckles,(Reserved_object_4+(object_size*4)).w		; Load all applicable title objects
 		move.b	#0,(Title_anim_delay).w
 
 loc_41D4:
@@ -6544,7 +6544,7 @@ loc_52C4:
 		move.b	(Ctrl_1_pressed).w,d0
 		andi.b	#button_start_mask,d0
 		bne.w	loc_52F0			; If start is pressed, branch
-		tst.l	(Dynamic_object_RAM).w		; test if banner object has been created
+		tst.l	(Reserved_object_4).w		; test if banner object has been created
 		beq.s	loc_52A6			; If not, continue with the above
 		bra.w	loc_537C
 ; ---------------------------------------------------------------------------
@@ -6552,7 +6552,7 @@ loc_52C4:
 loc_52F0:
 		tst.w	(Palette_fade_timer).w
 		bne.s	loc_52A6			; If palette fade hasn't completed, go back
-		lea	(Dynamic_object_RAM+object_size).w,a0
+		lea	(Reserved_object_4+object_size).w,a0
 		bsr.w	Obj_SKTitle_HandAnim	; Initialize Hand animation object
 		move.l	#Obj_SKTitle_DeathEggShake,(Player_2).w	; Change Death Egg object to second phase
 		move.w	#$140,(Player_2+objoff_2E).l
@@ -6600,7 +6600,7 @@ loc_539A:
 		bsr.w	SKTitle_DeformBG
 		jsr	(Process_Kos_Module_Queue).l
 		bsr.w	S3_Level_Select_Code	; This routine is dummied out
-		tst.l	(Dynamic_object_RAM+(object_size*2)).w
+		tst.l	(Reserved_object_4+(object_size*2)).w
 		beq.s	loc_537C			; If menu object isn't loaded, branch
 		tst.w	(Demo_timer).w
 		beq.w	loc_546C			; If timer has run out, branch forward
@@ -6848,8 +6848,8 @@ Obj_SKTitle_SonicFallFinish:
 		lea	(ArtKosM_SKTitle_Menu).l,a1
 		move.w	#tiles_to_bytes(ArtTile_SKTitle_Menu),d2
 		jsr	(Queue_Kos_Module).l					; Set up the banner and menu graphics to replace the landing graphics
-		move.l	#Obj_SKTitle_Banner,(Dynamic_object_RAM).w
-		move.b	#30,(Dynamic_object_RAM+anim_frame_timer).w					; $24 of object set to 30
+		move.l	#Obj_SKTitle_Banner,(Reserved_object_4).w
+		move.b	#30,(Reserved_object_4+anim_frame_timer).w					; $24 of object set to 30
 		move.l	#Obj_SKTitle_SonicFallEnd,(a0)		; Disable object
 
 Obj_SKTitle_SonicFallEnd:
@@ -6975,10 +6975,10 @@ Obj_SKTitle_BannerMain:
 		cmpi.w	#-$5B,y_vel(a0)
 		bne.s	loc_5946	; Branch if the velocity isn't small enough
 		move.l	#Obj_SKTitle_BannerDisplay,(a0)
-		move.l	#Obj_SKTitle_Icon,(Dynamic_object_RAM+(object_size*2)).w
-		move.l	#Obj_SKTitle_Icon2,(Dynamic_object_RAM+(object_size*3)).w
-		move.l	#Obj_SKTitle_TM,(Dynamic_object_RAM+(object_size*4)).w
-		move.l	#Obj_SKTitle_Copyright,(Dynamic_object_RAM+(object_size*5)).w		; Set up menu items and the like
+		move.l	#Obj_SKTitle_Icon,(Reserved_object_4+(object_size*2)).w
+		move.l	#Obj_SKTitle_Icon2,(Reserved_object_4+(object_size*3)).w
+		move.l	#Obj_SKTitle_TM,(Reserved_object_4+(object_size*4)).w
+		move.l	#Obj_SKTitle_Copyright,(Reserved_object_4+(object_size*5)).w		; Set up menu items and the like
 		bra.s	loc_595E
 ; ---------------------------------------------------------------------------
 
@@ -7454,7 +7454,7 @@ loc_5E0E:
 loc_5E3E:
 		move.l	(a0)+,(a2)+				; Load the knuckles palette into the final line
 		dbf	d0,loc_5E3E
-		move.l	#Obj_SKTitle_HandAnim,(Dynamic_object_RAM+object_size).w	; Start hand animations
+		move.l	#Obj_SKTitle_HandAnim,(Reserved_object_4+object_size).w	; Start hand animations
 		moveq	#0,d2
 		bra.w	loc_5DC2				; Then do normal deformation
 ; ---------------------------------------------------------------------------
@@ -7764,7 +7764,7 @@ loc_62B6:
 		beq.s	loc_62FE
 		tst.b	(Act3_flag).w
 		bne.s	loc_62FE
-		move.l	#Obj_TitleCard,(Dynamic_object_RAM+(object_size*5)).w
+		move.l	#Obj_TitleCard,(Reserved_object_4+(object_size*5)).w
 
 loc_62CC:
 		move.b	#VInt_ID_C,(V_int_routine).w
@@ -7774,7 +7774,7 @@ loc_62CC:
 		jsr	(Render_Sprites).l
 		bsr.w	Process_Nem_Queue_Init
 		jsr	(Process_Kos_Module_Queue).l
-		tst.w	(Dynamic_object_RAM+(object_size*5)+objoff_48).w
+		tst.w	(Reserved_object_4+(object_size*5)+objoff_48).w
 		bne.s	loc_62CC
 		tst.l	(Nem_decomp_queue).w
 		bne.s	loc_62CC
@@ -7815,13 +7815,13 @@ loc_6310:
 
 loc_638E:
 		move.l	#Obj_HCZWaveSplash,(Wave_Splash).w
-		move.l	#Obj_HCZWaterSplash,(Dynamic_object_RAM+(object_size*2)).w
-		move.b	#1,(Dynamic_object_RAM+(object_size*2)+subtype).w
+		move.l	#Obj_HCZWaterSplash,(Reserved_object_4+(object_size*2)).w
+		move.b	#1,(Reserved_object_4+(object_size*2)+subtype).w
 
 loc_63A4:
 		cmpi.b	#7,(Current_zone).w
 		bne.s	loc_63B4
-		move.l	#Obj_MHZ_Pollen_Spawner,(Dynamic_object_RAM+object_size).w
+		move.l	#Obj_MHZ_Pollen_Spawner,(Reserved_object_4+object_size).w
 
 loc_63B4:
 		moveq	#0,d0
@@ -7907,7 +7907,7 @@ loc_64DC:
 		move.w	#$2030-1,(Palette_fade_info).w
 		jsr	(Pal_FillBlack).l
 		move.w	#$16,(Palette_fade_timer).w
-		move.w	#$16,(Dynamic_object_RAM+(object_size*5)+objoff_2E).w
+		move.w	#$16,(Reserved_object_4+(object_size*5)+objoff_2E).w
 		move.w	#(button_up_mask|button_down_mask|button_left_mask|button_right_mask|button_B_mask|button_C_mask|button_A_mask)<<8,(Ctrl_1).w
 		move.w	#(button_up_mask|button_down_mask|button_left_mask|button_right_mask|button_B_mask|button_C_mask|button_A_mask)<<8,(Ctrl_2).w
 		andi.b	#$7F,(Last_star_post_hit).w
@@ -8154,7 +8154,7 @@ SpawnLevelMainSprites:
 		bne.s	loc_6834
 		cmpi.w	#2,(Player_mode).w
 		bhs.s	locret_6832
-		move.l	#Obj_AIZPlaneIntro,(Dynamic_object_RAM+(object_size*2)).w
+		move.l	#Obj_AIZPlaneIntro,(Reserved_object_4+(object_size*2)).w
 		clr.b	(Level_started_flag).w
 
 locret_6832:
@@ -8240,17 +8240,17 @@ loc_690A:
 		cmpi.w	#2,(Player_mode).w
 		blo.s	loc_6926
 		bne.s	loc_692E
-		move.l	#Obj_LevelIntroICZ1Tails,(Dynamic_object_RAM+(object_size*2)).w
+		move.l	#Obj_LevelIntroICZ1Tails,(Reserved_object_4+(object_size*2)).w
 		bra.s	loc_692E
 ; ---------------------------------------------------------------------------
 
 loc_6926:
-		move.l	#Obj_LevelIntroICZ1,(Dynamic_object_RAM+(object_size*2)).w
+		move.l	#Obj_LevelIntroICZ1,(Reserved_object_4+(object_size*2)).w
 
 loc_692E:
 		cmpi.w	#$600,(Current_zone_and_act).w
 		bne.s	loc_693E
-		move.l	#Obj_LevelIntro_PlayerLaunchFromGround,(Dynamic_object_RAM+(object_size*2)).w
+		move.l	#Obj_LevelIntro_PlayerLaunchFromGround,(Reserved_object_4+(object_size*2)).w
 
 loc_693E:
 		cmpi.w	#$700,(Current_zone_and_act).w
@@ -8263,7 +8263,7 @@ loc_693E:
 loc_695A:
 		cmpi.w	#$800,(Current_zone_and_act).w
 		bne.s	loc_6986
-		move.l	#Obj_LevelIntro_PlayerFallIntoGround,(Dynamic_object_RAM+(object_size*2)).w
+		move.l	#Obj_LevelIntro_PlayerFallIntoGround,(Reserved_object_4+(object_size*2)).w
 		move.b	#2,anim(a1)
 		bset	#Status_InAir,status(a1)
 		tst.l	(a2)
@@ -8286,7 +8286,7 @@ loc_69A6:
 		bne.s	locret_69B6
 
 loc_69AE:
-		move.l	#Obj_LevelIntro_PlayerRun,(Dynamic_object_RAM+(object_size*2)).w
+		move.l	#Obj_LevelIntro_PlayerRun,(Reserved_object_4+(object_size*2)).w
 
 locret_69B6:
 		rts
@@ -8374,9 +8374,9 @@ SpawnLevelMainSprites_SpawnPlayers:
 loc_6A8A:
 		cmpi.w	#$1400,(Current_zone_and_act).w
 		bne.s	loc_6AB8
-		move.l	#Obj_PachinkoEnergyTrap,(Dynamic_object_RAM+(object_size*2)).w
-		move.w	#$78,(Dynamic_object_RAM+(object_size*2)+x_pos).w
-		move.w	#$F30,(Dynamic_object_RAM+(object_size*2)+y_pos).w
+		move.l	#Obj_PachinkoEnergyTrap,(Reserved_object_4+(object_size*2)).w
+		move.w	#$78,(Reserved_object_4+(object_size*2)+x_pos).w
+		move.w	#$F30,(Reserved_object_4+(object_size*2)+y_pos).w
 		move.w	(Saved_ring_count).w,(Ring_count).w
 		move.b	(Saved_extra_life_flags).w,(Extra_life_flags).w
 		move.b	#1,(Update_HUD_ring_count).w
@@ -10749,7 +10749,7 @@ loc_842C:
 
 loc_8454:
 		move.l	#Obj_SStage_8DF8,(Reserved_object_3).w
-		move.l	#Obj_SStage_8E40,(Dynamic_object_RAM).w
+		move.l	#Obj_SStage_8E40,(Reserved_object_4).w
 		jsr	(Process_Sprites).l
 		bsr.w	Animate_SSRings
 		bsr.w	Touch_SSSprites
@@ -13856,7 +13856,7 @@ loc_AD2C:
 		move.b	(P2_character).w,d0
 		mulu.w	#$55,d0
 		addi.b	#$40,d0
-		move.b	d0,(Dynamic_object_RAM+(object_size*4)+objoff_2E).w
+		move.b	d0,(Reserved_object_4+(object_size*4)+objoff_2E).w
 
 loc_AD8A:
 		jsr	(Init_SpriteTable).l
@@ -13865,7 +13865,7 @@ loc_AD8A:
 		jsr	sub_C0AE(pc)
 		jsr	(Process_Sprites).l
 		jsr	(Render_Sprites).l
-		lea	(Dynamic_object_RAM+(object_size*9)).w,a0
+		lea	(Reserved_object_4+(object_size*9)).w,a0
 		move.l	#loc_AF58,(a0)
 		move.l	#Map_CompetitionSelect,mappings(a0)
 		addi.w	#make_art_tile(ArtTile_Competition_LevSel,2,1),art_tile(a0)
@@ -13943,7 +13943,7 @@ loc_AE6E:
 loc_AE7E:
 		btst	#button_B,d2
 		beq.s	loc_AE8C
-		sf	(Dynamic_object_RAM+(object_size*4)+objoff_2F).w
+		sf	(Reserved_object_4+(object_size*4)+objoff_2F).w
 		st	(Events_bg+$11).w
 
 loc_AE8C:
@@ -14441,7 +14441,7 @@ loc_B406:
 		move.b	(P2_character).w,d0
 		mulu.w	#$55,d0
 		addi.b	#$40,d0
-		move.b	d0,(Dynamic_object_RAM+(object_size*4)+objoff_2E).w
+		move.b	d0,(Reserved_object_4+(object_size*4)+objoff_2E).w
 		jsr	(Init_SpriteTable).l
 		jsr	(Process_Sprites).l
 		jsr	(Render_Sprites).l
@@ -15497,9 +15497,9 @@ Copy_Listed_Data_To_VRAM:
 
 
 sub_C0AE:
-		lea	(Dynamic_object_RAM).w,a0
+		lea	(Reserved_object_4).w,a0
 		bsr.s	sub_C0B8
-		lea	(Dynamic_object_RAM+(object_size*5)).w,a0
+		lea	(Reserved_object_4+(object_size*5)).w,a0
 ; End of function sub_C0AE
 
 
@@ -16288,7 +16288,7 @@ loc_C8BE:
 		addi.w	#$1A,d7
 		lea	next_SaveSlot(a0),a0
 		dbf	d6,loc_C8B2
-		lea	(Dynamic_object_RAM+object_size).w,a3	; load the first save slot object
+		lea	(Reserved_object_4+object_size).w,a3	; load the first save slot object
 		move.w	#VRAM_Plane_A_Name_Table+$A20,d7
 		lea	(Saved_data).w,a0
 		moveq	#8-1,d3
@@ -16368,7 +16368,7 @@ DataSelect_Zone_Nums:
 
 loc_C97A:
 		lea	Map_DataSelect_Player_LivesContinues(pc),a2
-		lea	(Dynamic_object_RAM+object_size).w,a3
+		lea	(Reserved_object_4+object_size).w,a3
 		move.w	#VRAM_Plane_A_Name_Table+$1220,d7
 		lea	(Saved_data).w,a0
 		moveq	#8-1,d6
@@ -24627,9 +24627,9 @@ loc_12432:
 		bne.s	loc_12498
 		move.w	#0,$3E(a0)
 		move.l	#Obj_GameOver,(Reserved_object_3).w
-		move.l	#Obj_GameOver,(Dynamic_object_RAM).w
+		move.l	#Obj_GameOver,(Reserved_object_4).w
 		move.b	#0,(Reserved_object_3+mapping_frame).w
-		move.b	#1,(Dynamic_object_RAM+mapping_frame).w
+		move.b	#1,(Reserved_object_4+mapping_frame).w
 		move.w	a0,(Reserved_object_3+objoff_3E).w
 		clr.b	(Time_over_flag).w
 
@@ -24648,9 +24648,9 @@ loc_12498:
 		beq.s	locret_124C6
 		move.w	#0,$3E(a0)
 		move.l	#Obj_GameOver,(Reserved_object_3).w
-		move.l	#Obj_GameOver,(Dynamic_object_RAM).w
+		move.l	#Obj_GameOver,(Reserved_object_4).w
 		move.b	#2,(Reserved_object_3+mapping_frame).w
-		move.b	#3,(Dynamic_object_RAM+mapping_frame).w
+		move.b	#3,(Reserved_object_4+mapping_frame).w
 		move.w	a0,(Reserved_object_3+objoff_3E).w
 		bra.s	loc_12478
 ; ---------------------------------------------------------------------------
@@ -36037,12 +36037,12 @@ locret_1AB0C:
 
 ; ---------------------------------------------------------------------------
 
-loc_1AB0E:	; this is broken?
-		moveq	#((Dynamic_object_RAM+object_size)-Object_RAM)/object_size-1,d7
+loc_1AB0E:
+		moveq	#(Dynamic_object_RAM-Object_RAM)/object_size-1,d7
 		bsr.s	sub_1AAFC
-		moveq	#((Level_object_RAM+object_size)-(Dynamic_object_RAM+object_size))/object_size-1,d7
+		moveq	#(Level_object_RAM-Dynamic_object_RAM)/object_size-1,d7
 		bsr.s	sub_1AB1A
-		moveq	#(Object_RAM_end-(Level_object_RAM+object_size))/object_size-1,d7
+		moveq	#(Object_RAM_end-Level_object_RAM)/object_size-1,d7
 		bra.s	sub_1AAFC
 
 ; =============== S U B R O U T I N E =======================================
@@ -37944,14 +37944,14 @@ locret_1BAF0:
 
 ; Create_New_Sprite:
 AllocateObject:
-		lea	(Dynamic_object_RAM).w,a1
-		moveq	#((Dynamic_object_RAM_end-Dynamic_object_RAM)/object_size)-1,d0
+		lea	(Dynamic_object_RAM-object_size).w,a1
+		moveq	#(Dynamic_object_RAM_end-Dynamic_object_RAM)/object_size-1,d0
 		bra.s	AllocateObjectAfterCurrent.loop
 ; ---------------------------------------------------------------------------
 ; Create_New_Sprite3:
 AllocateObjectAfterCurrent:
 		movea.l	a0,a1
-		move.w	#Dynamic_object_RAM_end,d0
+		move.w	#Dynamic_object_RAM_end-object_size,d0
 		sub.w	a0,d0
 		lsr.w	#6,d0			; Divide by $40... even though SSTs are $4A bytes long in this game
 		move.b	.lookup(pc,d0.w),d0	; Use a look-up table to get the right loop counter
@@ -37981,8 +37981,8 @@ AllocateObjectAfterCurrent:
 ; ---------------------------------------------------------------------------
 
 Clear_SpriteRingMem:
-		lea	(Dynamic_object_RAM).w,a1
-		moveq	#((Dynamic_object_RAM_end-Dynamic_object_RAM)/object_size)-1,d1
+		lea	(Dynamic_object_RAM-object_size).w,a1
+		moveq	#(Dynamic_object_RAM_end-Dynamic_object_RAM)/object_size-1,d1
 
 loc_1BB84:
 		lea	next_object(a1),a1
@@ -63230,7 +63230,7 @@ loc_2E226:
 		jsr	(Init_SpriteTable).l
 		move.w	#$98,(_unkEF68).w
 		st	(HPZ_special_stage_completed).w
-		move.l	#Obj_SpecialStage_Results,(Dynamic_object_RAM+(object_size*29)).w
+		move.l	#Obj_SpecialStage_Results,(Reserved_object_4+(object_size*29)).w
 		move.w	(VDP_reg_1_command).w,d0
 		ori.b	#$40,d0
 		move.w	d0,(VDP_control_port).l
@@ -63505,15 +63505,15 @@ loc_2E586:
 		move.b	#$A,routine(a0)
 
 loc_2E58C:
-		lea	(Dynamic_object_RAM+(object_size*44)).w,a1
+		lea	(Reserved_object_4+(object_size*44)).w,a1
 		moveq	#4,d0
 
 loc_2E592:
 		move.l	#loc_2EC1E,(a1)
 		lea	next_object(a1),a1
 		dbf	d0,loc_2E592
-		move.w	#4,(Dynamic_object_RAM+(object_size*46)+objoff_2E).w
-		move.w	#4,(Dynamic_object_RAM+(object_size*48)+objoff_2E).w
+		move.w	#4,(Reserved_object_4+(object_size*46)+objoff_2E).w
+		move.w	#4,(Reserved_object_4+(object_size*48)+objoff_2E).w
 		move.w	#5,$30(a0)
 		addq.b	#2,routine(a0)
 		rts
@@ -63527,7 +63527,7 @@ loc_2E5B8:
 loc_2E5C0:
 		tst.w	$30(a0)
 		bne.s	locret_2E5DE
-		lea	(Dynamic_object_RAM+(object_size*44)).w,a1
+		lea	(Reserved_object_4+(object_size*44)).w,a1
 		lea	ObjDat2_2E918(pc),a2
 		moveq	#6-1,d1
 		jsr	sub_2E802(pc)
@@ -63553,7 +63553,7 @@ loc_2E5EC:
 loc_2E5F4:
 		tst.w	$30(a0)
 		bne.s	locret_2E614
-		lea	(Dynamic_object_RAM+(object_size*44)).w,a1
+		lea	(Reserved_object_4+(object_size*44)).w,a1
 		lea	ObjDat2_2E960(pc),a2
 		moveq	#3-1,d1
 		jsr	sub_2E802(pc)
@@ -63593,7 +63593,7 @@ loc_2E65A:
 
 loc_2E65C:
 		move.w	d0,$30(a0)
-		lea	(Dynamic_object_RAM+(object_size*30)).w,a1
+		lea	(Reserved_object_4+(object_size*30)).w,a1
 
 loc_2E664:
 		move.l	#loc_2EC1E,(a1)
@@ -63606,14 +63606,14 @@ loc_2E664:
 
 loc_2E67E:
 		add.w	d0,$30(a0)
-		lea	(Dynamic_object_RAM+(object_size*44)).w,a1
+		lea	(Reserved_object_4+(object_size*44)).w,a1
 
 loc_2E686:
 		move.l	#loc_2EC1E,(a1)
 		lea	next_object(a1),a1
 		dbf	d0,loc_2E686
 		addq.w	#2,$30(a0)
-		lea	(Dynamic_object_RAM+(object_size*30)).w,a1
+		lea	(Reserved_object_4+(object_size*30)).w,a1
 		move.w	#8,$2E(a1)
 		move.w	#12,next_object+$2E(a1)
 		move.w	#12,(next_object*2)+$2E(a1)
@@ -63626,7 +63626,7 @@ loc_2E686:
 loc_2E6C8:
 		clr.w	(next_object*2)+mainspr_childsprites(a1)
 		clr.w	(next_object*4)+mainspr_childsprites(a1)
-		lea	(Dynamic_object_RAM+(object_size*44)).w,a1
+		lea	(Reserved_object_4+(object_size*44)).w,a1
 		move.w	#4,(next_object*2)+$2E(a1)
 		cmpi.b	#7,(Super_emerald_count).w
 		blo.s	loc_2E6E8
@@ -63741,7 +63741,7 @@ loc_2E7DA:
 ; ---------------------------------------------------------------------------
 
 loc_2E7E6:
-		lea	(Dynamic_object_RAM+(object_size*61)).w,a1
+		lea	(Reserved_object_4+(object_size*61)).w,a1
 		lea	ObjDat2_2E984(pc),a2
 		moveq	#7-1,d1
 		jsr	sub_2E802(pc)
@@ -74299,7 +74299,7 @@ sub_36FAA:
 		bne.s	locret_36FD8
 		lea	(byte_36FDA).l,a4
 		adda.w	d0,a4
-		lea	(Dynamic_object_RAM).w,a1
+		lea	(Dynamic_object_RAM-object_size).w,a1
 		moveq	#(Dynamic_object_RAM_end-Dynamic_object_RAM)/object_size-1,d0
 
 loc_36FBE:
@@ -100654,21 +100654,21 @@ loc_4CEC8:
 
 loc_4CEF8:
 		move.l	#loc_4CF82,(a0)
-		move.l	#Obj_SpheresTitle_4D03E,(Dynamic_object_RAM+(object_size*3)).w
-		move.w	#$C0,(Dynamic_object_RAM+(object_size*3)+y_pos).w
+		move.l	#Obj_SpheresTitle_4D03E,(Reserved_object_4+(object_size*3)).w
+		move.w	#$C0,(Reserved_object_4+(object_size*3)+y_pos).w
 		move.b	#1,(Blue_spheres_menu_flag).w
 		move.b	#0,(Blue_spheres_option).w
-		move.l	#Obj_SpheresTitle_4D64E,(Dynamic_object_RAM+(object_size*43)).w
-		move.l	#Obj_SpheresTitle_4D64E,(Dynamic_object_RAM+(object_size*44)).w
-		bset	#0,(Dynamic_object_RAM+(object_size*44)+render_flags).w
+		move.l	#Obj_SpheresTitle_4D64E,(Reserved_object_4+(object_size*43)).w
+		move.l	#Obj_SpheresTitle_4D64E,(Reserved_object_4+(object_size*44)).w
+		bset	#0,(Reserved_object_4+(object_size*44)+render_flags).w
 		tst.b	(Blue_spheres_mode).w
 		beq.s	loc_4CF66
-		move.w	#$B0,(Dynamic_object_RAM+(object_size*3)+y_pos).w
-		move.l	#Obj_SpheresTitle_4D2F4,(Dynamic_object_RAM+(object_size*15)).w
-		move.w	#$144,(Dynamic_object_RAM+(object_size*15)+y_pos).w
-		move.l	#Obj_SpheresTitle_4D302,(Dynamic_object_RAM+(object_size*28)).w
-		move.w	#$144,(Dynamic_object_RAM+(object_size*28)+y_pos).w
-		move.l	#Obj_SpheresTitle_4D610,(Dynamic_object_RAM+(object_size*42)).w
+		move.w	#$B0,(Reserved_object_4+(object_size*3)+y_pos).w
+		move.l	#Obj_SpheresTitle_4D2F4,(Reserved_object_4+(object_size*15)).w
+		move.w	#$144,(Reserved_object_4+(object_size*15)+y_pos).w
+		move.l	#Obj_SpheresTitle_4D302,(Reserved_object_4+(object_size*28)).w
+		move.w	#$144,(Reserved_object_4+(object_size*28)+y_pos).w
+		move.l	#Obj_SpheresTitle_4D610,(Reserved_object_4+(object_size*42)).w
 		move.b	#1,(Blue_spheres_option).w
 		rts
 ; ---------------------------------------------------------------------------
@@ -100678,8 +100678,8 @@ loc_4CF66:
 		bne.s	locret_4CF80
 		tst.w	(Special_stage_rings_left).w
 		bne.s	locret_4CF80
-		move.l	#Obj_SpheresTitle_4D302,(Dynamic_object_RAM+(object_size*28)).w
-		move.w	#$144,(Dynamic_object_RAM+(object_size*28)+y_pos).w
+		move.l	#Obj_SpheresTitle_4D302,(Reserved_object_4+(object_size*28)).w
+		move.w	#$144,(Reserved_object_4+(object_size*28)+y_pos).w
 
 locret_4CF80:
 		rts
@@ -101658,9 +101658,9 @@ loc_4DA96:
 		move.b	#1,(Blue_spheres_option).w
 		move.l	#Obj_SphereResults_4DEF8,(Player_1).w
 		move.l	#Obj_SphereResults_4DF86,(Player_2).w
-		move.l	#Obj_SpheresTitle_4D03E,(Dynamic_object_RAM+(object_size*3)).w
-		move.w	#$90,(Dynamic_object_RAM+(object_size*3)+y_pos).w
-		move.l	#Obj_Sphere_Results_4E012,(Dynamic_object_RAM+(object_size*26)).w
+		move.l	#Obj_SpheresTitle_4D03E,(Reserved_object_4+(object_size*3)).w
+		move.w	#$90,(Reserved_object_4+(object_size*3)+y_pos).w
+		move.l	#Obj_Sphere_Results_4E012,(Reserved_object_4+(object_size*26)).w
 		jsr	(Process_Sprites).l
 		jsr	(Render_Sprites).l
 		moveq	#signextendB(mus_GotThroughAct),d0
@@ -101769,7 +101769,7 @@ loc_4DC7E:
 		bsr.w	sub_4DEA2
 		move.l	#Obj_SpheresTitle_4D03E,(Player_2).w
 		move.w	#$C0,(Player_2+y_pos).w
-		move.l	#Obj_SphereResults_4E0A4,(Dynamic_object_RAM+(object_size*10)).w
+		move.l	#Obj_SphereResults_4E0A4,(Reserved_object_4+(object_size*10)).w
 		jsr	(Process_Sprites).l
 		jsr	(Render_Sprites).l
 		clr.b	(Super_Sonic_Knux_flag).w
@@ -104205,8 +104205,8 @@ loc_4F3A8:
 ; ---------------------------------------------------------------------------
 
 Offset_ObjectsDuringTransition:
-		lea	(Dynamic_object_RAM+object_size).w,a1
-		moveq	#((Breathing_bubbles)-(Dynamic_object_RAM+object_size))/object_size-1,d2
+		lea	(Dynamic_object_RAM).w,a1
+		moveq	#(Dynamic_object_RAM_end-Dynamic_object_RAM)/object_size-1,d2
 
 loc_4F3B6:
 		tst.l	(a1)
@@ -105800,8 +105800,8 @@ HCZ1BGE_DoTransition:
 		clr.b	(Boss_flag).w		; Unlock the screen
 		clr.b	(Respawn_table_keep).w		; Refresh sprite/ring memory
 		jsr	Clear_Switches(pc)
-		move.l	#Obj_HCZWaterSplash,(Dynamic_object_RAM+(object_size*2)).w	; Load the splash object
-		move.b	#1,(Dynamic_object_RAM+(object_size*2)+subtype).w
+		move.l	#Obj_HCZWaterSplash,(Reserved_object_4+(object_size*2)).w	; Load the splash object
+		move.b	#1,(Reserved_object_4+(object_size*2)+subtype).w
 		movem.l	d7-a0/a2-a3,-(sp)
 		jsr	(Load_Level).l				; Load HCZ2 layout
 		jsr	(LoadSolids).l
@@ -112421,8 +112421,8 @@ loc_54CEE:
 
 
 sub_54CF4:
-		lea	(Dynamic_object_RAM+object_size).w,a1
-		moveq	#((Breathing_bubbles)-(Dynamic_object_RAM+object_size))/object_size-1,d2
+		lea	(Dynamic_object_RAM).w,a1
+		moveq	#(Dynamic_object_RAM_end-Dynamic_object_RAM)/object_size-1,d2
 
 loc_54CFA:
 		move.l	(a1),d3
@@ -122926,10 +122926,10 @@ loc_5C3EE:
 
 loc_5C3FE:
 		move.l	#loc_5C838,(Reserved_object_3).w
-		lea	(Dynamic_object_RAM).w,a1
+		lea	(Reserved_object_4).w,a1
 		move.l	#loc_5C4D6,(a1)
 		move.w	a1,(_unkFAA4).w
-		move.l	#loc_5C9DC,(Dynamic_object_RAM+object_size).w
+		move.l	#loc_5C9DC,(Reserved_object_4+object_size).w
 		bsr.w	sub_5CB1C
 		jsr	(Process_Sprites).l
 		jsr	(Render_Sprites).l
@@ -123319,7 +123319,7 @@ loc_5C88C:
 		btst	#3,$38(a1)
 		beq.s	loc_5C8AC
 		move.l	#loc_5C8AC,(a0)
-		move.l	#loc_5C972,(Dynamic_object_RAM+(object_size*13)).w
+		move.l	#loc_5C972,(Reserved_object_4+(object_size*13)).w
 
 loc_5C8AC:
 		subq.w	#1,$2E(a0)
@@ -123534,7 +123534,7 @@ loc_5CB2A:
 		moveq	#$A,d0
 
 loc_5CB2C:
-		lea	(Dynamic_object_RAM+(object_size*2)).w,a1
+		lea	(Reserved_object_4+(object_size*2)).w,a1
 		moveq	#0,d1
 
 loc_5CB32:
@@ -123721,13 +123721,13 @@ loc_5D95C:
 loc_5D96A:
 		move.w	#$100,x_pos(a0)
 		move.w	#$E0,y_pos(a0)
-		lea	(Dynamic_object_RAM+(object_size*5)).w,a1
+		lea	(Reserved_object_4+(object_size*5)).w,a1
 		move.w	a1,$44(a0)
 		move.l	#Obj_5EA52,(a1)
 		st	$2C(a1)
 		bset	#2,$38(a1)
 		move.w	a0,$46(a1)
-		lea	(Dynamic_object_RAM+(object_size*45)).w,a1
+		lea	(Reserved_object_4+(object_size*45)).w,a1
 		move.l	#Obj_5DE60,(a1)
 		move.w	a0,$46(a1)
 		move.w	#$11E,x_pos(a1)
@@ -131316,7 +131316,7 @@ word_63CEC:
 CutsceneKnux_HPZ:
 		movea.l	a0,a1
 		move.l	#loc_63D1A,(a1)
-		lea	(Dynamic_object_RAM+(object_size*45)).w,a2
+		lea	(Reserved_object_4+(object_size*45)).w,a2
 		move.w	a2,(_unkFAA4).w
 		moveq	#bytesToWcnt(object_size),d0
 
@@ -171583,7 +171583,7 @@ loc_80382:
 ; ---------------------------------------------------------------------------
 
 loc_803B4:
-		lea	(Dynamic_object_RAM+(object_size*61)).w,a1
+		lea	(Reserved_object_4+(object_size*61)).w,a1
 		movea.l	a1,a2
 		moveq	#0,d0
 		moveq	#bytesToWcnt(object_size),d1
@@ -183891,8 +183891,8 @@ loc_87B4C:
 
 
 sub_87B56:
-		lea	(Dynamic_object_RAM+object_size).w,a2
-		move.w	#((Breathing_bubbles)-(Dynamic_object_RAM+object_size))/object_size-1,d0
+		lea	(Dynamic_object_RAM).w,a2
+		move.w	#(Dynamic_object_RAM_end-Dynamic_object_RAM)/object_size-1,d0
 
 loc_87B5E:
 		cmpi.l	#Obj_Buggernaut_2,(a2)
