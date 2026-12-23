@@ -5372,8 +5372,8 @@ Obj_TitleBanner:
 		move.l	#Map_S3TitleBanner,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Title_Banner,3,1),art_tile(a0)	; Origin at $A000
 		move.w	#$80,priority(a0)
-		move.b	#$80,width_pixels(a0)
-		move.b	#$40,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#128/2,height_pixels(a0)
 		move.w	#$120,x_pos(a0)
 		move.w	#$F0,y_pos(a0)
 		move.w	#$400,y_vel(a0)
@@ -5439,8 +5439,8 @@ Obj_TitleTM:
 		move.w	#$188,x_pos(a0)
 		move.w	#$108,y_pos(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#4,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#8/2,height_pixels(a0)
 		move.b	#1,mapping_frame(a0)
 		move.l	#Obj_TitleTM_Display,(a0)
 
@@ -5494,8 +5494,8 @@ Obj_TitleCopyright:
 		move.w	#$158,x_pos(a0)
 		move.w	#$14C,y_pos(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#4,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#8/2,height_pixels(a0)
 		move.b	#3,mapping_frame(a0)
 		move.l	#Obj_TitleCopyright_Display,(a0)
 
@@ -5557,8 +5557,8 @@ Obj_TitleSonicFinger:
 		move.w	#$148,x_pos(a0)
 		move.w	#$DC,y_pos(a0)
 		move.w	#$180,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$1C,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#56/2,height_pixels(a0)
 		move.l	#Obj_TitleSonicFinger_Display,(a0)
 
 Obj_TitleSonicFinger_Display:
@@ -5576,8 +5576,8 @@ Obj_TitleSonicWink:
 		move.w	#$F8,x_pos(a0)
 		move.w	#$C8,y_pos(a0)
 		move.w	#$180,priority(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.l	#Obj_TitleSonicWink_Display,(a0)
 
 Obj_TitleSonicWink_Display:
@@ -5595,8 +5595,8 @@ Obj_TitleTailsPlane:
 		move.w	#0,x_pos(a0)
 		move.w	#$C0,y_pos(a0)
 		move.w	#$380,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.l	#Obj_TitleTailsPlane_Main,(a0)
 
 Obj_TitleTailsPlane_Main:
@@ -9607,8 +9607,8 @@ AllocateObjectAfterCurrent_SpecialStage:
 ; ---------------------------------------------------------------------------
 
 Obj_SStage_7D70:
-		move.b	#$80,width_pixels(a0)
-		move.b	#$80,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#256/2,height_pixels(a0)
 		move.w	#0,priority(a0)
 		move.l	#Map_SSIcons,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SStage_Icons,2,1),art_tile(a0)
@@ -9631,8 +9631,8 @@ Obj_SStage_7DB8:
 		move.b	#1,mapping_frame(a1)
 
 loc_7DD4:
-		move.b	#$80,width_pixels(a0)
-		move.b	#$80,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#256/2,height_pixels(a0)
 		move.w	#0,priority(a0)
 		move.l	#Map_GetBlueSpheres,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SStage_GetBlueSpheres,1,1),art_tile(a0)
@@ -9727,8 +9727,8 @@ Map_GetBlueSpheres:
 
 Obj_SStage_7F1C:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$200,priority(a0)
 		move.l	#Map_SStageSonic,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SStage_Player1,0,1),art_tile(a0)
@@ -9895,8 +9895,8 @@ byte_813A:
 
 Obj_SStage_8148:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$180,priority(a0)
 		move.l	#Map_SStageTails,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SStage_Player2,1,1),art_tile(a0)
@@ -10040,8 +10040,8 @@ loc_82D6:
 
 Obj_SStage_82EE:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$100,priority(a0)
 		move.l	#Map_SStageTailstails,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SStage_Player2_Tail,1,1),art_tile(a0)
@@ -10087,8 +10087,8 @@ Obj_SStage_8380:
 
 loc_8392:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$380,priority(a0)
 		move.l	#Map_SStageShadow,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SStage_Shadow,3,1),art_tile(a0)
@@ -14837,7 +14837,7 @@ Obj_SaveScreen_Emeralds:
 		move.b	#$40,render_flags(a0)
 		move.w	#make_art_tile(ArtTile_Save_Misc,0,1),art_tile(a0)
 		move.l	#Map_SaveScreen,mappings(a0)
-		move.b	#$40,width_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
 		move.w	#7,mainspr_childsprites(a0)
 		movea.w	parent2(a0),a1
 		movea.l	$30(a1),a2
@@ -14887,7 +14887,7 @@ SaveScreen_Delete_Save_Index:
 
 loc_C58E:
 		move.b	#$40,render_flags(a0)
-		move.b	#$30,width_pixels(a0)
+		move.b	#96/2,width_pixels(a0)
 		move.w	#1,mainspr_childsprites(a0)
 		move.b	#8,sub2_mapframe(a0)
 		addq.b	#4,routine(a0)
@@ -19292,13 +19292,13 @@ Sonic2P_Index:
 
 loc_11740:
 		addq.b	#2,routine(a0)
-		move.b	#$B,y_radius(a0)
-		move.b	#5,x_radius(a0)
-		move.b	#$B,default_y_radius(a0)
-		move.b	#5,default_x_radius(a0)
+		move.b	#22/2,y_radius(a0)
+		move.b	#10/2,x_radius(a0)
+		move.b	#22/2,default_y_radius(a0)
+		move.b	#10/2,default_x_radius(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		lea	(Character_Speeds).l,a1
 		moveq	#0,d0
@@ -19545,8 +19545,8 @@ loc_11A26:
 
 loc_11A30:
 		bset	#Status_Roll,status(a0)
-		move.b	#7,y_radius(a0)
-		move.b	#3,x_radius(a0)
+		move.b	#14/2,y_radius(a0)
+		move.b	#6/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#4,y_pos(a0)
 		move.w	#sfx_Roll,d0
@@ -19592,8 +19592,8 @@ loc_11AB0:
 		move.b	(Ctrl_1_held_logical).w,d0
 		btst	#button_down,d0
 		bne.w	loc_11B5C
-		move.b	#7,y_radius(a0)
-		move.b	#3,x_radius(a0)
+		move.b	#14/2,y_radius(a0)
+		move.b	#6/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#4,y_pos(a0)
 		move.b	#0,spin_dash_flag(a0)
@@ -19742,14 +19742,14 @@ Sonic_Index:
 
 Sonic_Init:	; Routine 0
 		addq.b	#2,routine(a0)		; => Sonic_Control
-		move.b	#$13,y_radius(a0)	; this sets Sonic's collision height (2*pixels)
-		move.b	#9,x_radius(a0)
-		move.b	#$13,default_y_radius(a0)
-		move.b	#9,default_x_radius(a0)
+		move.b	#38/2,y_radius(a0)	; this sets Sonic's collision height (2*pixels)
+		move.b	#18/2,x_radius(a0)
+		move.b	#38/2,default_y_radius(a0)
+		move.b	#18/2,default_x_radius(a0)
 		move.l	#Map_Sonic,mappings(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.b	#0,character_id(a0)
 		move.w	#$600,Max_speed-Max_speed(a4)
@@ -20987,8 +20987,8 @@ Player_ChkRoll:
 
 Player_DoRoll:
 		bset	#Status_Roll,status(a0)
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)	; enter roll animation
 		addq.w	#5,y_pos(a0)
 		move.w	#sfx_Roll,d0
@@ -21053,8 +21053,8 @@ loc_12854:
 		move.b	default_x_radius(a0),x_radius(a0)
 		btst	#Status_Roll,status(a0)
 		bne.s	Sonic_RollJump
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)	; use "jumping" animation
 		bset	#Status_Roll,status(a0)
 		move.b	y_radius(a0),d0
@@ -21312,8 +21312,8 @@ loc_12B9C:
 		move.b	(Ctrl_1_held_logical).w,d0
 		btst	#button_down,d0
 		bne.w	loc_12C48
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#5,y_pos(a0)
 		move.b	#0,spin_dash_flag(a0)
@@ -21941,8 +21941,8 @@ loc_130D2:
 		bclr	#Status_Push,status(a0)
 		move.b	#1,jumping(a0)
 		clr.b	stick_to_convex(a0)
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		bset	#Status_Roll,status(a0)
 		move.b	y_radius(a0),d0
@@ -23005,14 +23005,14 @@ Tails2P_Index:
 
 loc_13EBC:
 		addq.b	#2,routine(a0)
-		move.b	#$B,y_radius(a0)
-		move.b	#5,x_radius(a0)
-		move.b	#$B,default_y_radius(a0)
-		move.b	#5,default_x_radius(a0)
+		move.b	#22/2,y_radius(a0)
+		move.b	#10/2,x_radius(a0)
+		move.b	#22/2,default_y_radius(a0)
+		move.b	#10/2,default_x_radius(a0)
 		move.l	#Map_Tails2P,mappings(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.b	#$84,render_flags(a0)
 		move.b	#1,character_id(a0)
 		lea	(Character_Speeds).l,a1
@@ -23322,8 +23322,8 @@ loc_14238:
 
 loc_14242:
 		bset	#Status_Roll,status(a0)
-		move.b	#7,y_radius(a0)
-		move.b	#3,x_radius(a0)
+		move.b	#14/2,y_radius(a0)
+		move.b	#6/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#4,y_pos(a0)
 		move.w	#sfx_Roll,d0
@@ -23370,8 +23370,8 @@ loc_142C6:
 		move.b	(Ctrl_2_held_logical).w,d0
 		btst	#button_down,d0
 		bne.w	loc_14356
-		move.b	#7,y_radius(a0)
-		move.b	#3,x_radius(a0)
+		move.b	#14/2,y_radius(a0)
+		move.b	#6/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#4,y_pos(a0)
 		move.b	#0,spin_dash_flag(a0)
@@ -23500,14 +23500,14 @@ Tails_Index:
 
 Tails_Init:
 		addq.b	#2,routine(a0)
-		move.b	#$F,y_radius(a0)
-		move.b	#9,x_radius(a0)
-		move.b	#$F,default_y_radius(a0)
-		move.b	#9,default_x_radius(a0)
+		move.b	#30/2,y_radius(a0)
+		move.b	#18/2,x_radius(a0)
+		move.b	#30/2,default_y_radius(a0)
+		move.b	#18/2,default_x_radius(a0)
 		move.l	#Map_Tails,mappings(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#$84,render_flags(a0)
 		move.b	#1,character_id(a0)
 		move.w	#$600,Max_speed_P2-Max_speed_P2(a4)
@@ -24582,8 +24582,8 @@ loc_150AE:
 		move.w	#-$380,y_vel(a1)
 		bset	#Status_InAir,status(a1)
 		move.b	#1,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		bclr	#Status_RollJump,status(a1)
@@ -25700,8 +25700,8 @@ loc_15B3A:
 
 loc_15B44:
 		bset	#Status_Roll,status(a0)
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#1,y_pos(a0)
 		move.w	#sfx_Roll,d0
@@ -25757,8 +25757,8 @@ loc_15BB2:
 		move.b	default_x_radius(a0),x_radius(a0)
 		btst	#Status_Roll,status(a0)
 		bne.s	loc_15C30
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		bset	#Status_Roll,status(a0)
 		move.b	y_radius(a0),d0
@@ -25887,8 +25887,8 @@ loc_15D50:
 		move.b	(Ctrl_2_held_logical).w,d0
 		btst	#button_down,d0
 		bne.w	loc_15DE0
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#1,y_pos(a0)
 		move.b	#0,spin_dash_flag(a0)
@@ -27205,8 +27205,8 @@ Obj_Tails_Tail:
 		move.l	#Map_Tails_Tail,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Player_2_Tail,0,0),art_tile(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.l	#Obj_Tails_Tail_Main,(a0)
 
@@ -27302,8 +27302,8 @@ Obj_Tails2P_Tail:
 
 loc_16CCC:
 		move.w	#$100,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.l	#loc_16CEA,(a0)
 
@@ -27506,7 +27506,7 @@ AirCountdown_Init:
 loc_16F36:
 		move.w	#make_art_tile(ArtTile_Bubbles,0,0),art_tile(a0)
 		move.b	#$84,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.b	subtype(a0),d0
 		bpl.s	loc_16F64
@@ -27917,7 +27917,7 @@ Obj_S2Shield_Init:
 		move.l	#Map_S2Shield,mappings(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$18,width_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
 		move.w	#make_art_tile(ArtTile_Shield,0,0),art_tile(a0)
 
 Obj_S2Shield_Main:
@@ -27973,7 +27973,7 @@ loc_1759E:
 		move.w	#$80,priority(a1)
 		move.b	#4,render_flags(a1)
 		bset	#6,render_flags(a1)
-		move.b	#$10,width_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
 		move.w	#2,mainspr_childsprites(a1)
 		move.w	parent(a0),parent(a1)
 		move.b	d2,$36(a1)
@@ -28173,7 +28173,7 @@ loc_178D4:
 		move.l	#Map_DashDust,mappings(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$10,width_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
 		move.w	#make_art_tile(ArtTile_DashDust,0,0),art_tile(a0)
 		move.w	#Player_1,parent(a0)
 		move.w	#tiles_to_bytes(ArtTile_DashDust),vram_art(a0)
@@ -28302,7 +28302,7 @@ loc_17A6C:
 		move.l	mappings(a0),mappings(a1)
 		move.b	render_flags(a0),render_flags(a1)
 		move.w	#$80,priority(a1)
-		move.b	#4,width_pixels(a1)
+		move.b	#8/2,width_pixels(a1)
 		move.w	art_tile(a0),art_tile(a1)
 		move.w	parent(a0),parent(a1)
 		andi.w	#drawing_mask,art_tile(a1)
@@ -28381,7 +28381,7 @@ loc_17CE8:
 		move.l	#Map_DashDust2P,mappings(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$10,width_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
 		move.w	#make_art_tile(ArtTile_DashDust,0,0),art_tile(a0)
 		move.w	#Player_1,parent(a0)
 		cmpa.w	#Dust,a0
@@ -28473,7 +28473,7 @@ loc_17DCA:
 		move.l	mappings(a0),mappings(a1)
 		move.b	render_flags(a0),render_flags(a1)
 		move.w	#$80,priority(a1)
-		move.b	#4,width_pixels(a1)
+		move.b	#8/2,width_pixels(a1)
 		move.w	art_tile(a0),art_tile(a1)
 		move.w	parent(a0),parent(a1)
 		andi.w	#drawing_mask,art_tile(a1)
@@ -28498,8 +28498,8 @@ Obj_SuperSonic_Stars:
 		move.l	#Map_SuperSonic_Stars,mappings(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.w	#make_art_tile(ArtTile_Shield,0,0),art_tile(a0)
 		btst	#7,(Player_1+art_tile).w
 		beq.s	loc_17EEA
@@ -28585,8 +28585,8 @@ loc_17F92:
 		move.w	#make_art_tile(ArtTile_Shield,0,1),art_tile(a1)
 		move.b	#$84,render_flags(a1)
 		move.w	#$380,priority(a1)
-		move.b	#8,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#16/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 		tst.w	d4
 		bmi.s	loc_17FFA
 		move.w	d4,d0
@@ -28639,8 +28639,8 @@ Obj_InstaShield:
 		move.l	#ArtUnc_InstaShield,shield_art(a0)			; Used by PLCLoad_Shields
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.w	#make_art_tile(ArtTile_Shield,0,0),art_tile(a0)
 		move.w	#tiles_to_bytes(ArtTile_Shield),vram_art(a0)	; Used by PLCLoad_Shields
 		btst	#7,(Player_1+art_tile).w
@@ -28696,8 +28696,8 @@ Obj_FireShield:
 		move.l	#ArtUnc_FireShield,shield_art(a0)			; Used by PLCLoad_Shields
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.w	#make_art_tile(ArtTile_Shield,0,0),art_tile(a0)
 		move.w	#tiles_to_bytes(ArtTile_Shield),vram_art(a0)	; Used by PLCLoad_Shields
 		btst	#7,(Player_1+art_tile).w
@@ -28774,8 +28774,8 @@ Obj_LightningShield:
 		move.l	#ArtUnc_LightningShield,shield_art(a0)			; Used by PLCLoad_Shields
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.w	#make_art_tile(ArtTile_Shield,0,0),art_tile(a0)
 		move.w	#tiles_to_bytes(ArtTile_Shield),vram_art(a0)	; Used by PLCLoad_Shields
 		btst	#7,(Player_1+art_tile).w
@@ -28872,8 +28872,8 @@ Obj_LightningShield_CreateSpark:
 		move.w	art_tile(a0),art_tile(a1)	; (Spark) Inherit art_tile from source object (Lightning Shield)
 		move.b	#4,render_flags(a1)
 		move.w	#$80,priority(a1)
-		move.b	#8,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#16/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 		move.b	#1,anim(a1)
 		move.w	(a2)+,x_vel(a1)			; (Spark) Give x_vel (unique to each of the four Sparks)
 		move.w	(a2)+,y_vel(a1)			; (Spark) Give y_vel (unique to each of the four Sparks)
@@ -28928,8 +28928,8 @@ Obj_BubbleShield:
 		move.l	#ArtUnc_BubbleShield,shield_art(a0)			; Used by PLCLoad_Shields
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.w	#make_art_tile(ArtTile_Shield,0,0),art_tile(a0)
 		move.w	#tiles_to_bytes(ArtTile_Shield),vram_art(a0)	; Used by PLCLoad_Shields
 		btst	#7,(Player_1+art_tile).w
@@ -29061,7 +29061,7 @@ Obj_RingInit:
 		move.b	#4,render_flags(a0)
 		move.w	#$100,priority(a0)
 		move.b	#$47,collision_flags(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		tst.w	(Competition_mode).w
 		beq.s	Obj_RingAnimate
 		move.w	#make_art_tile(ArtTile_2PArt_3+$C,3,0),art_tile(a0)
@@ -29200,8 +29200,8 @@ loc_18E60:
 loc_18E68:
 		move.l	#Obj_Bouncing_Ring,(a1)
 		addq.b	#2,routine(a1)
-		move.b	#8,y_radius(a1)
-		move.b	#8,x_radius(a1)
+		move.b	#16/2,y_radius(a1)
+		move.b	#16/2,x_radius(a1)
 		move.w	x_pos(a0),x_pos(a1)
 		move.w	y_pos(a0),y_pos(a1)
 		move.l	#Map_Ring,mappings(a1)
@@ -29209,7 +29209,7 @@ loc_18E68:
 		move.b	#$84,render_flags(a1)
 		move.w	#$180,priority(a1)
 		move.b	#$47,collision_flags(a1)
-		move.b	#8,width_pixels(a1)
+		move.b	#16/2,width_pixels(a1)
 		move.b	#-1,(Ring_spill_anim_counter).w
 		tst.w	d4
 		bmi.s	loc_18EDE
@@ -29297,10 +29297,10 @@ Obj_Attracted_Ring:
 		move.b	#4,render_flags(a0)
 		move.w	#$100,priority(a0)
 		move.b	#$47,collision_flags(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
-		move.b	#8,y_radius(a0)
-		move.b	#8,x_radius(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
+		move.b	#16/2,y_radius(a0)
+		move.b	#16/2,x_radius(a0)
 		move.l	#loc_18FD2,(a0)
 
 loc_18FD2:
@@ -32906,8 +32906,8 @@ Obj_PathSwap:
 		move.l	#Map_PathSwap,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Ring,1,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
-		move.b	#$40,width_pixels(a0)
-		move.b	#$40,height_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
+		move.b	#128/2,height_pixels(a0)
 		move.w	#$280,priority(a0)
 		move.b	subtype(a0),d0
 		btst	#2,d0
@@ -33242,14 +33242,14 @@ Monitor_Index:
 
 Obj_MonitorInit:
 		addq.b	#2,routine(a0)	; => Obj_MonitorMain
-		move.b	#$F,y_radius(a0)
-		move.b	#$F,x_radius(a0)
+		move.b	#30/2,y_radius(a0)
+		move.b	#30/2,x_radius(a0)
 		move.l	#Map_Monitor,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Monitors,0,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$180,priority(a0)
-		move.b	#$E,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#28/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	respawn_addr(a0),d0	; Get address in respawn table
 		beq.s	.notbroken		; If it's zero, it isn't remembered
 		movea.w	d0,a2			; Load address into a2
@@ -33423,7 +33423,7 @@ loc_1B616:
 		move.w	#make_art_tile(ArtTile_Monitors,0,1),art_tile(a0)
 		move.b	#$24,render_flags(a0)
 		move.w	#$180,priority(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		move.w	#-$300,y_vel(a0)
 		moveq	#0,d0
 		move.b	anim(a0),d0
@@ -34696,8 +34696,8 @@ loc_1C24C:
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
 		move.b	#0,collision_flags(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.b	#3,anim_frame_timer(a0)
 		move.b	#0,mapping_frame(a0)
 		moveq	#signextendB(sfx_Break),d0
@@ -34721,8 +34721,8 @@ Obj_FireShield_Dissipate:
 		move.w	#make_art_tile(ArtTile_Explosion,0,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.b	#3,anim_frame_timer(a0)
 		move.b	#1,mapping_frame(a0)
 		move.l	#loc_1C2F8,(a0)
@@ -34745,8 +34745,8 @@ loc_1C31E:
 		move.w	#make_art_tile(ArtTile_Explosion,0,1),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.b	#0,mapping_frame(a0)
 		move.l	#loc_1C350,(a0)
 
@@ -34779,7 +34779,7 @@ Map_Explosion:
 Obj_AIZ1Tree:
 		move.l	#Map_AIZ1Tree,mappings(a0)
 		move.w	#$180,priority(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
 		move.l	#loc_1C3E2,(a0)
@@ -34794,7 +34794,7 @@ Map_AIZ1Tree:
 Obj_AIZ1ZiplinePeg:
 		move.l	#Map_AIZ1ZiplinePeg,mappings(a0)
 		move.w	#$380,priority(a0)
-		move.b	#$20,width_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#make_art_tile(ArtTile_AIZSlideRope,2,0),art_tile(a0)
 		move.l	#loc_1C424,(a0)
@@ -34810,8 +34810,8 @@ Obj_AutoSpin:
 		move.l	#Map_PathSwap,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Ring,0,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
-		move.b	#$80,width_pixels(a0)
-		move.b	#$80,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#256/2,height_pixels(a0)
 		move.w	#$280,priority(a0)
 		move.b	subtype(a0),d0
 		btst	#2,d0
@@ -34951,8 +34951,8 @@ loc_1C5CA:
 
 loc_1C5D4:
 		bset	#Status_Roll,status(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		addq.w	#5,y_pos(a1)
 		moveq	#signextendB(sfx_Roll),d0
@@ -35076,8 +35076,8 @@ Obj_S2LavaMarker:
 loc_1C726:
 		move.w	#make_art_tile(ArtTile_Ring,0,1),art_tile(a0)
 		move.b	#$84,render_flags(a0)
-		move.b	#$80,width_pixels(a0)
-		move.b	#$80,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#256/2,height_pixels(a0)
 		move.w	#$200,priority(a0)
 		move.b	subtype(a0),mapping_frame(a0)
 		move.l	#loc_1C750,(a0)
@@ -35178,9 +35178,9 @@ Map_InvisibleBlock:
 		include "General/Sprites/Level Misc/Map - Invisible Block.asm"
 ; ---------------------------------------------------------------------------
 byte_1C8E2:
-		dc.b  $14, $28, $20,   0
-		dc.b  $24, $48, $30,   1
-		dc.b  $34, $68, $40,   2
+		dc.b  $14, $28, 64/2,   0
+		dc.b  $24, $48, 96/2,   1
+		dc.b  $34, $68, 128/2,   2
 		even
 ; ---------------------------------------------------------------------------
 
@@ -35206,7 +35206,7 @@ Obj_HCZBreakableBar:
 		move.b	(a1)+,d0
 		move.w	d0,$38(a0)
 		move.b	(a1)+,width_pixels(a0)
-		move.b	#4,height_pixels(a0)
+		move.b	#8/2,height_pixels(a0)
 		move.b	(a1)+,d0
 		addq.b	#4,d0
 		move.b	d0,mapping_frame(a0)
@@ -35220,7 +35220,7 @@ loc_1C956:
 		move.w	d0,$36(a0)
 		move.b	(a1)+,d0
 		move.w	d0,$38(a0)
-		move.b	#4,width_pixels(a0)
+		move.b	#8/2,width_pixels(a0)
 		move.b	(a1)+,height_pixels(a0)
 		move.b	(a1)+,mapping_frame(a0)
 		move.l	#loc_1C978,(a0)
@@ -35604,8 +35604,8 @@ loc_1CD68:
 		add.w	d3,d0
 		move.w	d0,y_pos(a1)
 		move.w	d4,priority(a1)
-		move.b	#4,width_pixels(a1)
-		move.b	#4,height_pixels(a1)
+		move.b	#8/2,width_pixels(a1)
+		move.b	#8/2,height_pixels(a1)
 		move.b	mapping_frame(a0),mapping_frame(a1)
 		move.w	x_vel(a0),x_vel(a1)
 		move.w	y_vel(a0),y_vel(a1)
@@ -35626,8 +35626,8 @@ Obj_HCZWaveSplash:
 		move.l	#Map_HCZWaveSplash,mappings(a0)
 		move.w	#make_art_tile(ArtTile_HCZWaveSplash,0,1),art_tile(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$80,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		bset	#6,render_flags(a0)
 		move.w	#1,mainspr_childsprites(a0)
 		lea	sub2_x_pos(a0),a2
@@ -35688,10 +35688,10 @@ Map_HCZWaveSplash:
 		include "Levels/HCZ/Misc Object Data/Map - Wave Splash.asm"
 ; ---------------------------------------------------------------------------
 byte_1CFEA:
-		dc.b $10, $10
-		dc.b $20, $10
-		dc.b $30, $10
-		dc.b $40, $10
+		dc.b 32/2, 32/2
+		dc.b 64/2, 32/2
+		dc.b 96/2, 32/2
+		dc.b 128/2, 32/2
 ; ---------------------------------------------------------------------------
 
 Obj_HCZBlock:
@@ -36041,7 +36041,7 @@ sub_1D3B2:
 ; ---------------------------------------------------------------------------
 
 Obj_AIZHollowTree:
-		move.b	#$D0,width_pixels(a0)
+		move.b	#416/2,width_pixels(a0)
 		move.l	#loc_1D3D0,(a0)
 
 loc_1D3D0:
@@ -36183,8 +36183,8 @@ loc_1D51E:
 AIZTree_FallOff:
 		bset	#Status_InAir,status(a1)
 		bclr	#Status_Roll,status(a1)
-		move.b	#$13,y_radius(a1)
-		move.b	#9,x_radius(a1)
+		move.b	#38/2,y_radius(a1)
+		move.b	#18/2,x_radius(a1)
 		move.w	#1,anim(a1)
 		bclr	#Status_OnObj,status(a1)
 		bclr	d6,status(a0)
@@ -36267,10 +36267,10 @@ AIZTree_PlayerFrames:
 		dc.b  $72, $72, $73, $73, $74, $74, $75, $75, $6B, $6B, $6A, $6A, $69, $69
 ; ---------------------------------------------------------------------------
 byte_1D64E:
-		dc.b  $18, $27
-		dc.b  $18, $17
-		dc.b  $18,  $F
-		dc.b   $E,  $F
+		dc.b  48/2, 78/2
+		dc.b  48/2, 46/2
+		dc.b  48/2, 30/2
+		dc.b  28/2, 30/2
 ; ---------------------------------------------------------------------------
 
 Obj_AIZLRZEMZRock:
@@ -36403,8 +36403,8 @@ sub_1D7C8:
 
 sub_1D7CE:
 		bset	#Status_Roll,status(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		move.w	#-$300,y_vel(a1)
 
@@ -36786,14 +36786,14 @@ loc_1DB88:
 		move.w	art_tile(a0),art_tile(a1)
 		ori.w	#high_priority,art_tile(a1)
 		move.w	#$80,priority(a1)
-		move.b	#$18,width_pixels(a1)
+		move.b	#48/2,width_pixels(a1)
 	if FixBugs
-		move.b	#$18,height_pixels(a1)
+		move.b	#48/2,height_pixels(a1)
 	else
 		; Bug: This only covers the width, when it
 		; should be covering the height as the width
 		; has already been defined.
-		move.b	#$18,width_pixels(a1)
+		move.b	#48/2,width_pixels(a1)
 	endif
 		move.w	(a4)+,x_vel(a1)
 		move.w	(a4)+,y_vel(a1)
@@ -36922,16 +36922,16 @@ Obj_CollapsingPlatform:
 loc_1DE40:
 		move.l	#byte_1E49C,$30(a0)
 		move.l	#byte_1E658,$3C(a0)
-		move.b	#$3C,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#120/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		cmpi.b	#5,(Current_zone).w
 		bne.s	loc_1DE8E
 		move.l	#Map_ICZCollapsingBridge,mappings(a0)
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
 		move.l	#byte_1E4BA,$30(a0)
 		move.l	#byte_1E698,$3C(a0)
-		move.b	#$30,width_pixels(a0)
-		move.b	#$30,height_pixels(a0)
+		move.b	#96/2,width_pixels(a0)
+		move.b	#96/2,height_pixels(a0)
 
 loc_1DE8E:
 		ori.b	#4,render_flags(a0)
@@ -37032,8 +37032,8 @@ loc_1DF7A:
 		bne.s	loc_1DFB2
 		move.l	#Map_LBZCollapsingBridge,mappings(a0)
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
-		move.b	#$40,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.l	#LBZBridgeCollapse_TimerArray,$30(a0)
 		move.l	#LBZBridgeCollapse_TimerFlipArray,$34(a0)
 		bra.s	loc_1DFD4
@@ -37042,8 +37042,8 @@ loc_1DF7A:
 loc_1DFB2:
 		move.l	#Map_LBZCollapsingLedge,mappings(a0)
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$30,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#96/2,height_pixels(a0)
 		move.l	#LBZLedgeCollapse_TimerArray,$30(a0)
 
 loc_1DFD4:
@@ -37079,10 +37079,10 @@ loc_1E006:
 		bra.s	loc_1E06E
 ; ---------------------------------------------------------------------------
 byte_1E03E:
-		dc.b $40, $10, 0, $80
-		dc.b $50, $10, 3, $80
-		dc.b $40, $10, 6,   0
-		dc.b $50, $20, 9, $80
+		dc.b 128/2, 32/2, 0, $80
+		dc.b 160/2, 32/2, 3, $80
+		dc.b 128/2, 32/2, 6,   0
+		dc.b 160/2, 64/2, 9, $80
 off_1E04E:
 		dc.l byte_1E508, byte_1E518
 		dc.l byte_1E528, byte_1E53C
@@ -37118,9 +37118,9 @@ loc_1E06E:
 		rts
 ; ---------------------------------------------------------------------------
 byte_1E0CC:
-		dc.b  $40, $20,   0, $80
-		dc.b  $30, $20,   3, $80
-		dc.b  $40, $20,   6, $80
+		dc.b  128/2, 64/2,   0, $80
+		dc.b  96/2,  64/2,   3, $80
+		dc.b  128/2, 64/2,   6, $80
 off_1E0D8:
 		dc.l byte_1E58F, byte_1E5AF
 		dc.l byte_1E5CF, byte_1E5E7
@@ -37146,8 +37146,8 @@ loc_1E112:
 		move.b	d0,$38(a0)
 		move.l	#Map_ICZCollapsingBridge,mappings(a0)
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
-		move.b	#$50,width_pixels(a0)
-		move.b	#$38,height_pixels(a0)
+		move.b	#160/2,width_pixels(a0)
+		move.b	#112/2,height_pixels(a0)
 		move.l	#byte_1E5FF,$30(a0)
 		move.l	#byte_1E62B,$34(a0)
 		move.b	#3,mapping_frame(a0)
@@ -37555,23 +37555,23 @@ loc_1F6E0:
 		move.b	d0,mapping_frame(a0)
 		move.l	#Map_AIZBreakableWall,mappings(a0)
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$28,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#80/2,height_pixels(a0)
 		move.l	#word_1FBE2,$34(a0)
 		move.l	#word_1FC0A,$38(a0)
 		cmpi.b	#1,(Current_zone).w
 		bne.s	loc_1F776
 		move.l	#Map_HCZBreakableWall,mappings(a0)
 		move.w	#make_art_tile($001,3,0),art_tile(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.l	#word_1FC32,$34(a0)
 		move.l	#word_1FC52,$38(a0)
 		cmpi.b	#2,mapping_frame(a0)
 		bne.s	loc_1F776
 		move.w	#make_art_tile(ArtTile_HCZ2KnuxWall,2,0),art_tile(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.l	#word_1FC32,$34(a0)
 		move.l	#word_1FC52,$38(a0)
 		move.l	#loc_1FAEC,(a0)
@@ -37583,8 +37583,8 @@ loc_1F776:
 		bne.s	loc_1F7C8
 		move.l	#Map_MGZBreakableWall,mappings(a0)
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$28,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#80/2,height_pixels(a0)
 		move.l	#word_1FCC2,$34(a0)
 		move.l	#word_1FC72,$38(a0)
 		btst	#4,subtype(a0)
@@ -37605,8 +37605,8 @@ loc_1F7C8:
 		bne.s	loc_1F80A
 		move.l	#Map_CNZBreakableWall,mappings(a0)
 		move.w	#make_art_tile(ArtTile_CNZMisc+$CF,2,0),art_tile(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.l	#word_1FD12,$34(a0)
 		move.l	#word_1FD32,$38(a0)
 		cmpi.b	#2,mapping_frame(a0)
@@ -37620,8 +37620,8 @@ loc_1F80A:
 		bne.s	loc_1F844
 		move.l	#Map_LBZBreakableWall,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZ2Misc,1,0),art_tile(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.l	#word_1FC32,$34(a0)
 		move.l	#word_1FC52,$38(a0)
 		move.l	#loc_1FAEC,(a0)
@@ -38108,8 +38108,8 @@ loc_2013E:
 
 sub_20140:
 		move.b	#4,render_flags(a1)
-		move.b	#8,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#16/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 		move.l	#Map_AIZRideVine,mappings(a1)
 		move.w	#make_art_tile(ArtTile_AIZSwingVine,0,0),art_tile(a1)
@@ -38144,8 +38144,8 @@ loc_2018C:
 		move.w	#$200,y_vel(a0)
 		move.l	#Map_AnimatedStillSprites,mappings(a0)
 		move.w	#make_art_tile(ArtTile_AIZMisc2,3,0),art_tile(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.b	#0,mapping_frame(a0)
 		move.w	#1,anim(a0)
 		movea.w	$40(a0),a1
@@ -38478,8 +38478,8 @@ loc_2056E:
 loc_20574:
 		bset	#Status_InAir,status(a1)
 		move.b	#1,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		rts
@@ -38706,8 +38706,8 @@ loc_20802:
 
 sub_20804:
 		move.b	#4,render_flags(a1)
-		move.b	#8,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#16/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 		move.l	#Map_AIZRideVine,mappings(a1)
 		move.w	#make_art_tile(ArtTile_AIZSwingVine,0,0),art_tile(a1)
@@ -38877,7 +38877,7 @@ Map_AIZRideVine:
 Obj_AIZSurfboardIntro:
 		move.l	#Map_SurfboardIntro,mappings(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$20,width_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#make_art_tile(ArtTile_Player_1,0,0),art_tile(a0)
 		move.b	#-1,(Player_prev_frame).w
@@ -39186,7 +39186,7 @@ SurfboardSplash_Init:
 
 SurfboardSplash2_Init:
 		move.l	#Map_SurfboardSplash,mappings(a1)
-		move.b	#$1C,width_pixels(a1)
+		move.b	#56/2,width_pixels(a1)
 		move.b	#4,render_flags(a1)
 		move.w	#$529,art_tile(a1)
 		move.w	#1,anim(a1)	; and prev_anim
@@ -39333,7 +39333,7 @@ Map_SurfboardSplash:
 Obj_Surfboard:
 		move.l	#Map_Surfboard,mappings(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$20,width_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#make_art_tile(ArtTile_Surfboard,0,0),art_tile(a0)
 		move.l	#Obj_Surfboard_Main,(a0)
@@ -39380,8 +39380,8 @@ Obj_Spring:
 		move.l	#Map_Spring,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SpikesSprings+$10,0,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$200,priority(a0)
 		move.w	x_pos(a0),$32(a0)
 		move.w	y_pos(a0),$34(a0)
@@ -39407,8 +39407,8 @@ sub_21426:
 		move.l	#Map_Spring,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SpikesSprings+$10,0,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$200,priority(a0)
 		move.w	x_pos(a0),$32(a0)
 		move.w	y_pos(a0),$34(a0)
@@ -39437,7 +39437,7 @@ Spring_Horizontal:
 		move.b	#2,anim(a0)
 		move.b	#3,mapping_frame(a0)
 		move.w	#make_art_tile(ArtTile_SpikesSprings+$20,0,0),art_tile(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		move.l	#Obj_Spring_Horizontal,(a0)
 		tst.w	(Competition_mode).w
 		beq.w	Spring_Common
@@ -40391,14 +40391,14 @@ locret_221A4:
 
 ; ---------------------------------------------------------------------------
 byte_221A6:
-		dc.b   $C,   8,   0,   1
-		dc.b   $C,   8,   0,   0
-		dc.b   $C,   8,   0,   1
-		dc.b    8,  $C,   1,   0
-		dc.b   $C,   8,   2,   1
-		dc.b   $C,   8,   3,   1
-		dc.b   $C,   8,   2,   1
-		dc.b   $C,   8,   3,   1
+		dc.b   24/2,  16/2,   0,   1
+		dc.b   24/2,  16/2,   0,   0
+		dc.b   24/2,  16/2,   0,   1
+		dc.b   16/2,  24/2,   1,   0
+		dc.b   24/2,  16/2,   2,   1
+		dc.b   24/2,  16/2,   3,   1
+		dc.b   24/2,  16/2,   2,   1
+		dc.b   24/2,  16/2,   3,   1
 		even
 ; ---------------------------------------------------------------------------
 
@@ -40764,14 +40764,14 @@ Map_2PRetractingSpring:
 		include "General/Sprites/Level Misc/Map - 2P Retracting Spring.asm"
 ; ---------------------------------------------------------------------------
 byte_22602:
-		dc.b  $10, $10
-		dc.b  $20, $10
-		dc.b  $30, $10
-		dc.b  $40, $10
-		dc.b  $10, $10
-		dc.b  $10, $20
-		dc.b  $10, $30
-		dc.b  $10, $40
+		dc.b  32/2, 32/2
+		dc.b  64/2, 32/2
+		dc.b  96/2, 32/2
+		dc.b  128/2, 32/2
+		dc.b  32/2, 32/2
+		dc.b  32/2, 64/2
+		dc.b  32/2, 96/2
+		dc.b  32/2, 128/2
 		even
 ; ---------------------------------------------------------------------------
 
@@ -40811,14 +40811,14 @@ loc_22674:
 		rts
 ; ---------------------------------------------------------------------------
 byte_22690:
-		dc.b   $C,  $C
-		dc.b  $18,  $C
-		dc.b  $24,  $C
-		dc.b  $30,  $C
-		dc.b   $C,  $C
-		dc.b   $C, $18
-		dc.b   $C, $24
-		dc.b   $C, $30
+		dc.b  24/2, 24/2
+		dc.b  48/2, 24/2
+		dc.b  72/2, 24/2
+		dc.b  96/2, 24/2
+		dc.b  24/2, 24/2
+		dc.b  24/2, 48/2
+		dc.b  24/2, 72/2
+		dc.b  24/2, 96/2
 ; ---------------------------------------------------------------------------
 
 loc_226A0:
@@ -41906,8 +41906,8 @@ loc_234EE:
 
 sub_23500:
 		move.b	#4,render_flags(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 		move.l	#Map_SphereTest,mappings(a1)
 		move.w	#make_art_tile(ArtTile_SphereTest,1,0),art_tile(a1)
@@ -42029,8 +42029,8 @@ loc_2365A:
 
 sub_2366C:
 		move.b	#4,render_flags(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 		move.l	#Map_SphereTest,mappings(a1)
 		move.w	#make_art_tile(ArtTile_SphereTest,1,0),art_tile(a1)
@@ -42380,9 +42380,9 @@ locret_23D28:
 
 ; ---------------------------------------------------------------------------
 byte_23D2A:
-		dc.b  $20,   8,   0
+		dc.b  64/2,  16/2,   0
 		even
-		dc.b  $20,   8,   1
+		dc.b  64/2,  16/2,   1
 		even
 ; ---------------------------------------------------------------------------
 
@@ -42789,7 +42789,7 @@ Platform_Rising:
 		andi.b	#standing_mask,d0
 		beq.s	locret_240F6
 		move.b	#1,$3C(a0)
-		move.b	#$C,y_radius(a0)
+		move.b	#24/2,y_radius(a0)
 
 locret_240F6:
 		rts
@@ -42946,8 +42946,8 @@ Obj_LBZUnusedBarPlatform:
 		move.w	#make_art_tile(ArtTile_LBZ2Misc,2,0),art_tile(a1)
 		move.b	#4,render_flags(a1)
 		move.w	#$180,priority(a1)
-		move.b	#$20,width_pixels(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#64/2,width_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		move.w	a0,$3E(a1)
 		move.l	#loc_242B8,(a1)
 		move.w	a1,$3E(a0)
@@ -43070,11 +43070,11 @@ Map_LBZUnusedBarPlatform:
 		include "Levels/LBZ/Misc Object Data/Map - Unused Bar Platform.asm"
 ; ---------------------------------------------------------------------------
 byte_243F0:
-		dc.b  $20, $20,   0
+		dc.b  64/2, 64/2,   0
 		even
-		dc.b  $18,  $C,   0
+		dc.b  48/2, 24/2,   0
 		even
-		dc.b  $20, $14,   0
+		dc.b  64/2, 40/2,   0
 		even
 ; ---------------------------------------------------------------------------
 
@@ -43194,8 +43194,8 @@ Obj_HCZSnakeBlocks:
 		move.w	#make_art_tile(ArtTile_HCZ2BlockPlat,0,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$180,priority(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.b	#1,mapping_frame(a0)
 		move.w	x_pos(a0),$30(a0)
 		move.w	y_pos(a0),$34(a0)
@@ -43330,8 +43330,8 @@ Obj_LBZUnusedElevator:
 		move.w	#make_art_tile(ArtTile_LBZMisc,2,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$200,priority(a0)
-		move.b	#$30,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#96/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.w	y_pos(a0),$32(a0)
 		move.w	#$8000,objoff_16(a0)
 		moveq	#0,d0
@@ -43510,8 +43510,8 @@ Obj_LBZExplodingTrigger:
 		move.l	#Map_LBZExplodingTrigger,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZMisc+$70,2,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$280,priority(a0)
 		move.b	#$C6,collision_flags(a0)
 		move.l	#loc_24944,(a0)
@@ -43565,8 +43565,8 @@ Obj_MGZDashTrigger:
 		move.l	#Map_MGZDashTrigger,mappings(a0)
 		move.w	#make_art_tile(ArtTile_MGZMisc1,1,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$280,priority(a0)
 		bset	#6,render_flags(a0)
 		move.w	#1,mainspr_childsprites(a0)
@@ -43732,14 +43732,14 @@ Map_MGZDashTrigger:
 		include "Levels/MGZ/Misc Object Data/Map - Dash Trigger.asm"
 ; ---------------------------------------------------------------------------
 byte_24BE4:	; X offset, Y offset, X width, Y width, init routine counter, init mapping frame, second routine counter, second mapping frame
-		dc.b  $48,   0,   8, $40,   0,   0,  $A,   8
-		dc.b    0, $48, $40,   8,   0,   8,  $A, $10
-		dc.b -$48,   0,   8, $40,   0,   0,  $A,   8
-		dc.b    0, $48, $40,   8,   0, $10,  $A, $18
-		dc.b    0, $48, $40,   8,   6,   8,   4, $10
-		dc.b  $48,   0,   8, $40,   6,   0,   4,   8
-		dc.b    0, $48, $40,   8,   6, $10,   4, $18
-		dc.b -$48,   0,   8, $40,   6,   0,   4,   8
+		dc.b  $48,   0,  16/2, 128/2,   0,   0,  $A,   8
+		dc.b    0, $48, 128/2,  16/2,   0,   8,  $A, $10
+		dc.b -$48,   0,  16/2, 128/2,   0,   0,  $A,   8
+		dc.b    0, $48, 128/2,  16/2,   0, $10,  $A, $18
+		dc.b    0, $48, 128/2,  16/2,   6,   8,   4, $10
+		dc.b  $48,   0,  16/2, 128/2,   6,   0,   4,   8
+		dc.b    0, $48, 128/2,  16/2,   6, $10,   4, $18
+		dc.b -$48,   0,  16/2, 128/2,   6,   0,   4,   8
 		even
 ; ---------------------------------------------------------------------------
 
@@ -43908,7 +43908,7 @@ Obj_LBZPlayerLauncher:
 		move.l	#Map_LBZPlayerLauncher,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZMisc,2,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
-		move.b	#$20,width_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.b	subtype(a0),d0
 		andi.w	#2,d0
@@ -44033,7 +44033,7 @@ loc_2523E:
 		move.l	#Map_LBZPlayerLauncher,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZMisc,2,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.w	x_pos(a0),$30(a0)
 		addi.w	#$10,y_pos(a0)
@@ -44140,8 +44140,8 @@ Map_LBZPlayerLauncher:
 sub_2536C:
 		move.l	#Map_LBZFlameThrower,mappings(a1)
 		move.w	#make_art_tile(ArtTile_LBZMisc-$17,2,0),art_tile(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		ori.b	#4,render_flags(a1)
 		move.w	#$200,priority(a1)
 		rts
@@ -44224,9 +44224,9 @@ LBZRideGrapple_Range:
 
 Obj_LBZRideGrapple:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.w	x_pos(a0),$38(a0)
 		move.b	subtype(a0),d0
 		andi.w	#$7F,d0
@@ -44244,8 +44244,8 @@ Obj_LBZRideGrapple:
 		move.b	render_flags(a0),render_flags(a1)
 		move.w	priority(a0),priority(a1)
 		bset	#6,render_flags(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#$20,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#64/2,height_pixels(a1)
 		moveq	#6,d1
 		move.w	d1,mainspr_childsprites(a1)
 		subq.b	#1,d1
@@ -44423,8 +44423,8 @@ loc_257AA:
 		move.w	#-$380,y_vel(a1)
 		bset	#Status_InAir,status(a1)
 		move.b	#1,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		rts
@@ -44640,8 +44640,8 @@ Obj_LBZCupElevator:
 		move.w	#make_art_tile(ArtTile_LBZMisc+$4A,2,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	x_pos(a0),$30(a0)
 		move.w	y_pos(a0),$32(a0)
 		jsr	(AllocateObjectAfterCurrent).l
@@ -44651,8 +44651,8 @@ Obj_LBZCupElevator:
 		move.w	#make_art_tile(ArtTile_LBZMisc+$4A,2,0),art_tile(a1)
 		move.b	#4,render_flags(a1)
 		move.w	#$80,priority(a1)
-		move.b	#$20,width_pixels(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#64/2,width_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		move.w	x_pos(a0),x_pos(a1)
 		move.w	x_pos(a0),$30(a1)
 		move.w	y_pos(a0),y_pos(a1)
@@ -44672,8 +44672,8 @@ loc_25AA6:
 		move.w	#make_art_tile(ArtTile_LBZMisc+$4A,2,0),art_tile(a1)
 		move.b	#4,render_flags(a1)
 		move.w	#$100,priority(a1)
-		move.b	#$20,width_pixels(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#64/2,width_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		move.w	x_pos(a0),x_pos(a1)
 		move.w	y_pos(a0),y_pos(a1)
 		move.b	#2,mapping_frame(a1)
@@ -45189,8 +45189,8 @@ loc_25FF4:
 		bclr	#Status_Push,status(a1)	; Release player from object
 		bset	#Status_InAir,status(a1)
 		move.b	#0,jumping(a1)		; Not jumping (?)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)		; Reset height/width
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)		; Reset height/width
 		move.b	#2,anim(a1)		; Set jumping animation
 		bset	#Status_Roll,status(a1)	; Set character in ball form
 		bclr	#Status_RollJump,status(a1)	; Full air control to player
@@ -45283,14 +45283,14 @@ Obj_LBZCupElevatorPole:
 		move.w	#make_art_tile(ArtTile_LBZMisc+$4A,2,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$180,priority(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#$30,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#96/2,height_pixels(a0)
 		move.w	x_pos(a0),$30(a0)
 		move.w	y_pos(a0),$32(a0)
 		move.b	#3,mapping_frame(a0)
 		tst.b	subtype(a0)
 		beq.s	loc_2618E
-		move.b	#$60,height_pixels(a0)
+		move.b	#192/2,height_pixels(a0)
 		move.b	#4,mapping_frame(a0)
 
 loc_2618E:
@@ -45307,8 +45307,8 @@ Obj_LBZUnusedTiltingBridge:
 		move.l	#Map_LBZUnusedTiltingBridge,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZMisc,2,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
-		move.b	#$40,width_pixels(a0)
-		move.b	#$40,height_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
+		move.b	#128/2,height_pixels(a0)
 		move.w	#$200,priority(a0)
 		move.b	#$80,$42(a0)
 		move.b	#1,mapping_frame(a0)
@@ -45318,8 +45318,8 @@ Obj_LBZUnusedTiltingBridge:
 		move.l	#Map_LBZUnusedTiltingBridge,mappings(a1)
 		move.w	#make_art_tile(ArtTile_LBZMisc,2,0),art_tile(a1)
 		ori.b	#4,render_flags(a1)
-		move.b	#$40,width_pixels(a1)
-		move.b	#$40,height_pixels(a1)
+		move.b	#128/2,width_pixels(a1)
+		move.b	#128/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 		move.w	x_pos(a0),x_pos(a1)
 		move.w	y_pos(a0),y_pos(a1)
@@ -45605,11 +45605,11 @@ Map_LBZUnusedTiltingBridge:
 ; ---------------------------------------------------------------------------
 
 Obj_LBZPipePlug:
-		move.b	#$10,y_radius(a0)
+		move.b	#32/2,y_radius(a0)
 		move.l	#Map_LBZPipePlug,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZ2Misc-$4,2,0),art_tile(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.l	#word_267D4,$3C(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$200,priority(a0)	; priority is used as a word at first but copied as a byte later which is a bug
@@ -45903,8 +45903,8 @@ Map_LBZPipePlug:
 Obj_LBZUnusedSolidHurt:
 		move.l	#Map_LBZUnusedSolidHurt,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZ2Misc,2,0),art_tile(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$200,priority(a0)
 		move.w	y_pos(a0),$30(a0)
@@ -47687,8 +47687,8 @@ locret_27958:
 Obj_LBZSpinLauncher:
 		move.l	#Map_LBZSpinLauncher,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZ2Misc,2,0),art_tile(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
 		move.l	#loc_27986,(a0)
@@ -47777,8 +47777,8 @@ sub_27A18:
 		bset	#Status_InAir,status(a1)
 		move.b	#0,jumping(a1)
 		bset	#Status_Roll,status(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		move.b	#$10,(a4)
 
@@ -47803,8 +47803,8 @@ loc_27A80:
 		bset	#Status_InAir,status(a1)
 		move.b	#0,jumping(a1)
 		bset	#Status_Roll,status(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		move.b	#$10,(a4)
 		rts
@@ -47912,9 +47912,9 @@ Map_LBZSpinLauncher:
 
 Obj_LBZLoweringGrapple:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$80,height_pixels(a0)
+		move.b	#256/2,height_pixels(a0)
 		move.w	y_pos(a0),$3C(a0)
 		move.l	#Map_LBZLoweringGrapple,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZ2Misc,2,0),art_tile(a0)
@@ -48080,15 +48080,15 @@ Map_LBZLoweringGrapple:
 Obj_MGZLBZSmashingPillar:
 		move.l	#Map_LBZSmashingSpikes,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZTubeTrans,2,0),art_tile(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$80,priority(a0)
 		cmpi.b	#2,(Current_zone).w
 		bne.s	loc_2815C
 		move.l	#Map_MGZSmashingPillar,mappings(a0)
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$28,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#80/2,height_pixels(a0)
 		move.w	#$280,priority(a0)
 
 loc_2815C:
@@ -48181,8 +48181,8 @@ Map_MGZSmashingPillar:
 Obj_LBZGateLaser:
 		move.l	#Map_LBZGateLaser,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZ2Misc,2,0),art_tile(a0)
-		move.b	#$1C,width_pixels(a0)
-		move.b	#4,height_pixels(a0)
+		move.b	#56/2,width_pixels(a0)
+		move.b	#8/2,height_pixels(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$180,priority(a0)
 		moveq	#0,d0
@@ -48228,8 +48228,8 @@ sub_2831E:
 		move.w	$2E(a0),$2E(a1)
 		move.l	#Map_LBZGateLaser,mappings(a1)
 		move.w	#make_art_tile(ArtTile_LBZ2Misc,2,0),art_tile(a1)
-		move.b	#$1C,width_pixels(a1)
-		move.b	#4,height_pixels(a1)
+		move.b	#56/2,width_pixels(a1)
+		move.b	#8/2,height_pixels(a1)
 		move.b	render_flags(a0),render_flags(a1)
 		move.b	#1,mapping_frame(a1)
 		move.w	#$180,priority(a1)
@@ -48263,8 +48263,8 @@ Map_LBZGateLaser:
 
 Obj_LBZAlarm:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$280,priority(a0)
 		move.b	#$D7,collision_flags(a0)
 		move.l	#loc_283DC,(a0)
@@ -48343,8 +48343,8 @@ word_2847A:
 
 Obj_LBZUnusedForceFall:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$80,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#256/2,height_pixels(a0)
 		move.b	#0,priority(a0)
 		moveq	#0,d0
 		move.b	subtype(a0),d0
@@ -48409,7 +48409,7 @@ loc_2853C:
 
 Obj_AutomaticTunnel:
 		ori.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
 		move.w	#$280,priority(a0)
 		move.l	#loc_2855A,(a0)
 
@@ -48691,8 +48691,8 @@ loc_28802:
 Obj_TunnelExhaustControl:
 		move.l	#Map_TunnelExhaust,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZ2Misc,2,0),art_tile(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$180,priority(a0)
 		tst.b	subtype(a0)
@@ -48737,8 +48737,8 @@ Obj_TunnelExhaustControlMain:
 		move.w	y_pos(a0),y_pos(a1)
 		move.l	#Map_TunnelExhaust,mappings(a1)
 		move.w	#make_art_tile(ArtTile_LBZ2Misc,2,0),art_tile(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		move.w	#$380,priority(a1)
 		move.w	angle(a0),d0
 		cmpi.w	#6,d0
@@ -48866,8 +48866,8 @@ Obj_TunnelExContinuous:
 		move.w	y_pos(a0),y_pos(a1)
 		move.l	#Map_TunnelExhaust,mappings(a1)
 		move.w	#make_art_tile(ArtTile_LBZ2Misc,2,0),art_tile(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		move.w	#$380,priority(a1)
 		move.w	#0,x_vel(a1)
 		move.w	#$400,y_vel(a1)
@@ -48924,8 +48924,8 @@ loc_28AA8:
 		; unused
 		move.l	#Map_TunnelExhaust,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZ2Misc,2,0),art_tile(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$180,priority(a0)
 		move.w	#2*60,$30(a0)
@@ -48944,8 +48944,8 @@ loc_28AE0:
 		move.w	y_pos(a0),y_pos(a1)
 		move.l	#Map_TunnelExhaust,mappings(a1)
 		move.w	#make_art_tile(ArtTile_LBZ2Misc,2,0),art_tile(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		move.w	#$380,priority(a1)
 		ori.b	#4,render_flags(a1)
 		bset	#0,render_flags(a1)
@@ -49026,8 +49026,8 @@ Map_TunnelExhaust:
 Obj_LBZTubeElevator:
 		move.l	#Map_LBZTubeElevator,mappings(a0)
 		move.w	#make_art_tile(ArtTile_LBZTubeTrans,1,0),art_tile(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$30,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#96/2,height_pixels(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
 		move.w	x_pos(a0),$44(a0)
@@ -49048,8 +49048,8 @@ loc_28C5E:
 		move.w	y_pos(a0),y_pos(a1)
 		move.l	#Map_LBZTubeElevator,mappings(a1)
 		move.w	#make_art_tile(ArtTile_LBZTubeTrans,1,0),art_tile(a1)
-		move.b	#$18,width_pixels(a1)
-		move.b	#$18,height_pixels(a1)
+		move.b	#48/2,width_pixels(a1)
+		move.b	#48/2,height_pixels(a1)
 		ori.b	#4,render_flags(a1)
 		move.w	#$280,priority(a1)
 		move.b	#6,mapping_frame(a1)
@@ -49569,8 +49569,8 @@ loc_29350:
 		move.l	#Map_AIZDisappearingFloor,mappings(a0)
 		move.w	#make_art_tile(ArtTile_AIZMisc2,2,0),art_tile(a0)	; immediately gets overwritten?
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
 		move.w	(Level_frame_counter).w,d0
@@ -49615,8 +49615,8 @@ loc_293E4:
 		move.w	y_pos(a0),y_pos(a1)
 		move.l	#Map_AIZDisappearingFloor2,mappings(a1)
 		move.w	#make_art_tile(ArtTile_AIZMisc2,3,0),art_tile(a1)
-		move.b	#$28,width_pixels(a1)
-		move.b	#$20,height_pixels(a1)
+		move.b	#80/2,width_pixels(a1)
+		move.b	#64/2,height_pixels(a1)
 		move.b	#4,render_flags(a1)
 		move.w	#$200,priority(a1)
 		move.w	a0,$3C(a1)
@@ -49657,22 +49657,22 @@ Obj_CorkFloor:
 		move.w	#$280,priority(a0)
 		move.l	#Map_AIZCorkFloor,mappings(a0)
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$28,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#80/2,height_pixels(a0)
 		move.l	#word_29AF0,$3C(a0)
 		cmpi.w	#1,(Current_zone_and_act).w
 		bne.s	loc_29684
 		move.l	#Map_AIZCorkFloor2,mappings(a0)
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
-		move.b	#$2C,height_pixels(a0)
+		move.b	#88/2,height_pixels(a0)
 
 loc_29684:
 		cmpi.b	#3,(Current_zone).w
 		bne.s	loc_296AE
 		move.l	#Map_CNZCorkFloor,mappings(a0)
 		move.w	#make_art_tile(ArtTile_CNZPlatform,2,0),art_tile(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.l	#word_29B20,$3C(a0)
 
 loc_296AE:
@@ -49680,8 +49680,8 @@ loc_296AE:
 		bne.s	loc_29702
 		move.l	#Map_ICZCorkFloor,mappings(a0)
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$24,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#72/2,height_pixels(a0)
 		move.b	subtype(a0),d0
 		move.b	d0,d1
 		andi.b	#$F,d0
@@ -49695,15 +49695,15 @@ loc_296AE:
 loc_296EE:
 		move.l	#word_29AC4,$3C(a0)
 		move.w	#make_art_tile(ArtTile_ICZMisc1,2,0),art_tile(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 
 loc_29702:
 		cmpi.b	#6,(Current_zone).w
 		bne.s	loc_2972C
 		move.l	#Map_LBZCorkFloor,mappings(a0)
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.l	#word_29B20,$3C(a0)
 
 loc_2972C:
@@ -49779,8 +49779,8 @@ sub_297C8:
 
 sub_297CE:
 		bset	#Status_Roll,status(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		move.w	#-$300,y_vel(a1)
 
@@ -49978,8 +49978,8 @@ sub_299F0:
 
 sub_299F6:
 		bset	#Status_Roll,status(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 
 loc_29A0E:
@@ -50106,8 +50106,8 @@ Map_LBZCorkFloor:
 Obj_AIZFlippingBridge:
 		move.l	#Map_AIZFlippingBridge,mappings(a0)
 		move.w	#make_art_tile(ArtTile_AIZMisc2,2,0),art_tile(a0)
-		move.b	#$80,width_pixels(a0)
-		move.b	#4,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#8/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$200,priority(a0)
 		move.w	y_pos(a0),$30(a0)
@@ -50138,8 +50138,8 @@ loc_29FEA:
 		move.l	#Map_AIZFlippingBridge,mappings(a1)
 		move.w	#make_art_tile(ArtTile_AIZMisc2,2,0),art_tile(a1)
 		move.b	#4,render_flags(a1)
-		move.b	#$80,width_pixels(a1)
-		move.b	#$40,height_pixels(a1)
+		move.b	#256/2,width_pixels(a1)
+		move.b	#128/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 		move.w	x_pos(a0),x_pos(a1)
 		move.w	y_pos(a0),y_pos(a1)
@@ -50436,8 +50436,8 @@ Obj_AIZCollapsingLogBridge:
 		move.b	#8,$37(a0)
 		move.l	#Map_AIZCollapsingLogBridge,mappings(a0)
 		move.w	#make_art_tile(ArtTile_AIZMisc2,2,0),art_tile(a0)
-		move.b	#$5A,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#180/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)	; oddly, this is not an ori like the child sprites, however it doesn't matter in normal gameplay as this object only faces one direction
 		move.w	#$200,priority(a0)
 		jsr	(AllocateObjectAfterCurrent).l
@@ -50446,8 +50446,8 @@ Obj_AIZCollapsingLogBridge:
 		move.l	#Map_AIZCollapsingLogBridge,mappings(a1)
 		move.w	#make_art_tile(ArtTile_AIZMisc2,2,0),art_tile(a1)
 		ori.b	#4,render_flags(a1)
-		move.b	#$5A,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#180/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 		move.w	x_pos(a0),x_pos(a1)
 		move.w	y_pos(a0),y_pos(a1)
@@ -50483,8 +50483,8 @@ loc_2A470:
 		move.b	#8,$37(a0)
 		move.l	#Map_AIZDrawBridgeFire,mappings(a0)
 		move.w	#make_art_tile(ArtTile_AIZMisc2,2,1),art_tile(a0)
-		move.b	#$60,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#192/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)	; oddly, this is not an ori like the child sprites, however it doesn't matter in normal gameplay as this object only faces one direction
 		move.w	#$200,priority(a0)
 		jsr	(AllocateObjectAfterCurrent).l
@@ -50493,8 +50493,8 @@ loc_2A470:
 		move.l	#Map_AIZDrawBridgeFire,mappings(a1)
 		move.w	#make_art_tile(ArtTile_AIZMisc2,2,1),art_tile(a1)
 		ori.b	#4,render_flags(a1)
-		move.b	#$60,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#192/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 		move.w	x_pos(a0),x_pos(a1)
 		move.w	y_pos(a0),y_pos(a1)
@@ -50729,8 +50729,8 @@ Obj_AIZDrawBridge:
 		move.w	#make_art_tile(ArtTile_AIZMisc2,2,1),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#$60,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#192/2,height_pixels(a0)
 		ori.b	#$80,status(a0)
 		move.w	x_pos(a0),$30(a0)
 		move.w	y_pos(a0),$32(a0)
@@ -50759,8 +50759,8 @@ loc_2A85C:
 		move.w	priority(a0),priority(a1)
 		move.b	#4,render_flags(a1)
 		bset	#6,render_flags(a1)
-		move.b	#$40,width_pixels(a1)
-		move.b	#$40,height_pixels(a1)
+		move.b	#128/2,width_pixels(a1)
+		move.b	#128/2,height_pixels(a1)
 		move.w	$30(a0),d2
 		move.w	$32(a0),d3
 		moveq	#8,d1
@@ -50785,8 +50785,8 @@ loc_2A8AE:
 		move.w	priority(a0),priority(a1)
 		move.b	#4,render_flags(a1)
 		bset	#6,render_flags(a1)
-		move.b	#$40,width_pixels(a1)
-		move.b	#$40,height_pixels(a1)
+		move.b	#128/2,width_pixels(a1)
+		move.b	#128/2,height_pixels(a1)
 		moveq	#4,d1
 		move.w	d1,mainspr_childsprites(a1)
 		subq.w	#1,d1
@@ -50822,8 +50822,8 @@ loc_2A95C:
 		move.w	$30(a0),x_pos(a0)
 		move.w	$32(a0),y_pos(a0)
 		add.w	d1,x_pos(a0)
-		move.b	#$60,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#192/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 
 loc_2A978:
 		tst.b	$36(a0)
@@ -51170,8 +51170,8 @@ loc_2AC9C:
 		move.w	#make_art_tile(ArtTile_AIZFallingLog,2,0),art_tile(a1)
 
 loc_2ACEA:
-		move.b	#$18,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#48/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 		move.b	#4,render_flags(a1)
 		move.w	#$280,priority(a1)
 		movea.l	a1,a2
@@ -51188,8 +51188,8 @@ loc_2ACEA:
 		move.w	#make_art_tile(ArtTile_AIZFallingLog,2,0),art_tile(a1)
 
 loc_2AD42:
-		move.b	#$20,width_pixels(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#64/2,width_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		move.b	#4,render_flags(a1)
 		move.w	#$200,priority(a1)
 		move.w	a2,$3C(a1)
@@ -51284,8 +51284,8 @@ Map_AIZFallingLogSplash:
 Obj_AIZSpikedLog:
 		move.l	#Map_AIZSpikedLog,mappings(a0)
 		move.w	#make_art_tile(ArtTile_AIZMisc2,2,0),art_tile(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$200,priority(a0)
 		move.w	y_pos(a0),$30(a0)
@@ -51465,78 +51465,78 @@ loc_2B314:
 		jmp	(Sprite_OnScreen_Test).l
 ; ---------------------------------------------------------------------------
 word_2B31A:
-		dc.w make_art_tile(ArtTile_AIZMisc2,2,0)			; 0 AIZ2 Bridge Post
-		dc.w   $300
-		dc.b   $C,  $C
-		dc.w make_art_tile(ArtTile_AIZMisc2,2,0)			; 1 AIZ2 Large Rope Twist Tie
-		dc.w   $300
-		dc.b  $10,   8
-		dc.w make_art_tile(ArtTile_AIZMisc2,2,0)			; 2 AIZ2 Rope Twist tie
-		dc.w   $300
-		dc.b    8,   4
-		dc.w make_art_tile($001,2,0)						; 3 AIZ2 Tie Top Sprite
-		dc.w   $300
-		dc.b    8,   8
-		dc.w make_art_tile($001,3,0)						; 4 AIZ2 Waterfall sprite
-		dc.w   $300
-		dc.b    8, $20
-		dc.w make_art_tile(ArtTile_AIZMisc2,2,1)			; 5 AIZ2 Bridge Post (Different Palette)
-		dc.w   $300
-		dc.b   $C,  $C
-		dc.w make_art_tile($001,2,1)						; 6 128x128 HCZ Waterfall
-		dc.w      0
-		dc.b  $40, $40
-		dc.w make_art_tile($001,2,1)						; 7 128x64 HCZ Waterfall
-		dc.w      0
-		dc.b  $40, $20
-		dc.w make_art_tile($001,2,0)						; 8 128x32 HCZ Waterfall
-		dc.w   $300
-		dc.b  $40, $10
-		dc.w make_art_tile($001,2,1)						; 9 Stagger Down HCZ Waterfall
-		dc.w      0
-		dc.b  $40, $40
-		dc.w make_art_tile($001,2,1)						; A Stagger Up HCZ Waterfall
-		dc.w      0
-		dc.b  $40, $60
-		dc.w make_art_tile(ArtTile_MGZSigns,2,0)			; B MGZ Signpost Left
-		dc.w   $300
-		dc.b  $10, $18
-		dc.w make_art_tile(ArtTile_MGZSigns,2,0)			; C MGZ Signpost Right
-		dc.w   $300
-		dc.b  $10, $18
-		dc.w make_art_tile(ArtTile_MGZSigns,2,0)			; D MGZ Signpost Up
-		dc.w   $300
-		dc.b  $10, $18
-		dc.w make_art_tile(ArtTile_MGZSigns,2,0)			; E MGZ Signpost Down
-		dc.w   $300
-		dc.b  $10, $18
+		dc.w make_art_tile(ArtTile_AIZMisc2,2,0)		; 0 AIZ2 Bridge Post
+		dc.w $300
+		dc.b 24/2, 24/2
+		dc.w make_art_tile(ArtTile_AIZMisc2,2,0)		; 1 AIZ2 Large Rope Twist Tie
+		dc.w $300
+		dc.b 32/2, 16/2
+		dc.w make_art_tile(ArtTile_AIZMisc2,2,0)		; 2 AIZ2 Rope Twist tie
+		dc.w $300
+		dc.b 16/2, 8/2
+		dc.w make_art_tile($001,2,0)				; 3 AIZ2 Tie Top Sprite
+		dc.w $300
+		dc.b 16/2, 16/2
+		dc.w make_art_tile($001,3,0)				; 4 AIZ2 Waterfall sprite
+		dc.w $300
+		dc.b 16/2, 64/2
+		dc.w make_art_tile(ArtTile_AIZMisc2,2,1)		; 5 AIZ2 Bridge Post (Different Palette)
+		dc.w $300
+		dc.b 24/2, 24/2
+		dc.w make_art_tile($001,2,1)				; 6 128x128 HCZ Waterfall
+		dc.w 0
+		dc.b 128/2, 128/2
+		dc.w make_art_tile($001,2,1)				; 7 128x64 HCZ Waterfall
+		dc.w 0
+		dc.b 128/2, 64/2
+		dc.w make_art_tile($001,2,0)				; 8 128x32 HCZ Waterfall
+		dc.w $300
+		dc.b 128/2, 32/2
+		dc.w make_art_tile($001,2,1)				; 9 Stagger Down HCZ Waterfall
+		dc.w 0
+		dc.b 128/2, 128/2
+		dc.w make_art_tile($001,2,1)				; A Stagger Up HCZ Waterfall
+		dc.w 0
+		dc.b 128/2, 192/2
+		dc.w make_art_tile(ArtTile_MGZSigns,2,0)		; B MGZ Signpost Left
+		dc.w $300
+		dc.b 32/2, 48/2
+		dc.w make_art_tile(ArtTile_MGZSigns,2,0)		; C MGZ Signpost Right
+		dc.w $300
+		dc.b 32/2, 48/2
+		dc.w make_art_tile(ArtTile_MGZSigns,2,0)		; D MGZ Signpost Up
+		dc.w $300
+		dc.b 32/2, 48/2
+		dc.w make_art_tile(ArtTile_MGZSigns,2,0)		; E MGZ Signpost Down
+		dc.w $300
+		dc.b 32/2, 48/2
 		dc.w make_art_tile(ArtTile_HCZ2Slide+$C,2,1)		; F HCZ2 Tube Bend 1
-		dc.w      0
-		dc.b    8, $30
+		dc.w 0
+		dc.b 16/2, 96/2
 		dc.w make_art_tile(ArtTile_HCZ2Slide+$1D,2,1)		; 10 HCZ2 Tube Bend 2
-		dc.w      0
-		dc.b  $30, $18
+		dc.w 0
+		dc.b 96/2, 48/2
 		dc.w make_art_tile(ArtTile_HCZ2Slide+$3D,2,1)		; 11 HCZ2 Tube Bend 3
-		dc.w      0
-		dc.b   $C, $10
+		dc.w 0
+		dc.b 24/2, 32/2
 		dc.w make_art_tile(ArtTile_HCZ2Slide+$48,2,1)		; 12 HCZ2 Tube Crossover
-		dc.w      0
-		dc.b  $20, $34
+		dc.w 0
+		dc.b 64/2, 104/2
 		dc.w make_art_tile(ArtTile_HCZ2BlockPlat+$10,2,0)	; 13 HCZ2 Bridge Post
-		dc.w   $300
-		dc.b    4, $10
-		dc.w make_art_tile(ArtTile_LBZMisc+$4A,2,0)			; 14 LBZ Cup Elevator Pole Top
-		dc.w   $300
-		dc.b    8,   8
-		dc.w make_art_tile(ArtTile_LBZMisc+$70,1,0)			; 15 LBZ Steel Girder Low Priority
-		dc.w   $300
-		dc.b  $10, $40
-		dc.w make_art_tile(ArtTile_LBZMisc+$70,1,0)			; 16 LBZ Large Steel Girder
-		dc.w   $300
-		dc.b  $10, $80
-		dc.w make_art_tile(ArtTile_LBZMisc+$70,1,0)			; 17 LBZ Steel Girder High Priority
-		dc.w    $80
-		dc.b  $10, $40
+		dc.w $300
+		dc.b 8/2, 32/2
+		dc.w make_art_tile(ArtTile_LBZMisc+$4A,2,0)		; 14 LBZ Cup Elevator Pole Top
+		dc.w $300
+		dc.b 16/2, 16/2
+		dc.w make_art_tile(ArtTile_LBZMisc+$70,1,0)		; 15 LBZ Steel Girder Low Priority
+		dc.w $300
+		dc.b 32/2, 128/2
+		dc.w make_art_tile(ArtTile_LBZMisc+$70,1,0)		; 16 LBZ Large Steel Girder
+		dc.w $300
+		dc.b 32/2, 256/2
+		dc.w make_art_tile(ArtTile_LBZMisc+$70,1,0)		; 17 LBZ Steel Girder High Priority
+		dc.w $80
+		dc.b 32/2, 128/2
 Map_StillSprites:
 		include "Levels/Misc/Map - Still Sprites S3.asm"
 ; ---------------------------------------------------------------------------
@@ -51565,11 +51565,11 @@ loc_2B6A4:
 ; ---------------------------------------------------------------------------
 word_2B6B6:
 		dc.w make_art_tile(ArtTile_AIZMisc2,3,0)
-		dc.w   $300
-		dc.b    8,  $C
+		dc.w $300
+		dc.b 16/2, 24/2
 		dc.w make_art_tile(ArtTile_AIZMisc2,3,0)
-		dc.w   $300
-		dc.b    8,  $C
+		dc.w $300
+		dc.b 16/2, 24/2
 Ani_AnimatedStillSprites:
 		include "Levels/Misc/Anim - Animated Still Sprites S3.asm"
 Map_AnimatedStillSprites:
@@ -51601,11 +51601,11 @@ Obj_AIZForegroundPlant:
 ; ---------------------------------------------------------------------------
 word_2B780:
 		dc.w make_art_tile(ArtTile_AIZMisc1,2,1)
-		dc.w      0
-		dc.b  $20, $30
+		dc.w 0
+		dc.b 64/2, 96/2
 		dc.w make_art_tile(ArtTile_AIZMisc1,2,1)
-		dc.w      0
-		dc.b  $20, $3C
+		dc.w 0
+		dc.b 64/2, 120/2
 off_2B78C:
 		dc.l loc_2B7A8
 		dc.l loc_2B7AE
@@ -51756,8 +51756,8 @@ loc_2B98E:
 ; ---------------------------------------------------------------------------
 word_2B994:
 		dc.w make_art_tile(ArtTile_AIZBackgroundTree,2,0)
-		dc.w   $300
-		dc.b    8, $40
+		dc.w $300
+		dc.b 16/2, 128/2
 Map_AIZ2FGTree:
 		include "Levels/AIZ/Misc Object Data/Map - Act 2 Foreground Tree.asm"
 ; ---------------------------------------------------------------------------
@@ -51768,7 +51768,7 @@ Obj_LBZRollingDrum:
 		move.w	d0,$32(a0)
 		neg.w	d0
 		move.w	d0,$30(a0)
-		move.b	#$80,width_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
 		move.l	#loc_2B9D2,(a0)
 
 loc_2B9D2:
@@ -51916,7 +51916,7 @@ loc_2BB4C:
 
 loc_2BB62:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
 		move.w	#$200,priority(a0)
 		addq.w	#4,y_pos(a0)
 		btst	#5,subtype(a0)
@@ -52015,7 +52015,7 @@ loc_2BC68:
 		move.l	#Map_2PButton,mappings(a0)
 		move.w	#make_art_tile(ArtTile_2PArt_1,0,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$C,width_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
 		move.w	#$200,priority(a0)
 		addq.w	#4,y_pos(a0)
 		move.l	#loc_2BC92,(a0)
@@ -52191,11 +52191,11 @@ loc_2BEC2:
 		move.w	(a1,d0.w),x_vel(a0)
 		move.w	2(a1,d0.w),$34(a0)
 		move.w	2(a1,d0.w),y_vel(a0)
-		move.b	#$C,y_radius(a0)
+		move.b	#24/2,y_radius(a0)
 		move.b	#4,render_flags(a0)
 		bset	#0,render_flags(a0)
 		move.w	#$300,priority(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		move.b	#7,anim_frame_timer(a0)
 		jmp	(Draw_Sprite).l
 ; ---------------------------------------------------------------------------
@@ -52222,11 +52222,11 @@ loc_2BF4A:
 		move.w	(a1)+,$32(a0)
 		move.w	(a1)+,$34(a0)
 		move.l	(a1)+,mappings(a0)
-		move.b	#$C,y_radius(a0)
+		move.b	#24/2,y_radius(a0)
 		move.b	#4,render_flags(a0)
 		bset	#0,render_flags(a0)
 		move.w	#$300,priority(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		move.b	#7,anim_frame_timer(a0)
 		move.b	#2,mapping_frame(a0)
 		move.w	#-$400,y_vel(a0)
@@ -52536,7 +52536,7 @@ Obj_EnemyScore:
 		move.w	#make_art_tile(ArtTile_StarPost,0,1),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		move.w	#-$300,y_vel(a0)
 		move.l	#loc_2C316,(a0)
 
@@ -52580,8 +52580,8 @@ loc_2C436:
 		move.l	#Map_StarPost,mappings(a0)
 		move.w	#make_art_tile(ArtTile_StarPost+8,0,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#$28,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#80/2,height_pixels(a0)
 		move.w	#$280,priority(a0)
 		movea.w	respawn_addr(a0),a2
 		btst	#0,(a2)
@@ -52636,8 +52636,8 @@ sub_2C49E:
 		move.l	mappings(a0),mappings(a1)
 		move.w	art_tile(a0),art_tile(a1)
 		move.b	#4,render_flags(a1)
-		move.b	#8,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#16/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 		move.b	#2,mapping_frame(a1)
 		move.w	#$20,$36(a1)
@@ -52855,7 +52855,7 @@ loc_2C842:
 		move.w	d0,y_pos(a1)
 		move.w	d0,$32(a1)
 		move.w	priority(a0),priority(a1)
-		move.b	#8,width_pixels(a1)
+		move.b	#16/2,width_pixels(a1)
 		move.b	#1,mapping_frame(a1)
 		move.w	#-$400,x_vel(a1)
 		move.w	#0,y_vel(a1)
@@ -53224,7 +53224,7 @@ loc_2CC40:
 		st	$34(a1)
 
 loc_2CC56:
-		move.b	#$70,height_pixels(a0)
+		move.b	#224/2,height_pixels(a0)
 		jmp	(Draw_Sprite).l
 ; ---------------------------------------------------------------------------
 
@@ -54533,7 +54533,7 @@ loc_2E068:
 		move.l	#Map_Bubbler,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Bubbles,0,0),art_tile(a0)
 		move.b	#$84,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.b	subtype(a0),d0
 		bpl.s	loc_2E0AC
@@ -54784,15 +54784,15 @@ sub_2E2C8:
 		cmpi.l	#Obj_Sonic,(a1)
 		bne.s	loc_2E370
 		bclr	#Status_Roll,status(a1)
-		move.b	#$13,y_radius(a1)
-		move.b	#9,x_radius(a1)
+		move.b	#38/2,y_radius(a1)
+		move.b	#18/2,x_radius(a1)
 		subq.w	#5,y_pos(a1)
 		bra.s	loc_2E380
 ; ---------------------------------------------------------------------------
 
 loc_2E370:
-		move.b	#$F,y_radius(a1)
-		move.b	#9,x_radius(a1)
+		move.b	#30/2,y_radius(a1)
+		move.b	#18/2,x_radius(a1)
 		subq.w	#1,y_pos(a1)
 
 loc_2E380:
@@ -54816,8 +54816,8 @@ Obj_HCZWaterRush:
 		move.w	#make_art_tile(ArtTile_HCZWaterRush,2,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$40,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.b	#2,mapping_frame(a0)
 		jsr	(AllocateObjectAfterCurrent).l
 		bne.w	loc_2E53E
@@ -54827,8 +54827,8 @@ Obj_HCZWaterRush:
 		subi.w	#$30,x_pos(a1)
 		move.l	#Map_HCZWaterRushBlock,mappings(a1)
 		move.w	#make_art_tile(ArtTile_HCZMisc+$A,2,0),art_tile(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#$20,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#64/2,height_pixels(a1)
 		move.b	#4,render_flags(a1)
 		move.w	#$280,priority(a1)
 		move.b	#1,mapping_frame(a1)
@@ -54938,8 +54938,8 @@ loc_2E7C2:
 		move.w	#$300,priority(a0)
 		move.l	#Map_HCZWaterWall,mappings(a0)
 		move.w	#make_art_tile(ArtTile_HCZGeyser,2,0),art_tile(a0)
-		move.b	#$80,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		bset	#6,render_flags(a0)
 		move.w	#1,mainspr_childsprites(a0)
 		lea	sub2_x_pos(a0),a2
@@ -54978,8 +54978,8 @@ loc_2E83E:
 		add.w	d3,d0
 		move.w	d0,y_pos(a1)
 		move.w	#$380,priority(a1)
-		move.b	#$18,width_pixels(a1)
-		move.b	#$18,height_pixels(a1)
+		move.b	#48/2,width_pixels(a1)
+		move.b	#48/2,height_pixels(a1)
 		move.w	(a3)+,x_vel(a1)
 		move.w	(a3)+,y_vel(a1)
 		move.b	d1,mapping_frame(a1)
@@ -55038,8 +55038,8 @@ loc_2E8DA:
 loc_2E936:
 		move.b	d1,anim(a1)
 		move.w	#$380,priority(a1)
-		move.b	#$18,width_pixels(a1)
-		move.b	#$18,height_pixels(a1)
+		move.b	#48/2,width_pixels(a1)
+		move.b	#48/2,height_pixels(a1)
 		move.w	#$400,x_vel(a1)
 		move.w	#0,y_vel(a1)
 
@@ -55100,8 +55100,8 @@ loc_2E9C0:
 		move.w	x_pos(a0),x_pos(a1)
 		move.w	(Water_level).w,y_pos(a1)
 		move.w	#$200,priority(a1)
-		move.b	#$18,width_pixels(a1)
-		move.b	#$18,height_pixels(a1)
+		move.b	#48/2,width_pixels(a1)
+		move.b	#48/2,height_pixels(a1)
 		move.b	#8,anim(a1)
 
 loc_2EA32:
@@ -55206,8 +55206,8 @@ loc_2EB8A:
 		move.w	#$300,priority(a0)
 		move.l	#Map_HCZWaterWall,mappings(a0)
 		move.w	#make_art_tile(ArtTile_HCZGeyser,2,0),art_tile(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$60,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#192/2,height_pixels(a0)
 		move.w	#$60,$30(a0)
 		move.b	#$1C,(Player_1+anim).w
 		move.b	#$1C,(Player_2+anim).w
@@ -55252,8 +55252,8 @@ loc_2EC20:
 		add.w	d3,d0
 		move.w	d0,y_pos(a1)
 		move.w	#$280,priority(a1)
-		move.b	#$18,width_pixels(a1)
-		move.b	#$18,height_pixels(a1)
+		move.b	#48/2,width_pixels(a1)
+		move.b	#48/2,height_pixels(a1)
 		move.w	(a3)+,x_vel(a1)
 		move.w	(a3)+,y_vel(a1)
 		move.b	d1,mapping_frame(a1)
@@ -55339,8 +55339,8 @@ sub_2ED6A:
 		move.w	y_pos(a0),y_pos(a1)
 		subi.w	#$50,y_pos(a1)
 		move.w	#$380,priority(a1)
-		move.b	#$18,width_pixels(a1)
-		move.b	#$18,height_pixels(a1)
+		move.b	#48/2,width_pixels(a1)
+		move.b	#48/2,height_pixels(a1)
 		move.w	#make_art_tile(ArtTile_HCZGeyser+$30,2,0),art_tile(a1)
 		lsr.w	#4,d2
 		andi.w	#3,d2
@@ -55401,8 +55401,8 @@ Obj_HCZCGZFan:
 		addi.w	#$1C,y_pos(a0)
 		move.l	#Map_HCZWaterRushBlock,mappings(a0)
 		move.w	#make_art_tile(ArtTile_HCZMisc+$A,2,0),art_tile(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
 		move.w	a1,$3C(a0)
@@ -55419,8 +55419,8 @@ loc_2EFE0:
 		move.w	#make_art_tile(ArtTile_HCZMisc+$41,1,0),art_tile(a1)
 		ori.b	#4,render_flags(a1)
 		move.w	#$200,priority(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#$C,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#24/2,height_pixels(a1)
 		move.w	x_pos(a1),$40(a1)
 		move.b	subtype(a1),d0
 		andi.w	#$F,d0
@@ -55508,13 +55508,13 @@ loc_2F0EA:
 		move.l	#Map_Bubbler,mappings(a1)
 		move.w	#make_art_tile(ArtTile_Bubbles,0,0),art_tile(a1)
 		move.b	#$84,render_flags(a1)
-		move.b	#4,width_pixels(a1)
+		move.b	#8/2,width_pixels(a1)
 	if FixBugs
 		; This identifies the height without identifying the width twice.
-		move.b	#4,height_pixels(a1)
+		move.b	#8/2,height_pixels(a1)
 	else
 		; Bug: This is missing the height, and only really repeats what the previous line did.
-		move.b	#4,width_pixels(a1)
+		move.b	#8/2,width_pixels(a1)
 	endif
 		move.w	#$300,priority(a1)
 		move.w	x_pos(a0),x_pos(a1)
@@ -55693,8 +55693,8 @@ loc_2F322:
 		move.w	#$200,priority(a0)
 		move.l	#Map_HCZLargeFan,mappings(a0)
 		move.w	#make_art_tile(ArtTile_HCZLargeFan,1,0),art_tile(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.w	#8,$30(a0)
 		moveq	#signextendB(sfx_FanLatch),d0
 		jsr	(Play_SFX).l
@@ -55738,8 +55738,8 @@ loc_2F51C:
 		move.w	#make_art_tile(ArtTile_CGZMisc,3,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$200,priority(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#4,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#8/2,height_pixels(a0)
 		move.b	subtype(a0),d0
 		andi.w	#$F,d0
 		addq.w	#8,d0
@@ -55820,8 +55820,8 @@ Obj_HCZHandLauncher:
 		move.w	#$200,priority(a0)
 		move.l	#Map_HCZHandLauncher,mappings(a0)
 		move.w	#make_art_tile(ArtTile_HCZMisc+$1A,1,0),art_tile(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$40,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#128/2,height_pixels(a0)
 		move.w	y_pos(a0),$32(a0)
 		move.b	#6,mapping_frame(a0)
 		move.w	#$50,$30(a0)
@@ -55832,13 +55832,13 @@ Obj_HCZHandLauncher:
 		move.l	#Map_HCZHandLauncher,mappings(a1)
 		move.w	#make_art_tile(ArtTile_HCZMisc+$1A,1,0),art_tile(a1)
 		move.b	render_flags(a0),render_flags(a1)
-		move.b	#$20,width_pixels(a1)
+		move.b	#64/2,width_pixels(a1)
 	if FixBugs
 		; This identifies the height without overwriting the width value.
-		move.b	#$30,height_pixels(a1)
+		move.b	#96/2,height_pixels(a1)
 	else
 		; Bug: This is missing the height, and it overwrites what the previous line did.
-		move.b	#$30,width_pixels(a1)
+		move.b	#96/2,width_pixels(a1)
 	endif
 		move.w	#$280,priority(a1)
 		move.w	x_pos(a0),x_pos(a1)
@@ -56066,12 +56066,12 @@ loc_2F8EE:
 		moveq	#signextendB(sfx_Roll),d0
 		jsr	(Play_SFX).l
 		move.b	#0,anim(a1)
-		move.b	#$13,y_radius(a1)
-		move.b	#9,x_radius(a1)
+		move.b	#38/2,y_radius(a1)
+		move.b	#18/2,x_radius(a1)
 		bclr	#Status_Roll,status(a1)
 		cmpi.l	#Obj_Sonic,(a1)
 		beq.s	loc_2F92C
-		move.b	#$F,y_radius(a1)
+		move.b	#30/2,y_radius(a1)
 
 loc_2F92C:
 		move.b	#1,object_control(a1)
@@ -56116,9 +56116,9 @@ Map_HCZHandLauncher:
 		include "Levels/HCZ/Misc Object Data/Map - Hand Launcher.asm"
 ; ---------------------------------------------------------------------------
 byte_2FAA8:
-		dc.b  $10, $20
+		dc.b 32/2, 64/2
 		dc.w make_art_tile(ArtTile_HCZMisc+$A,2,0)
-		dc.b    8, $20
+		dc.b 16/2, 64/2
 		dc.w make_art_tile(ArtTile_CNZMisc+$C5,2,0)
 ; ---------------------------------------------------------------------------
 
@@ -56243,7 +56243,7 @@ Map_HCZCNZDoor:
 		include "Levels/HCZ/Misc Object Data/Map - (&CNZ) Door S3.asm"
 ; ---------------------------------------------------------------------------
 byte_2FC28:
-		dc.b  $20,   8
+		dc.b 64/2, 16/2
 		dc.w make_art_tile(ArtTile_CNZMisc+$C5,2,0)
 ; ---------------------------------------------------------------------------
 
@@ -56527,8 +56527,8 @@ loc_2FF44:
 		andi.b	#$FC,object_control(a1)
 		bset	#Status_InAir,status(a1)
 		move.b	#1,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		bclr	#Status_RollJump,status(a1)
@@ -56715,8 +56715,8 @@ Obj_HCZConveryorSpike:
 		move.w	#make_art_tile(ArtTile_HCZSpikeBall,1,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.b	#$8B,collision_flags(a0)
 		move.w	x_pos(a0),$30(a0)
 		move.w	y_pos(a0),$32(a0)
@@ -56830,8 +56830,8 @@ Obj_CNZBalloon:
 		move.w	#make_art_tile(ArtTile_CNZMisc,0,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.b	#$D7,collision_flags(a0)
 		move.w	y_pos(a0),$32(a0)
 		move.b	subtype(a0),d0
@@ -56953,8 +56953,8 @@ Obj_CNZCannon:
 		move.w	#make_art_tile(ArtTile_CNZMisc+$23,2,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$30,width_pixels(a0)
-		move.b	#$30,height_pixels(a0)
+		move.b	#96/2,width_pixels(a0)
+		move.b	#96/2,height_pixels(a0)
 		move.b	#9,mapping_frame(a0)
 		bset	#6,render_flags(a0)
 		move.w	#1,mainspr_childsprites(a0)
@@ -57078,8 +57078,8 @@ sub_308B4:
 		move.b	#$81,object_control(a1)
 		bset	#Status_Roll,status(a1)
 		bset	#Status_InAir,status(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		move.b	#1,(a2)
 
@@ -57211,9 +57211,9 @@ Obj_CNZRisingPlatform:
 		move.w	#make_art_tile(ArtTile_CNZMisc+$6D,2,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$30,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
-		move.b	#6,y_radius(a0)
+		move.b	#96/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
+		move.b	#12/2,y_radius(a0)
 		move.l	#loc_30C0E,(a0)
 
 loc_30C0E:
@@ -57296,8 +57296,8 @@ Obj_CNZTrapDoor:
 		move.w	#make_art_tile(ArtTile_CNZMisc+$9F,2,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.l	#loc_30D5C,(a0)
 
 loc_30D5C:
@@ -57347,8 +57347,8 @@ Obj_CNZLightBulb:
 		move.w	#make_art_tile(ArtTile_CNZMisc+$B3,2,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		tst.b	(Water_flag).w
 		bne.s	loc_30E30
 		move.l	#loc_30E4C,(a0)
@@ -57377,8 +57377,8 @@ Obj_CNZHoverFan:
 		move.w	#make_art_tile(ArtTile_CNZMisc+$97,2,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	x_pos(a0),$30(a0)
 		move.b	subtype(a0),d0
 		move.b	d0,d1
@@ -57716,8 +57716,8 @@ Obj_CNZCylinder:
 		move.w	#make_art_tile(ArtTile_CNZMisc+$3D,2,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.w	x_pos(a0),$2E(a0)
 		move.w	y_pos(a0),$30(a0)
 		move.b	subtype(a0),d0
@@ -58142,8 +58142,8 @@ loc_31710:
 		andi.b	#button_A_mask|button_B_mask|button_C_mask,d5
 		beq.s	loc_31764
 		move.b	#1,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		move.w	y_vel(a0),y_vel(a1)
@@ -58195,8 +58195,8 @@ Obj_HCZSpinningColumn:
 		move.w	#make_art_tile(ArtTile_HCZ2BlockPlat+$18,2,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.w	x_pos(a0),$2E(a0)
 		move.w	y_pos(a0),$30(a0)
 		move.b	subtype(a0),d0
@@ -58385,8 +58385,8 @@ loc_31A98:
 		andi.b	#button_A_mask|button_B_mask|button_C_mask,d5
 		beq.w	loc_31764
 		move.b	#1,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		move.w	y_vel(a0),y_vel(a1)
@@ -58775,14 +58775,14 @@ loc_31EE4:
 ; ---------------------------------------------------------------------------
 
 Obj_CGZTriangleBumpers:
-		move.b	#8,width_pixels(a0)
-		move.b	#$40,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#128/2,height_pixels(a0)
 		move.b	subtype(a0),d0
 		lsr.b	#4,d0
 		andi.b	#7,d0
 		move.b	d0,mapping_frame(a0)
 		beq.s	loc_31F1C
-		move.b	#$80,height_pixels(a0)
+		move.b	#256/2,height_pixels(a0)
 
 loc_31F1C:
 		move.l	#loc_31F22,(a0)
@@ -58912,8 +58912,8 @@ Obj_Bumper:
 		move.l	#Map_Bumper,mappings(a0)
 		move.w	#make_art_tile(ArtTile_CNZMisc+$13,2,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.b	#$D7,collision_flags(a0)
 		move.w	x_pos(a0),$30(a0)
@@ -60030,8 +60030,8 @@ loc_32C36:
 loc_32C48:
 		move.b	#0,angle(a1)
 		bclr	#Status_Roll,status(a1)
-		move.b	#$13,y_radius(a1)
-		move.b	#9,x_radius(a1)
+		move.b	#38/2,y_radius(a1)
+		move.b	#18/2,x_radius(a1)
 		move.w	#1,anim(a1)	; and prev_anim
 		bclr	#Status_OnObj,status(a1)
 		bclr	d6,status(a0)
@@ -60139,8 +60139,8 @@ loc_32D90:
 loc_32D9C:
 		move.b	#0,angle(a1)
 		bclr	#Status_Roll,status(a1)
-		move.b	#$13,y_radius(a1)
-		move.b	#9,x_radius(a1)
+		move.b	#38/2,y_radius(a1)
+		move.b	#18/2,x_radius(a1)
 		move.w	#1,anim(a1)	; and prev_anim
 		bclr	#Status_OnObj,status(a1)
 		bclr	d6,status(a0)
@@ -60426,8 +60426,8 @@ loc_330C6:
 
 loc_330D4:
 		bclr	#Status_Roll,status(a1)
-		move.b	#$13,y_radius(a1)
-		move.b	#9,x_radius(a1)
+		move.b	#38/2,y_radius(a1)
+		move.b	#18/2,x_radius(a1)
 		move.w	#1,anim(a1)	; and prev_anim
 		bclr	#Status_OnObj,status(a1)
 		bclr	d6,status(a0)
@@ -60513,8 +60513,8 @@ Obj_MGZSwingingPlatform:
 		move.l	#Map_MGZSwingingPlatform,mappings(a0)
 		move.w	#make_art_tile(ArtTile_MGZMisc1,2,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.w	#$200,priority(a0)
 		move.w	x_pos(a0),$30(a0)
 		move.w	y_pos(a0),$32(a0)
@@ -60525,8 +60525,8 @@ Obj_MGZSwingingPlatform:
 		move.l	#Map_MGZSwingingPlatform,mappings(a1)
 		move.w	#make_art_tile(ArtTile_MGZMisc1,2,0),art_tile(a1)
 		move.b	#4,render_flags(a1)
-		move.b	#$50,width_pixels(a1)
-		move.b	#$50,height_pixels(a1)
+		move.b	#160/2,width_pixels(a1)
+		move.b	#160/2,height_pixels(a1)
 		move.w	#$280,priority(a1)
 		move.w	x_pos(a0),x_pos(a1)
 		move.w	y_pos(a0),y_pos(a1)
@@ -60620,8 +60620,8 @@ Obj_MGZSwingingSpikeBall:
 		move.l	#Map_MGZSwingingSpikeBall,mappings(a0)
 		move.w	#make_art_tile(ArtTile_MGZMisc1,1,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.w	#$200,priority(a0)
 		move.w	x_pos(a0),$30(a0)
 		move.w	y_pos(a0),$32(a0)
@@ -60633,8 +60633,8 @@ Obj_MGZSwingingSpikeBall:
 		move.l	#Map_MGZSwingingSpikeBall,mappings(a1)
 		move.w	#make_art_tile(ArtTile_MGZMisc1,1,0),art_tile(a1)
 		move.b	render_flags(a0),render_flags(a1)
-		move.b	#$50,width_pixels(a1)
-		move.b	#$50,height_pixels(a1)
+		move.b	#160/2,width_pixels(a1)
+		move.b	#160/2,height_pixels(a1)
 		move.w	#$280,priority(a1)
 		move.w	x_pos(a0),x_pos(a1)
 		move.w	y_pos(a0),y_pos(a1)
@@ -60813,8 +60813,8 @@ Obj_MGZHeadTrigger:
 		move.w	#make_art_tile(ArtTile_MGZMisc2,1,1),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$38,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#112/2,height_pixels(a0)
 		move.b	#2,mapping_frame(a0)
 		move.b	#$17,collision_flags(a0)
 		move.b	#3,collision_property(a0)
@@ -60895,8 +60895,8 @@ loc_336DC:
 		move.l	mappings(a0),mappings(a1)
 		move.w	art_tile(a0),art_tile(a1)
 		move.w	#$200,priority(a1)
-		move.b	#8,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#16/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 		move.b	#2,anim(a1)
 
 loc_3371E:
@@ -60922,8 +60922,8 @@ loc_33726:
 		move.w	art_tile(a0),art_tile(a1)
 		andi.w	#drawing_mask,art_tile(a1)
 		move.w	#$300,priority(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#4,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#8/2,height_pixels(a1)
 		move.b	#$9B,collision_flags(a1)
 		move.w	#-$400,x_vel(a1)
 		btst	#0,status(a0)
@@ -60962,9 +60962,9 @@ Map_MGZHeadTrigger:
 		include "Levels/MGZ/Misc Object Data/Map - Head Trigger.asm"
 ; ---------------------------------------------------------------------------
 byte_33868:
-		dc.b  $40, $1E,   0, $40
-		dc.b  $20, $40,   1, $40
-		dc.b  $20, $40,   1, $40
+		dc.b 128/2, 60/2,   0, $40
+		dc.b 64/2, 128/2,   1, $40
+		dc.b 64/2, 128/2,   1, $40
 		even
 ; ---------------------------------------------------------------------------
 
@@ -61078,8 +61078,8 @@ Obj_MGZMovingSpikePlatform:
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$200,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$30,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#96/2,height_pixels(a0)
 		move.w	x_pos(a0),$30(a0)
 		move.w	y_pos(a0),$32(a0)
 		btst	#0,status(a0)
@@ -61168,8 +61168,8 @@ Obj_MGZPulley:
 		move.l	#Map_MGZPulley,mappings(a0)
 		move.w	#make_art_tile(ArtTile_MGZMisc1,1,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.w	#$280,priority(a0)
 		bset	#6,render_flags(a0)
 		move.w	#1,mainspr_childsprites(a0)
@@ -61188,8 +61188,8 @@ Obj_MGZPulley:
 		move.l	mappings(a0),mappings(a1)
 		move.w	art_tile(a0),art_tile(a1)
 		move.b	render_flags(a0),render_flags(a1)
-		move.b	#$60,width_pixels(a1)
-		move.b	#$C0,height_pixels(a1)
+		move.b	#192/2,width_pixels(a1)
+		move.b	#384/2,height_pixels(a1)
 		move.w	#$300,priority(a1)
 		move.w	x_pos(a0),$12(a1)
 		move.w	x_pos(a0),x_pos(a1)
@@ -61328,8 +61328,8 @@ sub_33E82:
 loc_33EBC:
 		move.w	#-$600,y_vel(a1)
 		bset	#Status_InAir,status(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		rts
@@ -61530,12 +61530,12 @@ Obj_MGZTopPlatform:
 		move.w	#make_art_tile(ArtTile_MGZMisc1,1,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
-		move.b	#$1F,y_radius(a0)
-		move.b	#$18,x_radius(a0)
-		move.b	#$1F,default_y_radius(a0)
-		move.b	#$18,default_x_radius(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
+		move.b	#62/2,y_radius(a0)
+		move.b	#48/2,x_radius(a0)
+		move.b	#62/2,default_y_radius(a0)
+		move.b	#48/2,default_x_radius(a0)
 		move.w	x_pos(a0),$30(a0)
 		move.w	y_pos(a0),$32(a0)
 		move.b	#$C,top_solid_bit(a0)
@@ -61679,8 +61679,8 @@ loc_34362:
 		move.b	angle(a0),d0
 		add.b	d1,d0
 		move.w	d0,-(sp)
-		move.b	#$13,y_radius(a0)
-		move.b	#$18,x_radius(a0)
+		move.b	#38/2,y_radius(a0)
+		move.b	#48/2,x_radius(a0)
 		subi.w	#$C,y_pos(a0)
 		jsr	(sub_10A10).l
 		addi.w	#$C,y_pos(a0)
@@ -61737,8 +61737,8 @@ loc_34400:
 
 
 sub_34406:
-		move.b	#$C,y_radius(a0)
-		move.b	#$A,x_radius(a0)
+		move.b	#24/2,y_radius(a0)
+		move.b	#20/2,x_radius(a0)
 		moveq	#3,d0
 		move.b	d0,(Primary_Angle).w
 		move.b	d0,(Secondary_Angle).w
@@ -61902,8 +61902,8 @@ loc_34554:
 		beq.w	loc_345BA
 		move.w	#-$680,y_vel(a1)
 		move.b	#1,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		move.w	#sfx_Jump,d0
@@ -62157,8 +62157,8 @@ loc_34810:
 		beq.w	loc_3498A
 		cmpi.b	#-$40,d0
 		beq.w	loc_34A0C
-		move.b	#$C,y_radius(a0)
-		move.b	#$18,x_radius(a0)
+		move.b	#24/2,y_radius(a0)
+		move.b	#48/2,x_radius(a0)
 		jsr	(sub_1100E).l
 		tst.w	d1
 		bpl.s	loc_34862
@@ -62173,8 +62173,8 @@ loc_34862:
 		move.w	#0,x_vel(a0)
 
 loc_34876:
-		move.b	#$1F,y_radius(a0)
-		move.b	#$A,x_radius(a0)
+		move.b	#62/2,y_radius(a0)
+		move.b	#20/2,x_radius(a0)
 		jsr	(Sonic_CheckFloor).l
 		tst.w	d1
 		bpl.s	locret_348FE
@@ -62226,8 +62226,8 @@ locret_348FE:
 ; ---------------------------------------------------------------------------
 
 loc_34900:
-		move.b	#$C,y_radius(a0)
-		move.b	#$18,x_radius(a0)
+		move.b	#24/2,y_radius(a0)
+		move.b	#48/2,x_radius(a0)
 		jsr	(sub_1100E).l
 		tst.w	d1
 		bpl.s	loc_34930
@@ -62239,8 +62239,8 @@ loc_34900:
 		move.w	y_vel(a0),ground_vel(a0)
 
 loc_34930:
-		move.b	#$1F,y_radius(a0)
-		move.b	#$A,x_radius(a0)
+		move.b	#62/2,y_radius(a0)
+		move.b	#20/2,x_radius(a0)
 		jsr	(sub_10EB6).l
 		tst.w	d1
 		bpl.s	loc_34958
@@ -62271,8 +62271,8 @@ locret_34988:
 ; ---------------------------------------------------------------------------
 
 loc_3498A:
-		move.b	#$C,y_radius(a0)
-		move.b	#$18,x_radius(a0)
+		move.b	#24/2,y_radius(a0)
+		move.b	#48/2,x_radius(a0)
 		jsr	(sub_1100E).l
 		tst.w	d1
 		bpl.s	loc_349AA
@@ -62287,8 +62287,8 @@ loc_349AA:
 		move.w	#0,x_vel(a0)
 
 loc_349BE:
-		move.b	#$1F,y_radius(a0)
-		move.b	#$A,x_radius(a0)
+		move.b	#62/2,y_radius(a0)
+		move.b	#20/2,x_radius(a0)
 		jsr	(sub_10EB6).l
 		tst.w	d1
 		bpl.s	locret_34A0A
@@ -62315,8 +62315,8 @@ locret_34A0A:
 ; ---------------------------------------------------------------------------
 
 loc_34A0C:
-		move.b	#$C,y_radius(a0)
-		move.b	#$18,x_radius(a0)
+		move.b	#24/2,y_radius(a0)
+		move.b	#48/2,x_radius(a0)
 		jsr	(sub_10D76).l
 		tst.w	d1
 		bpl.s	loc_34A3C
@@ -62328,8 +62328,8 @@ loc_34A0C:
 		move.w	y_vel(a0),ground_vel(a0)
 
 loc_34A3C:
-		move.b	#$1F,y_radius(a0)
-		move.b	#$A,x_radius(a0)
+		move.b	#62/2,y_radius(a0)
+		move.b	#20/2,x_radius(a0)
 		jsr	(sub_10EB6).l
 		tst.w	d1
 		bpl.s	loc_34A64
@@ -62825,8 +62825,8 @@ Obj_MGZTopLauncher:
 		move.w	#make_art_tile(ArtTile_MGZMisc2,2,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$200,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.b	#2,mapping_frame(a0)
 		move.w	#$10,$30(a0)
 		move.w	#$C00,d0
@@ -62897,8 +62897,8 @@ Obj_CGZBladePlatform:
 		move.w	#make_art_tile(ArtTile_CGZMisc,3,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.w	y_pos(a0),$32(a0)
 		bset	#7,status(a0)
 		jsr	(AllocateObjectAfterCurrent).l
@@ -62989,8 +62989,8 @@ Obj_BPZElephantBlock:
 		move.w	#make_art_tile(ArtTile_BPZMisc,0,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$30,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#96/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	x_pos(a0),$30(a0)
 		bset	#6,render_flags(a0)
 		move.w	#1,mainspr_childsprites(a0)
@@ -63109,8 +63109,8 @@ Obj_BPZBalloon:
 		move.w	#make_art_tile(ArtTile_BPZMisc,3,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$200,priority(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.b	#$D7,collision_flags(a0)
 		move.l	#loc_35344,(a0)
 
@@ -63194,12 +63194,12 @@ Obj_DPZDisolvingSandBar:
 		move.w	#make_art_tile(ArtTile_DPZMisc,2,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$200,priority(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		tst.b	subtype(a0)
 		beq.s	loc_3550C
 		move.l	#Map_DPZDissolvingSandBar2,mappings(a0)
-		move.b	#$30,width_pixels(a0)
+		move.b	#96/2,width_pixels(a0)
 		move.b	#$F,$3D(a0)
 
 loc_3550C:
@@ -63274,8 +63274,8 @@ Obj_DPZButton:
 		move.w	#make_art_tile(ArtTile_DPZMisc,2,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.l	#loc_35860,(a0)
 
 loc_35860:
@@ -63329,10 +63329,10 @@ Obj_2PItem:
 		move.w	#make_art_tile(ArtTile_2PArt_3,0,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
-		move.b	#4,x_radius(a0)
-		move.b	#8,y_radius(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
+		move.b	#8/2,x_radius(a0)
+		move.b	#16/2,y_radius(a0)
 		move.w	x_pos(a0),$30(a0)
 		move.w	y_pos(a0),$32(a0)
 		move.b	subtype(a0),angle(a0)
@@ -64000,8 +64000,8 @@ Obj_2PGoalMarker:
 		move.w	#make_art_tile(ArtTile_2PStartPost,0,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.w	x_pos(a0),$30(a0)
 		move.w	y_pos(a0),$32(a0)
 		moveq	#0,d0
@@ -64342,8 +64342,8 @@ loc_365CC:
 		move.l	#Map_2PLapNumbers,mappings(a0)
 		move.w	#make_art_tile(ArtTile_2PLapNum,0,1),art_tile(a0)
 		move.w	#0,priority(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.w	#$190,x_pos(a0)
 		move.w	#$98,y_pos(a0)
 		tst.b	subtype(a0)
@@ -64398,8 +64398,8 @@ loc_366CC:
 		move.l	#Map_2PNeonDisplay,mappings(a0)
 		move.w	#make_art_tile(ArtTile_2PLapNum+$56,0,1),art_tile(a0)
 		move.w	#0,priority(a0)
-		move.b	#$80,width_pixels(a0)
-		move.b	#$28,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#80/2,height_pixels(a0)
 		move.l	#loc_366FE,(a0)
 		tst.b	(Not_ghost_flag).w
 		bne.s	loc_366FE
@@ -64732,8 +64732,8 @@ loc_36A4A:
 		move.l	#Map_2PNeonDisplay,mappings(a0)
 		move.w	#make_art_tile(ArtTile_2PLapNum+$56,0,1),art_tile(a0)
 		move.w	#0,priority(a0)
-		move.b	#$80,width_pixels(a0)
-		move.b	#$28,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#80/2,height_pixels(a0)
 		move.w	#$120,x_pos(a0)
 		move.w	#$B8,y_pos(a0)
 		move.b	#7,anim(a0)
@@ -64760,8 +64760,8 @@ loc_37220:
 		move.l	#Map_2PTime_P1_RAM,mappings(a0)
 		move.w	#make_art_tile(ArtTile_2PTime,0,1),art_tile(a0)
 		move.w	#0,priority(a0)
-		move.b	#$40,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$C8,x_pos(a0)
 		move.w	#$90,y_pos(a0)
 		bset	#3,render_flags(a0)
@@ -64796,8 +64796,8 @@ loc_3729E:
 		move.l	#Map_2PTime_P2_RAM,mappings(a0)
 		move.w	#make_art_tile(ArtTile_2PTime,0,1),art_tile(a0)
 		move.w	#0,priority(a0)
-		move.b	#$40,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$C8,x_pos(a0)
 		move.w	#$90,y_pos(a0)
 		bset	#4,render_flags(a0)
@@ -64931,8 +64931,8 @@ loc_37454:
 		move.l	#Map_2PItemIcon,mappings(a0)
 		move.w	#make_art_tile(ArtTile_2PLapNum+$50,0,1),art_tile(a0)
 		move.w	#0,priority(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$120,x_pos(a0)
 		move.w	#$E0,y_pos(a0)
 		tst.b	subtype(a0)
@@ -64996,8 +64996,8 @@ Map_2PItemIcon:
 		move.l	#Map_2PPosition,mappings(a0)
 		move.w	#make_art_tile(ArtTile_2PPosIcon,0,1),art_tile(a0)
 		move.w	#0,priority(a0)
-		move.b	#4,width_pixels(a0)
-		move.b	#4,height_pixels(a0)
+		move.b	#8/2,width_pixels(a0)
+		move.b	#8/2,height_pixels(a0)
 		tst.b	subtype(a0)
 		beq.s	loc_375D6
 		tst.b	(Not_ghost_flag).w
@@ -65075,10 +65075,10 @@ Obj_EMZDripper:
 		move.w	#make_art_tile(ArtTile_EMZMisc,3,0),art_tile(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
-		move.b	#4,x_radius(a0)
-		move.b	#4,y_radius(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
+		move.b	#8/2,x_radius(a0)
+		move.b	#8/2,y_radius(a0)
 		btst	#0,status(a0)
 		beq.s	loc_376DC
 		move.w	#make_art_tile(ArtTile_EMZMisc,2,1),art_tile(a0)
@@ -65199,10 +65199,10 @@ Obj_WaterDrop:
 		move.w	#make_art_tile(ArtTile_HCZ2Slide,1,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#0,priority(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
-		move.b	#8,x_radius(a0)
-		move.b	#7,y_radius(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
+		move.b	#16/2,x_radius(a0)
+		move.b	#14/2,y_radius(a0)
 		move.b	#6,mapping_frame(a0)
 		move.l	#loc_3784C,(a0)
 
@@ -65310,8 +65310,8 @@ Obj_HCZWaterSplash:
 loc_379B4:
 		ori.b	#4,render_flags(a0)
 		move.w	#$300,priority(a0)
-		move.b	#$A0,width_pixels(a0)
-		move.b	#$80,height_pixels(a0)
+		move.b	#320/2,width_pixels(a0)
+		move.b	#256/2,height_pixels(a0)
 		move.b	#-1,$31(a0)
 		move.b	#0,status(a0)
 		bset	#6,render_flags(a0)
@@ -65332,8 +65332,8 @@ loc_37A0A:
 		move.w	#make_art_tile(ArtTile_HCZWaterSplash,2,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
 		move.w	#$300,priority(a0)
-		move.b	#$28,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#80/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.b	#-1,$30(a0)
 		move.l	#loc_37A3C,(a0)
 
@@ -65358,7 +65358,7 @@ loc_37A52:
 		add.w	d0,d1
 		addi.l	#ArtUnc_HCZWaterSplash,d1
 		move.w	#tiles_to_bytes(ArtTile_HCZWaterSplash),d2
-		move.w	#$180,d3
+		move.w	#$300/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 loc_37A84:
@@ -65404,7 +65404,7 @@ loc_37AD0:
 		move.w	#tiles_to_bytes(ArtTile_HCZ1WaterSplash2),d2
 
 loc_37AFC:
-		move.w	#$C0,d3
+		move.w	#$180/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 loc_37B06:
@@ -65538,8 +65538,8 @@ loc_37C2A:
 		move.w	#-$680,y_vel(a1)
 		bset	#Status_InAir,status(a1)
 		move.b	#1,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		rts
@@ -65575,8 +65575,8 @@ loc_37CDC:
 
 loc_37CEE:
 		move.b	#4,render_flags(a0)
-		move.b	#$80,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.w	y_pos(a0),d2
 		move.w	d2,$3C(a0)
 		move.w	x_pos(a0),d3
@@ -65624,8 +65624,8 @@ sub_37D54:
 		move.b	render_flags(a0),render_flags(a1)
 		move.w	priority(a0),priority(a1)
 		bset	#6,render_flags(a1)
-		move.b	#$40,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#128/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 		move.w	d1,mainspr_childsprites(a1)
 		subq.b	#1,d1
 		lea	sub2_x_pos(a1),a2
@@ -66571,8 +66571,8 @@ loc_38756:
 		addq.b	#2,(a4)
 		move.b	#1,object_control(a1)
 		move.b	#2,anim(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		bclr	#Status_Push,status(a1)
@@ -66603,8 +66603,8 @@ loc_38796:
 		addq.b	#2,(a4)
 		move.b	#1,object_control(a1)
 		move.b	#2,anim(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		bclr	#Status_Push,status(a1)
@@ -66802,8 +66802,8 @@ loc_389EC:
 		move.w	#make_art_tile(ArtTile_Player_1,0,0),art_tile(a0)
 		move.l	#Map_SonicSnowboard,mappings(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.b	#6,mapping_frame(a0)
 		move.w	#1,anim(a0)
@@ -67042,8 +67042,8 @@ Obj_LevelIntroICZ1:
 		move.w	#$800,ground_vel(a1)
 		bset	#Status_InAir,status(a1)
 		move.b	#0,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		move.b	#1,(Ctrl_1_locked).w
@@ -67055,8 +67055,8 @@ Obj_LevelIntroICZ1:
 		move.l	#Map_Snowboard,mappings(a0)
 		move.w	#make_art_tile(ArtTile_S3Snowboard,0,0),art_tile(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.b	#8,mapping_frame(a0)
 		move.w	#$C0,x_pos(a0)
@@ -67208,8 +67208,8 @@ sub_38F22:
 		move.w	#make_art_tile(ArtTile_SnowboardDust,0,0),art_tile(a1)
 		move.l	#Map_SnowboardDust,mappings(a1)
 		move.w	#$100,priority(a1)
-		move.b	#4,width_pixels(a1)
-		move.b	#4,height_pixels(a1)
+		move.b	#8/2,width_pixels(a1)
+		move.b	#8/2,height_pixels(a1)
 		move.b	#$84,render_flags(a1)
 		move.w	#1,anim(a1)
 		move.w	x_pos(a2),x_pos(a1)
@@ -67379,8 +67379,8 @@ Obj_LevelIntroICZ1Tails:
 		move.w	#$800,ground_vel(a1)
 		bset	#Status_InAir,status(a1)
 		move.b	#0,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		move.b	#3,object_control(a1)
@@ -70498,7 +70498,7 @@ Obj_AIZTransitionFloor:
 		move.l	#Delete_Current_Sprite,(a0)
 
 loc_3B1D8:
-		move.b	#$A0,width_pixels(a0)
+		move.b	#320/2,width_pixels(a0)
 		bset	#7,status(a0)
 		move.w	#$A0+$B,d1
 		moveq	#$10,d2
@@ -71134,8 +71134,8 @@ locret_3B8B4:
 Obj_BattleshipPropeller:
 		move.l	#Obj_BattleshipPropellerMain,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$20,height_pixels(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.w	#make_art_tile(ArtTile_AIZ2Bombership,0,0),art_tile(a0)
 		move.l	#Map_AIZShipPropeller,mappings(a0)
@@ -71157,11 +71157,11 @@ loc_3B8F6:
 Obj_AIZShipBomb:
 		move.l	#Obj_AIZShipBombMain,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$18,width_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.w	#make_art_tile(ArtTile_AIZ2Bombership,0,0),art_tile(a0)
 		move.l	#Map_AIZ2BombExplode,mappings(a0)
-		move.b	#$10,y_radius(a0)
+		move.b	#32/2,y_radius(a0)
 		move.w	#$A60,$30(a0)
 		move.w	#6,$32(a0)
 
@@ -71269,7 +71269,7 @@ Obj_AIZBombExplosion:
 loc_3BA40:
 		move.l	#Obj_AIZBombExplosionAnim,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$20,width_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
 		move.w	#make_art_tile(ArtTile_AIZ2Bombership,0,0),art_tile(a0)
 		move.l	#Map_AIZ2BombExplode,mappings(a0)
 		move.b	#$8B,collision_flags(a0)
@@ -72826,7 +72826,7 @@ loc_3CF2E:
 		move.w	$2E(a0),d0		; Get vertical position
 		add.w	(a1),d0			; Add it to scroll value to get final Y position
 		move.w	d0,y_pos(a0)
-		move.b	#$10,width_pixels(a0)	; Set up width
+		move.b	#32/2,width_pixels(a0)	; Set up width
 		bset	#7,status(a0)		; Make it invisible
 		moveq	#$1B,d1
 		moveq	#$40,d2
@@ -75116,7 +75116,7 @@ loc_3E56E:
 		move.w	#$3BC0,d4
 		move.w	d4,x_pos(a0)
 		move.w	#$100,y_pos(a0)
-		move.b	#$40,width_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
 		bset	#7,status(a0)
 		moveq	#$4B,d1
 		move.w	#$100,d2
@@ -76366,8 +76366,8 @@ Obj_Continue_SonicWTails:
 		move.l	#Map_ContinueSprites,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Continue_Misc,0,0),art_tile(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#$14,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#40/2,height_pixels(a0)
 		move.w	#$118,x_pos(a0)
 		move.w	#$120,y_pos(a0)
 		move.l	#loc_3F25A,(a0)
@@ -76484,8 +76484,8 @@ Obj_Continue_TailsWSonic:
 		move.l	#Map_ContinueSprites,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Continue_Misc,0,0),art_tile(a0)
 		move.w	#$200,priority(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$14,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#40/2,height_pixels(a0)
 		move.w	#$12C,x_pos(a0)
 		move.w	#$120,y_pos(a0)
 		move.l	#loc_3F390,(a0)
@@ -76626,8 +76626,8 @@ loc_3F500:
 		move.w	#make_art_tile(ArtTile_Continue_Misc,2,0),art_tile(a0)
 		move.w	#$280,priority(a0)
 		move.b	#7,mapping_frame(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.w	#$120,x_pos(a0)
 		move.w	#$F5,y_pos(a0)
 		move.l	#loc_3F538,(a0)
@@ -76640,8 +76640,8 @@ loc_3F53E:
 		move.l	#Map_ContinueIcons,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Continue_Icons,0,0),art_tile(a0)
 		move.w	#$280,priority(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		bsr.w	sub_3F630
 		move.w	#$D8,y_pos(a0)
 		move.l	#loc_3F572,(a0)
@@ -76663,8 +76663,8 @@ Obj_3F58E:
 		move.l	#Map_ContinueIcons,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Continue_Icons,0,0),art_tile(a0)
 		move.w	#$280,priority(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.l	#loc_3F5B4,(a0)
 
 loc_3F5B4:
@@ -77049,8 +77049,8 @@ loc_4069E:
 		move.l	#Map_EndingGraphics,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Ending_Sprites,2,1),art_tile(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$40,width_pixels(a0)
-		move.b	#$40,height_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
+		move.b	#128/2,height_pixels(a0)
 		move.b	#0,mapping_frame(a0)
 		move.w	#$120,x_pos(a0)
 		move.w	#$40,y_pos(a0)
@@ -77133,8 +77133,8 @@ loc_4078C:
 		move.l	#Map_EndingGraphics,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Ending_Sprites,3,1),art_tile(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#1,mapping_frame(a0)
 		move.w	#$100,x_pos(a0)
 		move.w	#$11C,y_pos(a0)
@@ -77168,8 +77168,8 @@ loc_407FC:
 		move.l	#Map_EndingGraphics,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Ending_Sprites,3,1),art_tile(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#1,mapping_frame(a0)
 		bset	#0,render_flags(a0)
 		move.w	#$140,x_pos(a0)
@@ -77188,8 +77188,8 @@ loc_40854:
 		move.l	#Map_EndingGraphics,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Ending_Sprites,3,1),art_tile(a0)
 		move.w	#$180,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.b	#1,mapping_frame(a0)
 		bset	#0,render_flags(a0)
 
@@ -77204,8 +77204,8 @@ loc_40896:
 		move.l	#Map_EndingGraphics,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Ending_Sprites,2,1),art_tile(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$14,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#40/2,height_pixels(a0)
 		move.b	#$C,mapping_frame(a0)
 		move.w	#$12C,x_pos(a0)
 		move.w	#$E8,y_pos(a0)
@@ -77250,8 +77250,8 @@ loc_40930:
 		move.l	#Map_AIZIntroEmeralds,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Ending_Emeralds,3,1),art_tile(a0)
 		move.w	#$80,priority(a0)
-		move.b	#4,width_pixels(a0)
-		move.b	#4,height_pixels(a0)
+		move.b	#8/2,width_pixels(a0)
+		move.b	#8/2,height_pixels(a0)
 		moveq	#0,d0
 		move.b	subtype(a0),d0
 		add.w	d0,d0
@@ -77287,8 +77287,8 @@ loc_409A2:
 		move.l	#Map_EndingGraphics,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Ending_Sprites,2,1),art_tile(a0)
 		move.w	#$180,priority(a0)
-		move.b	#$14,width_pixels(a0)
-		move.b	#$1C,height_pixels(a0)
+		move.b	#40/2,width_pixels(a0)
+		move.b	#56/2,height_pixels(a0)
 		move.b	#$E,mapping_frame(a0)
 		move.w	#$118,x_pos(a0)
 		move.w	#$E0,y_pos(a0)
@@ -79811,7 +79811,7 @@ loc_4474C:
 		lea	ObjSlot_CutsceneKnux(pc),a1
 		jsr	(SetUp_ObjAttributesSlotted).l
 		bclr	#7,art_tile(a0)
-		move.b	#$13,y_radius(a0)
+		move.b	#38/2,y_radius(a0)
 		move.b	#8,mapping_frame(a0)
 		move.w	#$1400,x_pos(a0)
 		move.w	#$440,y_pos(a0)
@@ -80045,7 +80045,7 @@ loc_44A1A:
 		clr.b	anim_frame_timer(a0)
 		clr.b	anim_frame(a0)
 		move.b	#8,mapping_frame(a0)
-		move.b	#$13,y_radius(a0)
+		move.b	#38/2,y_radius(a0)
 		rts
 ; ---------------------------------------------------------------------------
 
@@ -80080,7 +80080,7 @@ loc_44A78:
 		movea.w	parent3(a0),a1
 		btst	#7,status(a1)
 		bne.s	CutsceneKnux_Delete
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		moveq	#$13,d1
 		move.w	#$20,d2
 		move.w	#$40,d3
@@ -80347,7 +80347,7 @@ loc_44DD8:
 		movea.w	parent3(a0),a1
 		btst	#7,status(a1)
 		bne.s	loc_44DFE
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		moveq	#$13,d1
 		move.w	#$100,d2
 		move.w	#$200,d3
@@ -81281,8 +81281,8 @@ loc_45888:
 		move.w	#make_art_tile(ArtTile_Player_1,0,0),art_tile(a0)
 		move.w	#$280,priority(a0)
 		move.b	#$BA,mapping_frame(a0)
-		move.b	#$40,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.w	#$60,x_pos(a0)
 		move.w	#$30,y_pos(a0)
 		move.w	#$40,$2E(a0)
@@ -81507,13 +81507,13 @@ loc_45B56:
 		move.l	#Map_AIZIntroPlane,mappings(a0)
 		move.w	#make_art_tile(ArtTile_AIZIntroPlane,0,0),art_tile(a0)
 		move.w	#$280,priority(a0)
-		move.b	#$40,width_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
 	if FixBugs
 		; This identifies the height without overwriting the width value.
-		move.b	#$20,height_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 	else
 		; Bug: This is missing the height, and it overwrites what the previous line did.
-		move.b	#$20,width_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
 	endif
 		jsr	Swing_Setup1(pc)
 		lea	(ArtKosM_AIZIntroPlane).l,a1
@@ -81560,13 +81560,13 @@ loc_45C00:
 		move.l	#Map_AIZIntroPlane,mappings(a0)
 		move.w	#make_art_tile(ArtTile_AIZIntroPlane,0,0),art_tile(a0)
 		move.w	#$280,priority(a0)
-		move.b	#4,width_pixels(a0)
+		move.b	#8/2,width_pixels(a0)
 	if FixBugs
 		; This identifies the height without overwriting the width value.
-		move.b	#$C,height_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 	else
 		; Bug: This is missing the height, and it overwrites what the previous line did.
-		move.b	#$C,width_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
 	endif
 		move.l	#loc_45C26,(a0)
 
@@ -81581,13 +81581,13 @@ loc_45C3E:
 		move.l	#Map_AIZIntroPlane,mappings(a0)
 		move.w	#make_art_tile(ArtTile_AIZIntroPlane,0,0),art_tile(a0)
 		move.w	#$280,priority(a0)
-		move.b	#4,width_pixels(a0)
+		move.b	#8/2,width_pixels(a0)
 	if FixBugs
 		; This identifies the height without overwriting the width value.
-		move.b	#$C,height_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 	else
 		; Bug: This is missing the height, and it overwrites what the previous line did.
-		move.b	#$C,width_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
 	endif
 		move.l	#loc_45C64,(a0)
 
@@ -81603,7 +81603,7 @@ loc_45C7C:
 		move.l	#Map_AIZIntroWaves,mappings(a0)
 		move.w	#make_art_tile(ArtTile_AIZIntroSprites,0,0),art_tile(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$10,width_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
 		bset	#0,render_flags(a0)
 		movea.w	parent3(a0),a1
 		move.l	#byte_45E77,$30(a0)
@@ -81630,7 +81630,7 @@ loc_45CDC:
 		lsr.b	#1,d0
 		move.b	d0,mapping_frame(a0)
 		move.l	#loc_45D14,(a0)
-		move.b	#4,y_radius(a0)
+		move.b	#8/2,y_radius(a0)
 		lea	(Player_1).w,a1
 		move.w	x_pos(a1),x_pos(a0)
 		move.w	y_pos(a1),y_pos(a0)
@@ -82329,21 +82329,21 @@ loc_463B6:
 ObjDat_RobotnikHead:
 		dc.l Map_RobotnikShip
 		dc.w make_art_tile(ArtTile_RobotnikShip,0,0)
-		dc.w   $280
-		dc.b  $10,   8,   0,   0
+		dc.w $280
+		dc.b 32/2, 16/2, 0, 0
 ObjDat_FBZRobotnikHead:
 		dc.l Map_FBZRobotnikHead
 		dc.w make_art_tile(ArtTile_FBZRobotnikHead-$20,0,0)
-		dc.w   $280
-		dc.b  $10,   8,   0,   0
+		dc.w $280
+		dc.b 32/2, 16/2, 0, 0
 ObjDat_RobotnikShip:
 		dc.l Map_RobotnikShip
 		dc.w make_art_tile(ArtTile_RobotnikShip,0,0)
-		dc.w   $280
-		dc.b  $1C, $20,   8,   0
+		dc.w $280
+		dc.b 56/2, 64/2, 8, 0
 ObjDat3_RoboShipFlame:
-		dc.w   $280
-		dc.b    8,   4,   6,   0
+		dc.w $280
+		dc.b 16/2, 8/2, 6, 0
 Child1_MakeRoboHead:
 		dc.w 1-1
 		dc.l Obj_RobotnikHead
@@ -83123,7 +83123,7 @@ loc_46BF6:
 
 loc_46C0A:
 		move.l	#loc_46C2C,$34(a0)
-		move.b	#8,y_radius(a0)
+		move.b	#16/2,y_radius(a0)
 		rts
 ; ---------------------------------------------------------------------------
 
@@ -83450,46 +83450,46 @@ word_46F04:
 ObjDat_AIZMiniboss:
 		dc.l Map_AIZMiniboss
 		dc.w make_art_tile(ArtTile_AIZMiniboss,1,1)
-		dc.w   $200
-		dc.b  $20, $20,   0,  $F
+		dc.w $200
+		dc.b 64/2, 64/2, 0, $F
 word_46F20:
 		dc.w make_art_tile(ArtTile_AIZMiniboss,0,1)
-		dc.w   $180
-		dc.b  $28, $10,   2, $9C
+		dc.w $180
+		dc.b 80/2, 32/2, 2, $9C
 word_46F28:
 		dc.w make_art_tile(ArtTile_AIZMiniboss,1,1)
-		dc.w   $200
-		dc.b    4,   8,   6,   0
+		dc.w $200
+		dc.b 8/2, 16/2, 6, 0
 word_46F30:
 		dc.w make_art_tile(ArtTile_AIZMiniboss,1,1)
-		dc.w   $280
-		dc.b    8,   8,   3,   0
+		dc.w $280
+		dc.b 16/2, 16/2, 3, 0
 word_46F38:
 		dc.w make_art_tile(ArtTile_AIZMiniboss,0,0)
-		dc.w   $200
-		dc.b    8,   8,   7,   0
+		dc.w $200
+		dc.b 16/2, 16/2, 7, 0
 word_46F40:
 		dc.w make_art_tile(ArtTile_AIZMiniboss,0,0)
-		dc.w   $280
-		dc.b    8, $10,  $C, $98
+		dc.w $280
+		dc.b 16/2, 32/2, $C, $98
 ObjDat3_46F48:
 		dc.l Map_BossExplosion
 		dc.w make_art_tile(ArtTile_BossExplosion2,0,0)
-		dc.w    $80
-		dc.b   $C,  $C,   0, $97
+		dc.w $80
+		dc.b 24/2, 24/2, 0, $97
 ObjDat_AIZMiniboss_Flame:
 		dc.l Map_AIZMinibossFlame
 		dc.w make_art_tile(ArtTile_AIZBossFire,0,1)
-		dc.w   $100
-		dc.b  $10, $10,   0, $8B
+		dc.w $100
+		dc.b 32/2, 32/2, 0, $8B
 ObjDat3_46F60:
 		dc.l Map_AIZMinibossSmall
 		dc.w make_art_tile(ArtTile_AIZMinibossSmall,1,0)
-		dc.w   $380
-		dc.b  $10, $10,   0,   0
+		dc.w $380
+		dc.b 32/2, 32/2, 0, 0
 word_46F6C:
-		dc.w   $200
-		dc.b  $10, $14,   0,   0
+		dc.w $200
+		dc.b 32/2, 40/2, 0, 0
 ChildObjDat_46F72:
 		dc.w 2-1
 		dc.l loc_4660E
@@ -84190,7 +84190,7 @@ loc_47718:
 		bset	#4,shield_reaction(a0)
 		moveq	#signextendB(sfx_Projectile),d0
 		jsr	(Play_SFX).l
-		move.b	#$C,y_radius(a0)
+		move.b	#24/2,y_radius(a0)
 		move.w	#$9F,$2E(a0)
 		move.l	#loc_4774E,(a0)
 		move.l	#loc_4778C,$34(a0)
@@ -84569,35 +84569,35 @@ loc_47B08:
 ObjDat_AIZEndBoss:
 		dc.l Map_AIZEndBoss
 		dc.w make_art_tile(ArtTile_AIZEndBoss,1,1)	; VRAM
-		dc.w   $280			; Priority
-		dc.b  $28, $20,   0, $10	; Width, Height, Frame, Collision
+		dc.w $280					; Priority
+		dc.b 80/2, 64/2, 0, $10				; Width, Height, Frame, Collision
 word_47B36:
-		dc.w   $200
-		dc.b  $24, $14,   1,   0
+		dc.w $200
+		dc.b 72/2, 40/2, 1, 0
 word_47B3C:
-		dc.w   $180
-		dc.b   $C,  $C,   4,   0
+		dc.w $180
+		dc.b 24/2, 24/2, 4, 0
 word_47B42:
-		dc.w   $100
-		dc.b    8,   4,  $B, $97
+		dc.w $100
+		dc.b 16/2, 8/2, $B, $97
 word_47B48:
-		dc.w   $100
-		dc.b  $14, $18,  $F, $9A
+		dc.w $100
+		dc.b 40/2, 48/2, $F, $9A
 word_47B4E:
-		dc.w   $100
-		dc.b    8,   8, $18,   0
+		dc.w $100
+		dc.b 16/2, 16/2, $18, 0
 word_47B54:
 		dc.w make_art_tile(ArtTile_AIZEndBoss,0,1)
-		dc.w   $100
-		dc.b  $30, $30, $24,   0
+		dc.w $100
+		dc.b 96/2, 96/2, $24, 0
 ObjDat_AIZEndBoss2:
 		dc.l Map_AIZEndBoss
 		dc.w make_art_tile(ArtTile_AIZEndBoss,0,1)
-		dc.w   $100
-		dc.b  $18, $10, $21,   0
+		dc.w $100
+		dc.b 48/2, 32/2, $21, 0
 word_47B68:
-		dc.w   $180
-		dc.b  $10, $10,   0,   0
+		dc.w $180
+		dc.b 32/2, 32/2, 0, 0
 ChildObjDat_47B6E:
 		dc.w 2-1
 		dc.l loc_47486
@@ -84889,7 +84889,7 @@ loc_47DFA:
 		lea	ObjDat_HCZMiniboss_Loop(pc),a1
 		jsr	(SetUp_ObjAttributes).l
 		move.b	#6,collision_property(a0)
-		move.b	#$28,y_radius(a0)
+		move.b	#80/2,y_radius(a0)
 		bset	#3,$38(a0)
 		move.w	#$100,y_vel(a0)
 		move.w	#$DF,$2E(a0)
@@ -86176,44 +86176,44 @@ word_48B18:
 ObjDat_HCZMiniboss_Loop:
 		dc.l Map_HCZMiniboss
 		dc.w make_art_tile(ArtTile_HCZMiniboss,1,1)
-		dc.w   $280
-		dc.b  $20, $20,   0,  $F
+		dc.w $280
+		dc.b 64/2, 64/2, 0, $F
 ObjDat_HCZMiniboss_Rockets:
 		dc.l Map_HCZMiniboss
 		dc.w make_art_tile(ArtTile_HCZMiniboss,1,1)
-		dc.w   $200
-		dc.b  $10, $10,   1, $8B
+		dc.w $200
+		dc.b 32/2, 32/2, 1, $8B
 word_48B4C:
 		dc.w make_art_tile(ArtTile_HCZMiniboss,0,1)
-		dc.w   $280
-		dc.b  $10, $10, $15,   0
+		dc.w $280
+		dc.b 32/2, 32/2, $15, 0
 ObjDat2_HCZMiniboss_Engine:
 		dc.w make_art_tile(ArtTile_HCZMiniboss,0,1)
-		dc.w   $280
-		dc.b  $10, $10, $15, $92
+		dc.w $280
+		dc.b 32/2, 32/2, $15, $92
 ObjDat3_48B5C:
 		dc.l Map_HCZMiniboss
 		dc.w make_art_tile(ArtTile_HCZMiniboss,1,1)
-		dc.w   $280
-		dc.b  $10, $28, $16,   0
+		dc.w $280
+		dc.b 32/2, 80/2, $16, 0
 ObjDat3_48B68:
 		dc.l Map_Bubbler
 		dc.w make_art_tile(ArtTile_Bubbles,1,1)
-		dc.w   $280
-		dc.b  $10, $10,   0,   0
+		dc.w $280
+		dc.b 32/2, 32/2, 0, 0
 ObjSlot_48B74:
 		dc.w 3-1
 		dc.w make_art_tile(ArtTile_HCZMinibossSplash,0,1)
-		dc.w    $10,     0
+		dc.w $10, 0
 		dc.l Map_HCZMinibossSplash
-		dc.w    $80
-		dc.b  $10, $10,   0,   0
+		dc.w $80
+		dc.b 32/2, 32/2, 0, 0
 word_48B86:
-		dc.w   $280
-		dc.b   $C,  $C,   0,   0
+		dc.w $280
+		dc.b 24/2, 24/2, 0, 0
 word_48B8C:
-		dc.w   $280
-		dc.b  $14, $24,   0,   0
+		dc.w $280
+		dc.b 40/2, 72/2, 0, 0
 Child1_HCZMiniboss_RocketsEngine:
 		dc.w 5-1
 		dc.l Obj_HCZMiniboss_Rockets
@@ -86933,7 +86933,7 @@ off_493E2:
 loc_493F0:
 		lea	word_49B7A(pc),a1
 		jsr	(SetUp_ObjAttributes3).l
-		move.b	#8,y_radius(a0)
+		move.b	#16/2,y_radius(a0)
 		bsr.w	sub_4972C
 		jmp	(Refresh_ChildPositionAdjusted).l
 ; ---------------------------------------------------------------------------
@@ -87699,8 +87699,8 @@ loc_49B08:
 		add.w	d3,d0
 		move.w	d0,y_pos(a1)
 		move.w	#$280,priority(a1)
-		move.b	#$18,width_pixels(a1)
-		move.b	#$18,height_pixels(a1)
+		move.b	#48/2,width_pixels(a1)
+		move.b	#48/2,height_pixels(a1)
 		move.w	(a3)+,x_vel(a1)
 		move.w	(a3)+,y_vel(a1)
 		move.b	d1,mapping_frame(a1)
@@ -87712,51 +87712,51 @@ locret_49B60:
 ObjDat_HCZEndBoss:
 		dc.l Map_HCZEndBoss
 		dc.w make_art_tile(ArtTile_HCZEndBoss,1,1)
-		dc.w   $100
-		dc.b  $2C, $1C,   0,   6
+		dc.w $100
+		dc.b 88/2, 56/2, 0, 6
 word_49B6E:
-		dc.w   $200
-		dc.b   $C,   4,   1,   0
+		dc.w $200
+		dc.b 24/2, 8/2, 1, 0
 word_49B74:
-		dc.w   $200
-		dc.b  $1C,   4,   2,   0
+		dc.w $200
+		dc.b 56/2, 8/2, 2, 0
 word_49B7A:
-		dc.w   $200
-		dc.b  $1C,   4,   6,   0
+		dc.w $200
+		dc.b 56/2, 8/2, 6, 0
 word_49B80:
 		dc.w make_art_tile(ArtTile_HCZEndBoss,0,1)
-		dc.w    $80
-		dc.b  $14,  $C, $17,   0
+		dc.w $80
+		dc.b 40/2, 24/2, $17, 0
 word_49B88:
-		dc.w    $80
-		dc.b  $14, $30,  $D,   0
+		dc.w $80
+		dc.b 40/2, 96/2, $D, 0
 word_49B8E:
-		dc.w      0
-		dc.b  $10,   4, $1A,   0
+		dc.w 0
+		dc.b 32/2, 8/2, $1A, 0
 word_49B94:
 		dc.w make_art_tile(ArtTile_HCZEndBoss,0,1)
-		dc.w    $80
-		dc.b   $C,   8, $18,   0
+		dc.w $80
+		dc.b 24/2, 16/2, $18, 0
 ObjDat3_49B9C:
 		dc.l Map_HCZEndBoss
 		dc.w make_art_tile(ArtTile_HCZEndBoss,0,1)
-		dc.w   $100
-		dc.b   $C, $10,   8,   0
+		dc.w $100
+		dc.b 24/2, 32/2, 8, 0
 ObjDat3_49BA8:
 		dc.l Map_Explosion
 		dc.w make_art_tile(ArtTile_Explosion,0,1)
-		dc.w    $80
-		dc.b   $C,  $C,   0, $8B
+		dc.w $80
+		dc.b 24/2, 24/2, 0, $8B
 ObjDat3_49BB4:
 		dc.l Map_Bubbler
 		dc.w make_art_tile(ArtTile_Bubbles,0,1)
-		dc.w   $280
-		dc.b  $10, $10,   0,   0
+		dc.w $280
+		dc.b 32/2, 32/2, 0, 0
 ObjDat3_49BC0:
 		dc.l Map_HCZWaterWall
 		dc.w make_art_tile(ArtTile_HCZCutsceneGeyser,2,0)
-		dc.w   $280
-		dc.b  $20, $60,   1,   0
+		dc.w $280
+		dc.b 64/2, 192/2, 1, 0
 ChildObjDat_49BCC:
 		dc.w 5-1
 		dc.l loc_493CE
@@ -88008,8 +88008,8 @@ loc_49E0C:
 		lea	ObjDat_MGZDrillBoss(pc),a1
 		jsr	(SetUp_ObjAttributes).l
 		move.b	#-1,collision_property(a0)
-		move.b	#$30,x_radius(a0)
-		move.b	#$24,y_radius(a0)
+		move.b	#96/2,x_radius(a0)
+		move.b	#72/2,y_radius(a0)
 		move.w	#$C,angle(a0)
 		bset	#3,$38(a0)
 		move.w	#-$800,y_vel(a0)
@@ -88276,7 +88276,7 @@ loc_4A132:
 		st	$46(a0)
 		move.b	#8,collision_property(a0)
 		move.b	#1,(Boss_flag).w
-		move.b	#$1C,y_radius(a0)
+		move.b	#56/2,y_radius(a0)
 		move.w	#$C,angle(a0)
 		moveq	#signextendB(cmd_FadeOut),d0
 		jsr	(Play_Music).l
@@ -89947,40 +89947,40 @@ byte_4B380:
 ObjDat_MGZDrillBoss:
 		dc.l Map_MGZEndBoss
 		dc.w make_art_tile(ArtTile_MGZEndBoss,1,0)
-		dc.w   $300
-		dc.b  $24, $20,   0,  $F
+		dc.w $300
+		dc.b 72/2, 64/2, 0, $F
 word_4B390:
-		dc.w   $380
-		dc.b  $10, $10,   1,   0
+		dc.w $380
+		dc.b 32/2, 32/2, 1, 0
 word_4B396:
-		dc.w   $300
-		dc.b  $18, $18,   2,   0
+		dc.w $300
+		dc.b 48/2, 48/2, 2, 0
 word_4B39C:
-		dc.w   $280
-		dc.b   $C,  $C,   9, $8B
+		dc.w $280
+		dc.b 24/2, 24/2, 9, $8B
 word_4B3A2:
-		dc.w   $200
-		dc.b    4,   4, $16, $98
+		dc.w $200
+		dc.b 8/2, 8/2, $16, $98
 word_4B3A8:
-		dc.w   $180
-		dc.b   $C,  $C,   6,   0
+		dc.w $180
+		dc.b 24/2, 24/2, 6, 0
 word_4B3AE:
 		dc.w make_art_tile(ArtTile_MGZEndBoss,0,0)
-		dc.w   $180
-		dc.b   $C,  $C, $19, $9A
+		dc.w $180
+		dc.b 24/2, 24/2, $19, $9A
 ObjDat3_4B3B6:
 		dc.l Map_MGZEndBossDebris
 		dc.w make_art_tile(ArtTile_MGZEndBossDebris,2,1)
-		dc.w   $100
-		dc.b  $10, $10,   0,   0
+		dc.w $100
+		dc.b 32/2, 32/2, 0, 0
 word_4B3C2:
-		dc.w   $200
-		dc.b  $10,   4,   0,   0
+		dc.w $200
+		dc.b 32/2, 8/2, 0, 0
 ObjDat3_4B3C8:
 		dc.l Map_ScaledArt
 		dc.w make_art_tile(ArtTile_MGZEndBossScaled,1,0)
-		dc.w   $300
-		dc.b  $20, $20,   0,   0
+		dc.w $300
+		dc.b 64/2, 64/2, 0, 0
 ChildObjDat_4B3D4:
 		dc.w 4-1
 		dc.l loc_4A8D6
@@ -90424,8 +90424,8 @@ CNZMinibossTop_Index:
 Obj_CNZMinibossTopInit:
 		lea	ObjDat3_CNZMinibossTop(pc),a1
 		jsr	SetUp_ObjAttributes3(pc)
-		move.b	#$10,x_radius(a0)
-		move.b	#8,y_radius(a0)
+		move.b	#32/2,x_radius(a0)
+		move.b	#16/2,y_radius(a0)
 		rts
 ; ---------------------------------------------------------------------------
 
@@ -91058,22 +91058,22 @@ CNZMiniboss_CoilOpenRange:
 ObjDat_CNZMiniboss:
 		dc.l Map_CNZMiniboss
 		dc.w make_art_tile(ArtTile_CNZMiniboss,1,1)
-		dc.w   $280
-		dc.b  $18, $30,   0,  $C
+		dc.w $280
+		dc.b 48/2, 96/2, 0, $C
 ObjDat3_CNZMinibossTop:
-		dc.w   $200
-		dc.b  $18, $10,   7, $AA
+		dc.w $200
+		dc.b 48/2, 32/2, 7, $AA
 ObjDat3_CNZMinibossSpark:
-		dc.w   $200
-		dc.b   $C, $18,  $A, $92
+		dc.w $200
+		dc.b 24/2, 48/2, $A, $92
 ObjDat3_CNZMbossBounceEffect:
-		dc.w   $100
-		dc.b    8,   8,  $C,   0
+		dc.w $100
+		dc.b 16/2, 16/2, $C, 0
 ObjDat_CNZMinibossDebris:
 		dc.l Map_CNZMiniboss
 		dc.w make_art_tile(ArtTile_CNZMiniboss,1,1)
-		dc.w   $100
-		dc.b  $10, $10,   0,   0
+		dc.w $100
+		dc.b 32/2, 32/2, 0, 0
 Child1_CNZMinibossMakeTop:
 		dc.w 2-1
 		dc.l Obj_CNZMinibossTop
@@ -91464,7 +91464,7 @@ off_4C352:
 loc_4C35E:
 		lea	ObjDat3_4C872(pc),a1
 		jsr	SetUp_ObjAttributes(pc)
-		move.b	#$10,y_radius(a0)
+		move.b	#32/2,y_radius(a0)
 		move.l	#byte_4C8F3,$30(a0)
 		rts
 ; ---------------------------------------------------------------------------
@@ -92005,33 +92005,33 @@ loc_4C83E:
 ObjDat_CNZEndBoss:
 		dc.l Map_CNZEndBoss
 		dc.w make_art_tile(ArtTile_CNZEndBoss,1,0)
-		dc.w   $280
-		dc.b  $40, $14,   0,   6
+		dc.w $280
+		dc.b 128/2, 40/2, 0, 6
 		dc.l Map_RobotnikShip
 		dc.w make_art_tile(ArtTile_RobotnikShip,0,1)
-		dc.w   $280
-		dc.b  $20, $20,   5,   0
+		dc.w $280
+		dc.b 64/2, 64/2, 5, 0
 ObjDat3_4C872:
 		dc.l Map_CNZEndBoss
 		dc.w make_art_tile(ArtTile_CNZEndBoss,1,0)
-		dc.w   $280
-		dc.b  $10, $10,   4, $8B
+		dc.w $280
+		dc.b 32/2, 32/2, 4, $8B
 word_4C87E:
-		dc.w   $280
-		dc.b    8, $10,  $A,   0
+		dc.w $280
+		dc.b 16/2, 32/2, $A, 0
 word_4C884:
-		dc.w   $280
-		dc.b  $14, $14,   0,   0
+		dc.w $280
+		dc.b 40/2, 40/2, 0, 0
 ObjDat3_4C88A:
 		dc.l Map_CNZEndBoss
 		dc.w make_art_tile(ArtTile_CNZEndBoss,1,0)
-		dc.w   $200
-		dc.b    8, $10,   1, $9E
+		dc.w $200
+		dc.b 16/2, 32/2, 1, $9E
 ObjDat3_4C896:
 		dc.l Map_CNZEndBoss
 		dc.w make_art_tile(ArtTile_CNZEndBoss,1,0)
-		dc.w    $80
-		dc.b  $10, $40,   6, $AB
+		dc.w $80
+		dc.b 32/2, 128/2, 6, $AB
 ChildObjDat_4C8A2:
 		dc.w 1-1
 		dc.l loc_4C33C
@@ -93275,39 +93275,39 @@ loc_4D456:
 ObjDat_FBZMiniboss:
 		dc.l Map_FBZMiniboss
 		dc.w make_art_tile(ArtTile_FBZMiniboss,1,1)
-		dc.w   $200
-		dc.b  $20, $20,   0,   0
+		dc.w $200
+		dc.b 64/2, 64/2, 0, 0
 word_4D474:
-		dc.w   $100
-		dc.b    8,   8,   1,   0
+		dc.w $100
+		dc.b 16/2, 16/2, 1, 0
 word_4D47A:
-		dc.w   $300
-		dc.b  $18, $10,   5,   0
+		dc.w $300
+		dc.b 48/2, 32/2, 5, 0
 word_4D480:
-		dc.w   $280
-		dc.b    8,   8,   6,   0
+		dc.w $280
+		dc.b 16/2, 16/2, 6, 0
 word_4D486:
-		dc.w   $200
-		dc.b  $18, $18,   7,   0
+		dc.w $200
+		dc.b 48/2, 48/2, 7, 0
 word_4D48C:
-		dc.w   $100
-		dc.b  $10,   8,   8,   0
+		dc.w $100
+		dc.b 32/2, 16/2, 8, 0
 word_4D492:
-		dc.w   $180
-		dc.b  $10,   8, $11,   0
+		dc.w $180
+		dc.b 32/2, 16/2, $11, 0
 word_4D498:
-		dc.w   $280
-		dc.b  $10,   8,   4,   0
+		dc.w $280
+		dc.b 32/2, 16/2, 4, 0
 ObjDat3_4D49E:	; unused
 		dc.l Map_EggCapsule
 		dc.w make_art_tile(ArtTile_EggCapsule,0,1)
-		dc.w   $100
-		dc.b    8,   8,   0,   0
+		dc.w $100
+		dc.b 16/2, 16/2, 0, 0
 ObjDat3_4D4AA:
 		dc.l Map_EggCapsule
 		dc.w make_art_tile(ArtTile_EggCapsule-$46,0,1)
-		dc.w   $200
-		dc.b  $20, $20,   1,   0
+		dc.w $200
+		dc.b 64/2, 64/2, 1, 0
 ChildObjDat_4D4B6:
 		dc.w 7-1
 		dc.l loc_4CB84
@@ -93884,26 +93884,26 @@ word_4DAF0:
 ObjDat_FBZ2Subboss:
 		dc.l Map_FBZ2Subboss
 		dc.w make_art_tile(ArtTile_FBZ2Subboss,1,0)
-		dc.w   $280
-		dc.b  $20, $20,   0, $1C
+		dc.w $280
+		dc.b 64/2, 64/2, 0, $1C
 word_4DB08:
-		dc.w    $80
-		dc.b    8,   8,   1,   0
+		dc.w $80
+		dc.b 16/2, 16/2, 1, 0
 word_4DB0E:
-		dc.w   $280
-		dc.b   $C, $14,   2,   0
+		dc.w $280
+		dc.b 24/2, 40/2, 2, 0
 word_4DB14:
-		dc.w    $80
-		dc.b    8, $60,   4,   0
+		dc.w $80
+		dc.b 16/2, 192/2, 4, 0
 word_4DB1A:
 		dc.w make_art_tile(ArtTile_FBZ2Subboss,1,1)
-		dc.w    $80
-		dc.b  $18,   4,   5,   0
+		dc.w $80
+		dc.b 48/2, 8/2, 5, 0
 ObjDat3_4DB22:
 		dc.l Map_FBZRobotnikStand
 		dc.w make_art_tile(ArtTile_FBZRobotnikStand,0,1)
-		dc.w   $280
-		dc.b  $20, $20,   0,   0
+		dc.w $280
+		dc.b 64/2, 64/2, 0, 0
 ChildObjDat_4DB2E:
 		dc.w 4-1
 		dc.l loc_4D74E
@@ -94640,35 +94640,35 @@ word_4E268:
 ObjDat_FBZEndBoss:
 		dc.l Map_FBZEndBoss
 		dc.w make_art_tile(ArtTile_FBZEndBoss-$20,1,1)
-		dc.w   $280
-		dc.b  $28, $18,   0, $16
+		dc.w $280
+		dc.b 80/2, 48/2, 0, $16
 word_4E284:
-		dc.w   $300
-		dc.b  $10, $20,   1, $A3
+		dc.w $300
+		dc.b 32/2, 64/2, 1, $A3
 word_4E28A:
-		dc.w   $280
-		dc.b    8,   8,   2,   0
+		dc.w $280
+		dc.b 16/2, 16/2, 2, 0
 word_4E290:
-		dc.w   $200
-		dc.b   $C,   8,   3,   0
+		dc.w $200
+		dc.b 24/2, 16/2, 3, 0
 word_4E296:
-		dc.w   $100
-		dc.b  $14, $10,   8,   0
+		dc.w $100
+		dc.b 40/2, 32/2, 8, 0
 ObjDat3_4E29C:
 		dc.l Map_FBZEndBoss
 		dc.w make_art_tile(ArtTile_FBZEndBoss-$20,0,1)
-		dc.w    $80
-		dc.b    4,   8,   4, $8B
+		dc.w $80
+		dc.b 8/2, 16/2, 4, $8B
 ObjDat3_4E2A8:
 		dc.l Map_BossExplosion
 		dc.w make_art_tile(ArtTile_BossExplosion,0,1)
-		dc.w    $80
-		dc.b  $10, $10,   0, $8B
+		dc.w $80
+		dc.b 32/2, 32/2, 0, $8B
 ObjDat3_4E2B4:
 		dc.l Map_FBZEndBossFlame
 		dc.w make_art_tile(ArtTile_FBZEndBossFlame+$4,0,1)
-		dc.w    $80
-		dc.b  $10, $10,   0, $8B
+		dc.w $80
+		dc.b 32/2, 32/2, 0, $8B
 ChildObjDat_4E2C0:
 		dc.w 3-1
 		dc.l loc_4DDDC
@@ -95547,19 +95547,19 @@ word_4EB40:
 ObjDat3_4EB48:
 		dc.l Map_ICZMiniboss
 		dc.w make_art_tile(ArtTile_ICZMiniboss,1,1)
-		dc.w   $280
-		dc.b  $18, $18,   0,   6
+		dc.w $280
+		dc.b 48/2, 48/2, 0, 6
 word_4EB54:
-		dc.w   $280
-		dc.b  $10,  $C,   1,   0
+		dc.w $280
+		dc.b 32/2, 24/2, 1, 0
 ObjDat3_4EB5A:
 		dc.l Map_ICZMiniboss
 		dc.w make_art_tile(ArtTile_ICZMiniboss,2,0)
-		dc.w   $280
-		dc.b   $C,  $C,   6,   0
+		dc.w $280
+		dc.b 24/2, 24/2, 6, 0
 word_4EB66:
-		dc.w   $180
-		dc.b   $C,  $C,  $B,   0
+		dc.w $180
+		dc.b 24/2, 24/2, $B, 0
 ChildObjDat_4EB6C:
 		dc.w 6-1
 		dc.l loc_4E658
@@ -96310,25 +96310,25 @@ word_4F392:
 ObjDat3_4F39A:
 		dc.l Map_ICZEndBoss
 		dc.w make_art_tile(ArtTile_ICZEndBoss,1,1)
-		dc.w   $280
-		dc.b  $24, $24,   0,  $F
+		dc.w $280
+		dc.b 72/2, 72/2, 0, $F
 word_4F3A6:
-		dc.w   $200
-		dc.b  $14,   8,   3,   0
+		dc.w $200
+		dc.b 40/2, 16/2, 3, 0
 word_4F3AC:
-		dc.w   $280
-		dc.b    8,  $C,   1,   0
+		dc.w $280
+		dc.b 16/2, 24/2, 1, 0
 word_4F3B2:
-		dc.w   $280
-		dc.b  $18, $2C,   2,   0
+		dc.w $280
+		dc.b 48/2, 88/2, 2, 0
 ObjDat3_4F3B8:
 		dc.l Map_ICZEndBoss
 		dc.w make_art_tile(ArtTile_ICZEndBoss,1,1)
-		dc.w    $80
-		dc.b  $10, $10,   5,   0
+		dc.w $80
+		dc.b 32/2, 32/2, 5, 0
 word_4F3C4:
-		dc.w   $180
-		dc.b  $14, $10,   0,   0
+		dc.w $180
+		dc.b 40/2, 32/2, 0, 0
 ChildObjDat_4F3CA:
 		dc.w 1-1
 		dc.l Obj_RobotnikShip4
@@ -96903,14 +96903,14 @@ word_4F930:
 ObjDat_LBZMiniboss:
 		dc.l Map_LBZMiniboss
 		dc.w make_art_tile(ArtTile_LBZMiniboss,1,1)
-		dc.w   $280
-		dc.b  $20, $20,   0,   6
+		dc.w $280
+		dc.b 64/2, 64/2, 0, 6
 word_4F954:
-		dc.w   $200
-		dc.b  $20, $20,   3,   0
+		dc.w $200
+		dc.b 64/2, 64/2, 3, 0
 word_4F95A:
-		dc.w   $180
-		dc.b    8,   8,   6, $98
+		dc.w $180
+		dc.b 16/2, 16/2, 6, $98
 ChildObjDat_4F960:
 		dc.w 1-1
 		dc.l loc_4F5C0
@@ -97473,7 +97473,7 @@ off_4FF1C:
 loc_4FF22:
 		lea	word_502B8(pc),a1
 		jsr	SetUp_ObjAttributes2(pc)
-		move.b	#$10,y_radius(a0)
+		move.b	#32/2,y_radius(a0)
 		move.l	#loc_4FF4C,$34(a0)
 		rts
 ; ---------------------------------------------------------------------------
@@ -97841,58 +97841,58 @@ byte_5029E:
 ObjDat_LBZFinalBoss1:
 		dc.l Map_RobotnikShip
 		dc.w make_art_tile(ArtTile_RobotnikShip,0,1)
-		dc.w   $280
-		dc.b  $20, $20,  $C,  $F
+		dc.w $280
+		dc.b 64/2, 64/2, $C, $F
 word_502B0:
 		dc.w make_art_tile(ArtTile_LBZFinalBoss1,1,1)
-		dc.w   $200
-		dc.b  $10,   4, $15,   0
+		dc.w $200
+		dc.b 32/2, 8/2, $15, 0
 word_502B8:
 		dc.w make_art_tile(ArtTile_LBZFinalBoss1,1,1)
-		dc.w   $300
-		dc.b   $C, $10, $16,   0
+		dc.w $300
+		dc.b 24/2, 32/2, $16, 0
 ObjDat3_502C0:
 		dc.l Map_LBZFinalBoss1
 		dc.w make_art_tile(ArtTile_LBZFinalBoss1,1,1)
-		dc.w   $200
-		dc.b  $20, $14,   0, $AD
+		dc.w $200
+		dc.b 64/2, 40/2, 0, $AD
 ObjDat3_502CC:
 		dc.l Map_LBZFinalBoss1
 		dc.w make_art_tile(ArtTile_LBZFinalBoss1,1,1)
-		dc.w   $200
-		dc.b  $28, $18,   1, $AD
+		dc.w $200
+		dc.b 80/2, 48/2, 1, $AD
 word_502D8:
 		dc.w make_art_tile(ArtTile_LBZFinalBoss1,0,1)
-		dc.w   $280
-		dc.b   $C, $18,   9, $89
+		dc.w $280
+		dc.b 24/2, 48/2, 9, $89
 word_502E0:
-		dc.w   $200
-		dc.b  $10, $10, $2A,   0
+		dc.w $200
+		dc.b 32/2, 32/2, $2A, 0
 word_502E6:
-		dc.w   $180
-		dc.b   $C,  $C,   3,   0
+		dc.w $180
+		dc.b 24/2, 24/2, 3, 0
 word_502EC:
 		dc.w make_art_tile(ArtTile_LBZFinalBoss1,0,1)
-		dc.w   $100
-		dc.b  $18,   8,  $F,   0
+		dc.w $100
+		dc.b 48/2, 16/2, $F, 0
 word_502F4:
-		dc.w   $100
-		dc.b    8,   8, $1C,   0
+		dc.w $100
+		dc.b 16/2, 16/2, $1C, 0
 ObjDat3_502FA:
 		dc.l Map_LBZFinalBoss1
 		dc.w make_art_tile(ArtTile_LBZFinalBoss1,1,1)
-		dc.w   $300
-		dc.b   $C,  $C,  $C, $97
+		dc.w $300
+		dc.b 24/2, 24/2, $C, $97
 ObjDat3_50306:
 		dc.l Map_LBZFinalBoss1
 		dc.w make_art_tile(ArtTile_LBZFinalBoss1,1,1)
-		dc.w   $200
-		dc.b  $28,   8,   2,   0
+		dc.w $200
+		dc.b 80/2, 16/2, 2, 0
 ObjDat3_50312:
 		dc.l Map_LBZFinalBoss1
 		dc.w make_art_tile(ArtTile_LBZFinalBoss1,1,1)
-		dc.w   $280
-		dc.b  $10,  $C, $10,   0
+		dc.w $280
+		dc.b 32/2, 24/2, $10, 0
 ChildObjDat_5031E:
 		dc.w 1-1
 		dc.l loc_4FEF2
@@ -98161,7 +98161,7 @@ loc_505F0:
 		lea	word_50BB6(pc),a1
 		jsr	SetUp_ObjAttributes3(pc)
 		move.l	#byte_50C80,$30(a0)
-		move.b	#$10,y_radius(a0)
+		move.b	#32/2,y_radius(a0)
 		move.w	#$F,$2E(a0)
 		move.l	#loc_50618,$34(a0)
 		bra.w	loc_509DA
@@ -98705,46 +98705,46 @@ word_50B70:
 ObjDat_LBZEndBoss:
 		dc.l Map_LBZEndBoss
 		dc.w make_art_tile(ArtTile_LBZEndBoss,1,0)
-		dc.w   $280
-		dc.b  $20, $10,   0, $18
+		dc.w $280
+		dc.b 64/2, 32/2, 0, $18
 ObjDat3_50B84:
 		dc.l Map_FBZRobotnikRun
 		dc.w make_art_tile(ArtTile_FBZRobotnikRun,0,0)
-		dc.w   $280
-		dc.b  $20, $20,   0,   0
+		dc.w $280
+		dc.b 64/2, 64/2, 0, 0
 ObjDat3_50B90:
 		dc.l Map_RobotnikShip
 		dc.w make_art_tile(ArtTile_RobotnikShip,0,1)
-		dc.w   $300
-		dc.b  $10,   8,   4,   0
+		dc.w $300
+		dc.b 32/2, 16/2, 4, 0
 ObjDat3_50B9C:
 		dc.l Map_LBZEndBoss
 		dc.w make_art_tile(ArtTile_LBZEndBoss,1,0)
-		dc.w   $300
-		dc.b    8, $20,  $C,   0
+		dc.w $300
+		dc.b 16/2, 64/2, $C, 0
 word_50BA8:
-		dc.w   $280
-		dc.b    8, $18,   2,   0
+		dc.w $280
+		dc.b 16/2, 48/2, 2, 0
 word_50BAE:
 		dc.w make_art_tile(ArtTile_LBZEndBoss,1,1)
-		dc.w   $200
-		dc.b    8,   8,  $D,   0
+		dc.w $200
+		dc.b 16/2, 16/2, $D, 0
 word_50BB6:
-		dc.w   $280
-		dc.b  $10, $10,   5, $9A
+		dc.w $280
+		dc.b 32/2, 32/2, 5, $9A
 word_50BBC:
 		dc.w make_art_tile(ArtTile_LBZEndBoss,0,0)
-		dc.w   $200
-		dc.b    8,   8,   7,   0
+		dc.w $200
+		dc.b 16/2, 16/2, 7, 0
 word_50BC4:
 		dc.w make_art_tile(ArtTile_LBZEndBoss,1,1)
-		dc.w   $200
-		dc.b    8,   8,  $A,   0
+		dc.w $200
+		dc.b 16/2, 16/2, $A, 0
 ObjDat3_50BCC:
 		dc.l Map_LBZEndBoss
 		dc.w make_art_tile(ArtTile_LBZEndBoss,2,0)
-		dc.w   $280
-		dc.b    8,   8,  $E,   0
+		dc.w $280
+		dc.b 16/2, 16/2, $E, 0
 ChildObjDat_50BD8:
 		dc.w 2-1
 		dc.l loc_508EC
@@ -100551,69 +100551,69 @@ loc_51F12:
 ObjDat_LBZFinalBoss2:
 		dc.l Map_RobotnikShip
 		dc.w make_art_tile(ArtTile_RobotnikShip,0,0)
-		dc.w   $280
-		dc.b  $1C, $20,   5,   0
+		dc.w $280
+		dc.b 56/2, 64/2, 5, 0
 ObjDat3_51F24:
 		dc.l Map_LBZFinalBoss2
 		dc.w make_art_tile(ArtTile_LBZFinalBoss2,1,0)
-		dc.w   $200
-		dc.b  $28, $28,   0,   0
+		dc.w $200
+		dc.b 80/2, 80/2, 0, 0
 ObjDat3_51F30:
 		dc.l Map_LBZFinalBoss2
 		dc.w make_art_tile(ArtTile_LBZFinalBoss2,1,0)
-		dc.w   $180
-		dc.b  $20, $10,   2,   0
+		dc.w $180
+		dc.b 64/2, 32/2, 2, 0
 word_51F3C:
-		dc.w    $80
-		dc.b  $14, $14,   4,   0
+		dc.w $80
+		dc.b 40/2, 40/2, 4, 0
 word_51F42:
-		dc.w   $180
-		dc.b    8,   8,   3,   0
+		dc.w $180
+		dc.b 16/2, 16/2, 3, 0
 ObjDat3_51F48:
 		dc.l Map_LBZFinalBoss2
 		dc.w make_art_tile(ArtTile_LBZFinalBoss2,1,0)
-		dc.w   $300
-		dc.b  $14,  $C,   1,   0
+		dc.w $300
+		dc.b 40/2, 24/2, 1, 0
 ObjDat3_51F54:
 		dc.l Map_LBZFinalBoss2
 		dc.w make_art_tile(ArtTile_LBZFinalBoss2,0,0)
-		dc.w   $300
-		dc.b   $C,  $C,  $C,   0
+		dc.w $300
+		dc.b 24/2, 24/2, $C, 0
 ObjDat3_51F60:
 		dc.l Map_LBZFinalBoss2
 		dc.w make_art_tile(ArtTile_LBZFinalBoss2,1,1)
-		dc.w   $100
-		dc.b  $10, $14,  $D,   0
+		dc.w $100
+		dc.b 32/2, 40/2, $D, 0
 ObjDat3_51F6C:
 		dc.l Map_LBZDeathEggSmall
 		dc.w make_art_tile(ArtTile_LBZ2DeathEggSmall,2,0)
-		dc.w   $300
-		dc.b   $C,  $C,   7,   0
+		dc.w $300
+		dc.b 24/2, 24/2, 7, 0
 ObjDat3_51F78:
 		dc.l Map_LBZDeathEggSmall
 		dc.w make_art_tile(ArtTile_LBZ2DeathEggSmall,1,0)
-		dc.w   $380
-		dc.b  $18, $18,   0,   0
+		dc.w $380
+		dc.b 48/2, 48/2, 0, 0
 ObjDat3_51F84:
 		dc.l Map_LBZDeathEggSmall
 		dc.w make_art_tile(ArtTile_LBZ2DeathEggSmall,1,0)
-		dc.w   $300
-		dc.b    4,   4,   3,   0
+		dc.w $300
+		dc.b 8/2, 8/2, 3, 0
 ObjDat3_51F90:
 		dc.l Map_LBZDeathEggSmall
 		dc.w make_art_tile(ArtTile_LBZ2DeathEggSmall,1,0)
-		dc.w   $300
-		dc.b    4,   4,   4,   0
+		dc.w $300
+		dc.b 8/2, 8/2, 4, 0
 ObjDat_LBZ2UnusedRobotnik:
 		dc.l Map_ScaledArt
 		dc.w make_art_tile(ArtTile_LBZFinalBoss2,0,0)
-		dc.w   $300
-		dc.b  $20, $20,   0,   0
+		dc.w $300
+		dc.b 64/2, 64/2, 0, 0
 ObjDat3_51FA8:
 		dc.l Map_SonicTailsEndPoses
 		dc.w make_art_tile(ArtTile_Ending_S3EndPose,0,1)
-		dc.w   $300
-		dc.b  $40, $40,   0,   0
+		dc.w $300
+		dc.b 128/2, 128/2, 0, 0
 ChildObjDat_51FB4:
 		dc.w 4-1
 		dc.l loc_511E8
@@ -100787,8 +100787,8 @@ Obj_HiddenMonitor:
 		lea	ObjDat_HiddenMonitor(pc),a1
 		jsr	SetUp_ObjAttributes(pc)
 		move.l	#Obj_HiddenMonitorMain,(a0)
-		move.b	#$F,y_radius(a0)
-		move.b	#$F,x_radius(a0)
+		move.b	#30/2,y_radius(a0)
+		move.b	#30/2,x_radius(a0)
 		move.b	#$46,collision_flags(a0)
 		move.b	subtype(a0),anim(a0)	; Backup object subtype
 		rts
@@ -100842,8 +100842,8 @@ word_52392:
 ObjDat_HiddenMonitor:
 		dc.l Map_Monitor
 		dc.w make_art_tile(ArtTile_Monitors,0,0)
-		dc.w   $180
-		dc.b   $E, $10,   0,   0
+		dc.w $180
+		dc.b 28/2, 32/2, 0, 0
 ; ---------------------------------------------------------------------------
 
 Obj_EndSign:
@@ -100867,8 +100867,8 @@ Obj_EndSignInit:
 		lea	ObjSlot_EndSigns(pc),a1
 		jsr	SetUp_ObjAttributesSlotted(pc)
 		move.w	a0,(Signpost_addr).w	; Put RAM address here for use by hidden monitor object
-		move.b	#$18,x_radius(a0)
-		move.b	#$1E,y_radius(a0)
+		move.b	#48/2,x_radius(a0)
+		move.b	#60/2,y_radius(a0)
 		move.l	#AniRaw_EndSigns,$30(a0)
 		cmpi.b	#6,(Current_zone).w
 		bne.s	loc_523FA
@@ -101135,18 +101135,18 @@ ObjSlot_EndSigns:
 		dc.w make_art_tile(ArtTile_EndSigns,0,0)
 		dc.w     $C,     0
 		dc.l Map_EndSigns
-		dc.w   $100
-		dc.b  $18, $10,   0,   0
+		dc.w $100
+		dc.b 48/2, 32/2, 0, 0
 ObjDat_SignpostStub:
 		dc.l Map_SignpostStub
 		dc.w make_art_tile(ArtTile_SignpostStub,0,0)
-		dc.w   $100
-		dc.b    4,   8,   0,   0
+		dc.w $100
+		dc.b 8/2, 16/2, 0, 0
 ObjDat_SignpostSparkle:
 		dc.l Map_Ring
 		dc.w make_art_tile(ArtTile_Ring,1,0)
-		dc.w    $80
-		dc.b    8,   8,   4,   0
+		dc.w $80
+		dc.b 16/2, 16/2, 4, 0
 Child1_EndSignStub:
 		dc.w 1-1
 		dc.l Obj_SignpostStub
@@ -101454,8 +101454,8 @@ Obj_BossExplosionAnim:
 ObjDat_BossExplosion:
 		dc.l Map_BossExplosion
 		dc.w make_art_tile(ArtTile_BossExplosion,0,1)
-		dc.w      0
-		dc.b   $C,  $C,   0,   0
+		dc.w 0
+		dc.b 24/2, 24/2, 0, 0
 AniRaw_BossExplosion:
 		dc.b    0,   0,   0,   1,   1,   1,   2,   2,   3,   3,   4,   4,   5,   4, $F4
 		even
@@ -104277,8 +104277,8 @@ CopyWordData_2:
 Obj_WaitOffscreen:
 		move.l	#Map_Offscreen,mappings(a0)
 		bset	#2,render_flags(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.l	(sp)+,$34(a0)
 		move.l	#loc_53FFC,(a0)
 
@@ -105126,7 +105126,7 @@ loc_54776:
 		lea	word_54A9A(pc),a1
 		jsr	SetUp_ObjAttributes3(pc)
 		move.l	#loc_54794,(a0)
-		move.b	#8,y_radius(a0)
+		move.b	#16/2,y_radius(a0)
 		bsr.w	sub_549C4
 		jmp	(Draw_Sprite).l
 ; ---------------------------------------------------------------------------
@@ -105439,7 +105439,7 @@ loc_54A4E:
 
 ; ---------------------------------------------------------------------------
 word_54A58:
-		dc.w  -$380, -$300, -$280, -$200
+		dc.w -$380, -$300, -$280, -$200
 word_54A60:
 		dc.w make_art_tile(ArtTile_Animals1,0,1)
 		dc.w make_art_tile(ArtTile_Animals2,0,1)
@@ -105463,30 +105463,30 @@ locret_54A7A:
 ObjDat_EggCapsule:
 		dc.l Map_EggCapsule
 		dc.w make_art_tile(ArtTile_EggCapsule,0,1)
-		dc.w   $200
-		dc.b  $20, $20,   0,   0
+		dc.w $200
+		dc.b 64/2, 64/2, 0, 0
 word_54A88:
-		dc.w   $200
-		dc.b  $10,   8,   5,   0
+		dc.w $200
+		dc.b 32/2, 16/2, 5, 0
 ObjDat3_54A8E:
 		dc.l Map_EggCapsule
 		dc.w make_art_tile(ArtTile_EggCapsule,0,1)
-		dc.w   $180
-		dc.b   $C,  $C,   0,   0
+		dc.w $180
+		dc.b 24/2, 24/2, 0, 0
 word_54A9A:
-		dc.w   $280
-		dc.b    8,   8,   2,   0
+		dc.w $280
+		dc.b 16/2, 16/2, 2, 0
 word_54AA0:
-		dc.w   $200
-		dc.b  $14,   4,   6,   0
+		dc.w $200
+		dc.b 40/2, 8/2, 6, 0
 ChildObjDat_54AA6:
 		dc.w 1-1
 		dc.l loc_54672
-		dc.b    0,-$28
+		dc.b  0,-$28
 ChildObjDat_54AAE:
 		dc.w 1-1
 		dc.l loc_546AE
-		dc.b    0, $28
+		dc.b  0, $28
 ChildObjDat_54AB6:
 		dc.w 2-1
 		dc.l loc_54758
@@ -105623,13 +105623,13 @@ loc_54BF8:
 ObjDat_Bloominator:
 		dc.l Map_Bloominator
 		dc.w make_art_tile(ArtTile_Bloominator,1,0)
-		dc.w   $200
-		dc.b   $C, $18,   0, $23
+		dc.w $200
+		dc.b 24/2, 48/2, 0, $23
 ObjDat3_54C1A:
 		dc.l Map_Bloominator
 		dc.w make_art_tile(ArtTile_Bloominator,1,0)
-		dc.w   $280
-		dc.b    8,   8,   4, $98
+		dc.w $280
+		dc.b 16/2, 16/2, 4, $98
 ChildObjDat_54C26:
 		dc.w 1-1
 		dc.l loc_54B46
@@ -105672,8 +105672,8 @@ Rhinobot_Index:
 loc_54C7A:
 		lea	ObjSlot_Rhinobot(pc),a1
 		jsr	SetUp_ObjAttributesSlotted(pc)
-		move.b	#8,x_radius(a0)
-		move.b	#$10,y_radius(a0)
+		move.b	#16/2,x_radius(a0)
+		move.b	#32/2,y_radius(a0)
 		move.w	#-$10,d0
 		move.w	#-$300,d1
 		btst	#0,render_flags(a0)
@@ -105949,15 +105949,15 @@ ObjSlot_Rhinobot:
 		dc.w make_art_tile(ArtTile_Rhinobot,1,0)
 		dc.w    $15,     0
 		dc.l Map_Rhinobot
-		dc.w   $280
-		dc.b  $14, $10,   0,  $B
+		dc.w $280
+		dc.b 40/2, 32/2, 0, $B
 ObjSlot_54F0C:
 		dc.w 2-1
 		dc.w make_art_tile(ArtTile_Rhinobot-$B6,0,0)
 		dc.w      6,     2
 		dc.l Map_Rhinobot
-		dc.w   $200
-		dc.b   $C,   8,   4,   0
+		dc.w $200
+		dc.b 24/2, 16/2, 4, 0
 ChildObjDat_54F1E:
 		dc.w 1-1
 		dc.l loc_54CF8
@@ -106337,7 +106337,7 @@ loc_5527C:
 		move.l	#loc_552B2,(a0)
 		move.l	#byte_554B9,$30(a0)
 		move.l	#loc_552C6,$34(a0)
-		move.b	#8,y_radius(a0)
+		move.b	#16/2,y_radius(a0)
 		move.w	#-$200,x_vel(a0)
 		move.w	#-$400,y_vel(a0)
 		jmp	(Sprite_CheckDeleteTouch3).l
@@ -106551,20 +106551,20 @@ loc_55448:
 ObjDat_MonkeyDude:
 		dc.l Map_MonkeyDude
 		dc.w make_art_tile(ArtTile_MonkeyDude,1,0)
-		dc.w   $280
-		dc.b  $20, $20,   0,  $B
+		dc.w $280
+		dc.b 64/2, 64/2, 0, $B
 word_55462:
-		dc.w   $300
-		dc.b    4,   4,   3,   0
+		dc.w $300
+		dc.b 8/2, 8/2, 3, 0
 word_55468:
 		dc.w make_art_tile(ArtTile_MonkeyDude,1,1)
-		dc.w   $280
-		dc.b  $20, $20,   6,  $B
+		dc.w $280
+		dc.b 64/2, 64/2, 6, $B
 ObjDat3_55470:
 		dc.l Map_MonkeyDude
 		dc.w make_art_tile(ArtTile_MonkeyDude,0,0)
-		dc.w   $280
-		dc.b  $20, $20,   6, $98
+		dc.w $280
+		dc.b 64/2, 64/2, 6, $98
 ChildObjDat_5547C:
 		dc.w 5-1
 		dc.l loc_5504A
@@ -106768,26 +106768,26 @@ loc_55650:
 ObjDat_CaterKillerJr:
 		dc.l Map_CaterKillerJr
 		dc.w make_art_tile(ArtTile_CaterkillerJr,1,1)
-		dc.w   $280
-		dc.b    8,   8,   0, $17
+		dc.w $280
+		dc.b 16/2, 16/2, 0, $17
 ObjDat3_5566A:
 		dc.l Map_CaterKillerJr
 		dc.w make_art_tile(ArtTile_CaterkillerJr,1,1)
-		dc.w   $280
-		dc.b    8,  $C,   1, $97
+		dc.w $280
+		dc.b 16/2, 24/2, 1, $97
 ObjDat3_55676:
 		dc.l Map_CaterKillerJr
 		dc.w make_art_tile(ArtTile_CaterkillerJr,1,1)
-		dc.w   $280
-		dc.b    8,   8,   2, $97
+		dc.w $280
+		dc.b 16/2, 16/2, 2, $97
 ObjDat3_55682:
 		dc.l Map_MonkeyDude
 		dc.w make_art_tile(ArtTile_MonkeyDude,1,1)
-		dc.w   $280
-		dc.b    4,   4,   3, $98
+		dc.w $280
+		dc.b 8/2, 8/2, 3, $98
 word_5568E:
-		dc.w   $200
-		dc.b  $10, $10,   3,   0
+		dc.w $200
+		dc.b 32/2, 32/2, 3, 0
 ChildObjDat_55694:
 		dc.w 6-1
 		dc.l loc_55588
@@ -106847,8 +106847,8 @@ word_55710:
 ObjDat_Jawz:
 		dc.l Map_Jawz
 		dc.w make_art_tile(ArtTile_Jawz,1,1)
-		dc.w   $280
-		dc.b  $1C,  $C,   0, $D7
+		dc.w $280
+		dc.b 56/2, 24/2, 0, $D7
 byte_55722:
 		dc.b    0,   0,   1, $FC
 		even
@@ -106929,13 +106929,13 @@ sub_557A6:
 ObjDat_Blastoid:
 		dc.l Map_Blastoid
 		dc.w make_art_tile(ArtTile_Blastoid,1,1)
-		dc.w   $280
-		dc.b  $14,  $C,   0, $D7
+		dc.w $280
+		dc.b 40/2, 24/2, 0, $D7
 ObjDat3_557D2:
 		dc.l Map_Blastoid
 		dc.w make_art_tile(ArtTile_Blastoid,1,1)
-		dc.w   $280
-		dc.b    4,   4,   2, $98
+		dc.w $280
+		dc.b 8/2, 8/2, 2, $98
 ChildObjDat_557DE:
 		dc.w 1-1
 		dc.l loc_54B46
@@ -107126,11 +107126,11 @@ locret_55984:
 ObjDat_Buggernaut:
 		dc.l Map_Buggernaut
 		dc.w make_art_tile(ArtTile_Buggernaut,1,1)
-		dc.w   $280
-		dc.b  $10,  $C,   0, $17
+		dc.w $280
+		dc.b 32/2, 24/2, 0, $17
 ObjDat3_Buggernaught_Baby:
-		dc.w   $280
-		dc.b   $C,  $C,   3,   0
+		dc.w $280
+		dc.b 24/2, 24/2, 3, 0
 ChildObjDat_Buggernaught_Baby:
 		dc.w 1-1
 		dc.l Obj_Buggernaught_Baby
@@ -107171,8 +107171,8 @@ loc_559D2:
 		jsr	CreateChild1_Normal(pc)
 
 loc_559F0:
-		move.b	#$10,x_radius(a0)
-		move.b	#$F,y_radius(a0)
+		move.b	#32/2,x_radius(a0)
+		move.b	#30/2,y_radius(a0)
 		move.l	#byte_55D0C,$30(a0)
 		moveq	#0,d0
 		move.b	subtype(a0),d0
@@ -107447,26 +107447,26 @@ loc_55C94:
 ObjDat_TurboSpiker:
 		dc.l Map_TurboSpiker
 		dc.w make_art_tile(ArtTile_TurboSpiker,1,0)
-		dc.w   $280
-		dc.b  $20, $20,   0, $1A
+		dc.w $280
+		dc.b 64/2, 64/2, 0, $1A
 word_55CA6:
-		dc.w   $280
-		dc.b    8, $10,   3, $9E
+		dc.w $280
+		dc.b 16/2, 32/2, 3, $9E
 word_55CAC:
-		dc.w   $200
-		dc.b    4,   8,   4,   0
+		dc.w $200
+		dc.b 8/2, 16/2, 4, 0
 word_55CB2:
-		dc.w   $280
-		dc.b    4,   4,   5,   0
+		dc.w $280
+		dc.b 8/2, 8/2, 5, 0
 word_55CB8:
 		dc.w make_art_tile(ArtTile_TurboSpiker,0,1)
-		dc.w   $200
-		dc.b    8,   8,   8,   0
+		dc.w $200
+		dc.b 16/2, 16/2, 8, 0
 ObjDat3_55CC0:
 		dc.l Map_TurboSpikerHidden
 		dc.w make_art_tile($001,2,1)
-		dc.w   $180
-		dc.b  $10, $10,   0,   0
+		dc.w $180
+		dc.b 32/2, 32/2, 0, 0
 ChildObjDat_55CCC:
 		dc.w 1-1
 		dc.l loc_55B32
@@ -107801,8 +107801,8 @@ loc_56044:
 ObjDat_MegaChopper:
 		dc.l Map_MegaChopper
 		dc.w make_art_tile(ArtTile_MegaChopper,1,0)
-		dc.w   $280
-		dc.b  $20, $20,   0, $D7
+		dc.w $280
+		dc.b 64/2, 64/2, 0, $D7
 AniRaw_MegaChopper:
 		dc.b    2,   0,   1, $FC
 		even
@@ -107866,8 +107866,8 @@ loc_560FA:
 ObjDat_Poindexter:
 		dc.l Map_Poindexter
 		dc.w make_art_tile(ArtTile_Pointdexter,1,1)
-		dc.w   $280
-		dc.b  $14, $14,   0,   0
+		dc.w $280
+		dc.b 40/2, 40/2, 0, 0
 AniRaw_Poindexter:
 		dc.b    0, $7F
 		dc.b    1,   4
@@ -107964,8 +107964,8 @@ ObjSlot_BubblesBadnik:
 		dc.w make_art_tile(ArtTile_BubblesBadnik,1,1)
 		dc.w    $18,     0
 		dc.l Map_BubblesBadnik
-		dc.w   $280
-		dc.b  $14, $18,   0,   0
+		dc.w $280
+		dc.b 40/2, 48/2, 0, 0
 PLCPtr_BubblesBadnik:
 		dc.l ArtUnc_BubblesBadnik
 		dc.l DPLC_BubblesBadnik
@@ -108010,7 +108010,7 @@ loc_5626C:
 		lea	ObjDat_Tunnelbot(pc),a1
 		jsr	SetUp_ObjAttributes(pc)
 		move.b	#-2,collision_property(a0)
-		move.b	#$28,y_radius(a0)
+		move.b	#80/2,y_radius(a0)
 		jsr	(Swing_Setup1).l
 		lea	ChildObjDat_568EA(pc),a2
 		jmp	CreateChild1_Normal(pc)
@@ -108119,7 +108119,7 @@ loc_56390:
 		lea	ObjDat_Tunnelbot(pc),a1
 		jsr	SetUp_ObjAttributes(pc)
 		move.b	#6,collision_property(a0)
-		move.b	#$28,y_radius(a0)
+		move.b	#80/2,y_radius(a0)
 		move.w	#$2E00,(Camera_max_X_pos).w
 		move.w	#$E10,(Camera_target_max_Y_pos).w
 		move.w	#$2E00,$3A(a0)
@@ -108572,26 +108572,26 @@ word_568A8:
 ObjDat_Tunnelbot:
 		dc.l Map_MGZMiniboss
 		dc.w make_art_tile(ArtTile_MGZMiniboss,1,0)
-		dc.w   $280
-		dc.b  $28,  $C,   0, $10
+		dc.w $280
+		dc.b 80/2, 24/2, 0, $10
 ObjDat3_568C0:
 		dc.l Map_MGZEndBossDebris
 		dc.w make_art_tile(ArtTile_MGZMiniBossDebris,2,0)
-		dc.w   $200
-		dc.b  $20, $20,   0,   0
+		dc.w $200
+		dc.b 64/2, 64/2, 0, 0
 ObjDat3_568CC:
 		dc.l Map_MGZMinibossSpires
 		dc.w make_art_tile(ArtTile_MGZSpire,2,0)
-		dc.w   $200
-		dc.b    4, $10,   0, $84
+		dc.w $200
+		dc.b 8/2, 32/2, 0, $84
 word_568D8:
-		dc.w   $280
-		dc.b   $C,  $C,   0,   0
+		dc.w $280
+		dc.b 24/2, 24/2, 0, 0
 ObjDat3_568DE:
 		dc.l Map_MGZMovingSpikePlatform
 		dc.w make_art_tile($001,2,0)
-		dc.w   $280
-		dc.b  $18, $30,   0,   0
+		dc.w $280
+		dc.b 48/2, 96/2, 0, 0
 ChildObjDat_568EA:
 		dc.w 2-1
 		dc.l loc_565C2
@@ -108915,19 +108915,19 @@ loc_56B96:
 ObjDat_Spiker:
 		dc.l Map_Spiker
 		dc.w make_art_tile(ArtTile_Spiker,1,0)
-		dc.w   $280
-		dc.b  $20, $10,   0,  $A
+		dc.w $280
+		dc.b 64/2, 32/2, 0, $A
 word_56BC4:
-		dc.w   $280
-		dc.b  $20,   4,   3,   0
+		dc.w $280
+		dc.b 64/2, 8/2, 3, 0
 word_56BCA:
-		dc.w   $200
-		dc.b  $20,   4,   7, $CA
+		dc.w $200
+		dc.b 64/2, 8/2, 7, $CA
 ObjDat3_56BD0:
 		dc.l Map_Spiker
 		dc.w make_art_tile(ArtTile_Spiker,0,0)
-		dc.w   $280
-		dc.b    4,   4,   5, $98
+		dc.w $280
+		dc.b 8/2, 8/2, 5, $98
 ChildObjDat_56BDC:
 		dc.w 3-1
 		dc.l loc_56A3A
@@ -108980,7 +108980,7 @@ Mantis_Index:
 loc_56C40:
 		lea	ObjDat_Mantis(pc),a1
 		jsr	SetUp_ObjAttributes(pc)
-		move.b	#$29,y_radius(a0)
+		move.b	#82/2,y_radius(a0)
 		lea	ChildObjDat_56D5A(pc),a2
 		jmp	CreateChild1_Normal(pc)
 ; ---------------------------------------------------------------------------
@@ -109099,11 +109099,11 @@ locret_56D46:
 ObjDat_Mantis:
 		dc.l Map_Mantis
 		dc.w make_art_tile(ArtTile_Mantis,1,0)
-		dc.w   $280
-		dc.b  $14, $1C,   0, $1A
+		dc.w $280
+		dc.b 40/2, 56/2, 0, $1A
 word_56D54:
-		dc.w   $200
-		dc.b    4,   4,   5,   0
+		dc.w $200
+		dc.b 8/2, 8/2, 5, 0
 ChildObjDat_56D5A:
 		dc.w 1-1
 		dc.l loc_56D0E
@@ -109270,16 +109270,16 @@ ObjSlot_Clamer:
 		dc.w make_art_tile(ArtTile_Clamer,1,1)
 		dc.w    $12,     0
 		dc.l Map_Clamer
-		dc.w   $280
-		dc.b  $14, $10,   0,  $A
+		dc.w $280
+		dc.b 40/2, 32/2, 0,  $A
 word_56EEA:
-		dc.w   $280
-		dc.b    8,   4,  $B, $D7
+		dc.w $280
+		dc.b 16/2, 8/2, $B, $D7
 ObjDat3_56EF0:
 		dc.l Map_Clamer
 		dc.w make_art_tile(ArtTile_Clamer+$70,1,1)
-		dc.w   $200
-		dc.b    8,   8,   9, $98
+		dc.w $200
+		dc.b 16/2, 16/2, 9, $98
 ChildObjDat_56EFC:
 		dc.w 1-1
 		dc.l loc_56E4A
@@ -109503,14 +109503,14 @@ loc_570E8:
 ObjDat_Sparkle:
 		dc.l Map_Sparkle
 		dc.w make_art_tile(ArtTile_Sparkle,1,1)
-		dc.w   $280
-		dc.b   $C,  $C,   0,  $B
+		dc.w $280
+		dc.b 24/2, 24/2, 0, $B
 word_570FA:
-		dc.w   $200
-		dc.b   $C, $40,   2, $AB
+		dc.w $200
+		dc.b 24/2, 128/2, 2, $AB
 word_57100:
-		dc.w   $280
-		dc.b    8,   8,   6, $98
+		dc.w $280
+		dc.b 16/2, 16/2, 6, $98
 ChildObjDat_57106:
 		dc.w 1-1
 		dc.l loc_5700A
@@ -109643,14 +109643,14 @@ locret_57206:
 ObjDat_Batbot:
 		dc.l Map_Batbot
 		dc.w make_art_tile(ArtTile_Batbot,1,1)
-		dc.w   $280
-		dc.b  $20,   8,   2,  $D
+		dc.w $280
+		dc.b 64/2, 16/2, 2, $D
 word_57214:
-		dc.w   $200
-		dc.b    8,   8,   3,   0
+		dc.w $200
+		dc.b 16/2, 16/2, 3, 0
 word_5721A:
-		dc.w   $200
-		dc.b    4,   4,   5,   0
+		dc.w $200
+		dc.b 8/2, 8/2, 5, 0
 ChildObjDat_57220:
 		dc.w 2-1
 		dc.l loc_5719C
@@ -109692,14 +109692,14 @@ Blaster_Index:
 loc_5726A:
 		lea	ObjDat_Blaster(pc),a1
 		jsr	SetUp_ObjAttributes(pc)
-		move.b	#$10,y_radius(a0)
+		move.b	#32/2,y_radius(a0)
 		bset	#1,render_flags(a0)
 		bclr	#1,render_flags(a0)
 		beq.s	loc_5728A
 		st	$3C(a0)
 
 loc_5728A:
-		move.b	#$E,y_radius(a0)
+		move.b	#28/2,y_radius(a0)
 		moveq	#0,d0
 		move.b	subtype(a0),d0
 		add.w	d0,d0
@@ -109867,21 +109867,21 @@ locret_57436:
 ObjDat_Blaster:
 		dc.l Map_Blaster
 		dc.w make_art_tile(ArtTile_Blaster-6,1,1)
-		dc.w   $280
-		dc.b  $18, $10,   0,  $A
+		dc.w $280
+		dc.b 48/2, 32/2, 0, $A
 word_57444:
-		dc.w   $200
-		dc.b    8,   8,   4,   0
+		dc.w $200
+		dc.b 16/2, 16/2, 4, 0
 ObjDat3_5744A:
 		dc.l Map_Blaster
 		dc.w make_art_tile(ArtTile_Blaster-6,1,1)
-		dc.w   $280
-		dc.b    4,   4,   5, $18
+		dc.w $280
+		dc.b 8/2, 8/2, 5, $18
 ObjDat3_57456:
 		dc.l Map_Blaster
 		dc.w make_art_tile(ArtTile_Blaster-6,1,1)
-		dc.w   $200
-		dc.b    4,   4,   7,   0
+		dc.w $200
+		dc.b 8/2, 8/2, 7, 0
 ChildObjDat_57462:
 		dc.w 1-1
 		dc.l loc_573EA
@@ -110135,16 +110135,16 @@ byte_576EC:
 ObjDat_576F2:
 		dc.l Map_TechnoSqueek
 		dc.w make_art_tile(ArtTile_Technosqueek-6,1,1)
-		dc.w   $280
-		dc.b   $C,   8,   0,  $B
+		dc.w $280
+		dc.b 24/2, 16/2, 0, $B
 ObjDat3_576FE:
 		dc.l Map_TechnoSqueek
 		dc.w make_art_tile(ArtTile_Technosqueek-6,1,1)
-		dc.w   $280
-		dc.b    8,  $C,   5,  $B
+		dc.w $280
+		dc.b 16/2, 24/2, 5, $B
 word_5770A:
-		dc.w   $280
-		dc.b    8,   4,   2,   0
+		dc.w $280
+		dc.b 16/2, 8/2, 2, 0
 ChildObjDat_57710:
 		dc.w 1-1
 		dc.l loc_5764C
@@ -110226,8 +110226,8 @@ loc_577B0:
 		lea	ObjDat_ICZPathFollowPlatform(pc),a1
 		jsr	SetUp_ObjAttributes(pc)
 		move.w	a0,(_unkFAA4).w
-		move.b	#$20,x_radius(a0)
-		move.b	#$12,y_radius(a0)
+		move.b	#64/2,x_radius(a0)
+		move.b	#36/2,y_radius(a0)
 		moveq	#0,d0
 		move.b	subtype(a0),d0
 		lsr.w	#1,d0
@@ -110698,33 +110698,33 @@ locret_57BEA:
 ObjDat_ICZPathFollowPlatform:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,0)
-		dc.w   $280
-		dc.b  $20, $14,   0,   0
+		dc.w $280
+		dc.b 64/2, 40/2, 0, 0
 ObjDat_ICZIceBlock:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc2,2,0)
-		dc.w   $280
-		dc.b  $10, $10, $1E,   0
+		dc.w $280
+		dc.b 32/2, 32/2, $1E, 0
 ObjDat3_57C04:
 		dc.l Map_ICZWallAndColumn
 		dc.w make_art_tile($001,2,0)
-		dc.w   $280
-		dc.b  $10,  $C,   8,   0
+		dc.w $280
+		dc.b 32/2, 24/2, 8, 0
 ObjDat_ICZBreakableWall:
 		dc.l Map_ICZWallAndColumn
 		dc.w make_art_tile($001,2,0)
-		dc.w   $280
-		dc.b  $20, $40,   6,   0
+		dc.w $280
+		dc.b 64/2, 128/2, 6, 0
 ObjDat3_57C1C:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,1)
-		dc.w    $80
-		dc.b    8,   8, $23,   0
+		dc.w $80
+		dc.b 16/2, 16/2, $23, 0
 ObjDat3_57C28:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZIntroSprites,2,1)
-		dc.w    $80
-		dc.b   $C,  $C, $1C,   0
+		dc.w $80
+		dc.b 24/2, 24/2, $1C, 0
 ChildObjDat_57C34:
 		dc.w 6-1
 		dc.l loc_579FA
@@ -110773,7 +110773,7 @@ ICZCrushingColumn_Index:
 loc_57C90:
 		lea	ObjDat_ICZCrushingColumn(pc),a1
 		jsr	SetUp_ObjAttributes(pc)
-		move.b	#$70,y_radius(a0)
+		move.b	#224/2,y_radius(a0)
 		move.w	y_pos(a0),$3E(a0)
 		move.w	#$1F,$2E(a0)
 		cmpi.b	#3,subtype(a0)
@@ -110949,11 +110949,11 @@ loc_57E0A:
 ObjDat_ICZCrushingColumn:
 		dc.l Map_ICZWallAndColumn
 		dc.w make_art_tile($001,2,0)
-		dc.w   $280
-		dc.b  $20, $70,   2,   0
+		dc.w $280
+		dc.b 64/2, 224/2, 2, 0
 word_57E2A:
-		dc.w   $280
-		dc.b  $20, $40,  $D,   0
+		dc.w $280
+		dc.b 64/2, 128/2, $D, 0
 ChildObjDat_57E30:
 		dc.w 1-1
 		dc.l loc_57DFC
@@ -111117,7 +111117,7 @@ loc_57FA6:
 		lea	ObjDat3_58280(pc),a1
 		jsr	SetUp_ObjAttributes(pc)
 		move.l	#loc_58004,(a0)
-		move.b	#$10,y_radius(a0)
+		move.b	#32/2,y_radius(a0)
 		movea.w	$44(a0),a1
 		move.w	x_pos(a1),d0
 		move.w	d0,x_pos(a0)
@@ -111415,22 +111415,22 @@ word_58264:
 ObjDat_ICZFreezer:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc1,1,0)
-		dc.w   $280
-		dc.b  $10,  $C,   6, $9A
+		dc.w $280
+		dc.b 32/2, 24/2, 6, $9A
 word_58278:
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,0)
-		dc.w    $80
-		dc.b   $C,  $C, $16,   0
+		dc.w $80
+		dc.b 24/2, 24/2, $16, 0
 ObjDat3_58280:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,0)
-		dc.w    $80
-		dc.b  $14, $10,   2,   0
+		dc.w $80
+		dc.b 40/2, 32/2, 2, 0
 ObjDat3_5828C:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,0)
-		dc.w    $80
-		dc.b    4,   4,  $C,   0
+		dc.w $80
+		dc.b 8/2, 8/2, $C, 0
 ChildObjDat_58298:
 		dc.w 1-1
 		dc.l loc_57F14
@@ -111636,11 +111636,11 @@ loc_58486:
 ObjDat_ICZSegmentColumn:
 		dc.l Map_ICZWallAndColumn
 		dc.w make_art_tile($001,2,0)
-		dc.w   $280
-		dc.b  $20, $10,  $B,   0
+		dc.w $280
+		dc.b 64/2, 32/2, $B, 0
 word_584A6:
-		dc.w   $280
-		dc.b  $20, $10,  $A,   0
+		dc.w $280
+		dc.b 64/2, 32/2, $A, 0
 ChildObjDat_584AC:
 		dc.w 3-1
 		dc.l loc_58344
@@ -111716,7 +111716,7 @@ loc_5853A:
 loc_58554:
 		move.l	#loc_585C4,(a0)
 		bset	#2,$38(a0)
-		move.b	#$10,y_radius(a0)
+		move.b	#32/2,y_radius(a0)
 		move.w	#$400,d0
 		btst	#0,render_flags(a0)
 		beq.s	loc_58574
@@ -112164,23 +112164,23 @@ sub_588CC:
 ObjDat_ICZSwingingPlatform:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc1,1,0)
-		dc.w    $80
-		dc.b  $20, $10,   7,   0
+		dc.w $80
+		dc.b 64/2, 32/2, 7, 0
 word_588FC:
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,0)
-		dc.w   $280
-		dc.b  $80, $80,   8,   0
+		dc.w $280
+		dc.b 256/2, 256/2, 8, 0
 ObjDat3_58904:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,0)
-		dc.w   $280
-		dc.b    8,   8,   8,   0
+		dc.w $280
+		dc.b 16/2, 16/2, 8, 0
 word_58910:
-		dc.w   $300
-		dc.b  $20, $10, $27,   0
+		dc.w $300
+		dc.b 64/2, 32/2, $27, 0
 word_58916:
-		dc.w   $300
-		dc.b  $30,   8, $27,   0
+		dc.w $300
+		dc.b 96/2, 16/2, $27, 0
 ChildObjDat_5891C:
 		dc.w 3-1
 		dc.l loc_5865C
@@ -112209,7 +112209,7 @@ Obj_ICZStalagtite:
 		lea	ObjDat_ICZStalagtite(pc),a1
 		jsr	SetUp_ObjAttributes(pc)
 		move.l	#loc_58966,(a0)
-		move.b	#$10,y_radius(a0)
+		move.b	#32/2,y_radius(a0)
 		rts
 ; ---------------------------------------------------------------------------
 
@@ -112296,13 +112296,13 @@ sub_58A22:
 ObjDat_ICZStalagtite:
 		dc.l Map_ICZWallAndColumn
 		dc.w make_art_tile($001,2,0)
-		dc.w   $280
-		dc.b  $10, $20,   7,   0
+		dc.w $280
+		dc.b 32/2, 64/2, 7, 0
 ObjDat3_58A3E:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,1)
-		dc.w   $280
-		dc.b    4,   4,  $F,   0
+		dc.w $280
+		dc.b 8/2, 8/2, $F, 0
 ChildObjDat_58A4A:
 		dc.w $C-1
 		dc.l loc_589E8
@@ -112384,8 +112384,8 @@ loc_58AE8:
 ObjDat_ICZIceSpikes:
 		dc.l Map_ICZWallAndColumn
 		dc.w make_art_tile($001,2,0)
-		dc.w   $280
-		dc.b   $C, $10,   5,   0
+		dc.w $280
+		dc.b 24/2, 32/2, 5, 0
 ChildObjDat_58B14:
 		dc.w 1-1
 		dc.l loc_58AE8
@@ -112440,8 +112440,8 @@ loc_58B78:
 
 loc_58B8A:
 		bset	#Status_Roll,status(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		move.w	#-$300,y_vel(a1)
 		bset	#Status_InAir,status(a1)
@@ -112478,12 +112478,12 @@ loc_58BF8:
 ObjDat_ICZIceCube:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,0)
-		dc.w    $80
-		dc.b  $18, $10,   3, $2E
+		dc.w $80
+		dc.b 48/2, 32/2, 3, $2E
 word_58C18:
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,1)
-		dc.w   $280
-		dc.b  $20, $20, $12,   0
+		dc.w $280
+		dc.b 64/2, 64/2, $12, 0
 ChildObjDat_58C20:
 		dc.w $C-1
 		dc.l loc_58BD2
@@ -112566,13 +112566,13 @@ word_58CC4:
 ObjDat3_58CCA:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,0)
-		dc.w   $280
-		dc.b  $10, $18,   5, $82
+		dc.w $280
+		dc.b 32/2, 48/2, 5, $82
 ObjDat3_58CD6:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,0)
-		dc.w   $280
-		dc.b  $10, $10,   4, $D7
+		dc.w $280
+		dc.b 32/2, 32/2, 4, $D7
 ChildObjDat_58CE2:
 		dc.w $C-1
 		dc.l loc_589E8
@@ -112866,27 +112866,27 @@ off_58F8C:
 ObjDat3_58FAC:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc2,2,0)
-		dc.w    $80
-		dc.b  $18,   8, $20,   0
+		dc.w $80
+		dc.b 48/2, 16/2, $20, 0
 ObjDat3_58FB8:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc2,2,1)
-		dc.w    $80
-		dc.b    8, $10, $21,   0
+		dc.w $80
+		dc.b 16/2, 32/2, $21, 0
 ObjDat3_58FC4:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc2,2,1)
-		dc.w    $80
-		dc.b  $10, $10, $22,   0
+		dc.w $80
+		dc.b 32/2, 32/2, $22, 0
 ObjDat3_58FD0:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,0)
-		dc.w    $80
-		dc.b    4,   4,  $B,   0
+		dc.w $80
+		dc.b 8/2, 8/2, $B, 0
 word_58FDC:
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,0)
-		dc.w    $80
-		dc.b    8,   8,   9,   0
+		dc.w $80
+		dc.b 16/2, 16/2, 9, 0
 ChildObjDat_58FE4:
 		dc.w 6-1
 		dc.l loc_58F00
@@ -113193,12 +113193,12 @@ loc_59248:
 ObjDat_ICZTensionPlatform:
 		dc.l Map_ICZPlatforms
 		dc.w make_art_tile(ArtTile_ICZMisc2,2,0)
-		dc.w   $280
-		dc.b  $18,  $C, $1F,   0
+		dc.w $280
+		dc.b 48/2, 24/2, $1F, 0
 word_59260:
 		dc.w make_art_tile(ArtTile_ICZMisc1,2,0)
-		dc.w   $280
-		dc.b  $40, $40,   8,   0
+		dc.w $280
+		dc.b 128/2, 128/2, 8, 0
 ChildObjDat_59268:
 		dc.w 2-1
 		dc.l loc_5905A
@@ -113237,8 +113237,8 @@ loc_592A6:
 
 loc_592BC:
 		move.b	#2,routine(a0)
-		move.b	#$F,y_radius(a0)
-		move.b	#4,x_radius(a0)
+		move.b	#30/2,y_radius(a0)
+		move.b	#8/2,x_radius(a0)
 		bclr	#5,$38(a0)
 		clr.b	anim_frame(a0)
 		clr.b	anim_frame_timer(a0)
@@ -113317,7 +113317,7 @@ loc_5939C:
 
 loc_593A0:
 		move.b	#6,routine(a0)
-		move.b	#$B,y_radius(a0)
+		move.b	#22/2,y_radius(a0)
 		move.l	#loc_593BE,$34(a0)
 		rts
 ; ---------------------------------------------------------------------------
@@ -113393,7 +113393,7 @@ loc_59452:
 loc_59474:
 		move.b	#$C,routine(a0)
 		move.b	#0,mapping_frame(a0)
-		move.b	#$F,y_radius(a0)
+		move.b	#30/2,y_radius(a0)
 		subq.w	#4,y_pos(a0)
 		rts
 ; ---------------------------------------------------------------------------
@@ -113505,13 +113505,13 @@ ObjSlot_Penguinator:
 		dc.w make_art_tile(ArtTile_Penguinator,1,0)
 		dc.w    $12,     0
 		dc.l Map_Penguinator
-		dc.w   $280
-		dc.b  $14, $10,   0, $1A
+		dc.w $280
+		dc.b 40/2, 32/2, 0, $1A
 ObjDat_ICZSnowdust:
 		dc.l Map_ICZSnowdust
 		dc.w make_art_tile(ArtTile_ICZSnowdust,1,0)
-		dc.w      0
-		dc.b    4, $18,   0,   0
+		dc.w 0
+		dc.b 8/2, 48/2, 0, 0
 ChildObjDat_59592:
 		dc.w 1-1
 		dc.l Obj_ICZSnowdust
@@ -113587,7 +113587,7 @@ loc_59648:
 		lea	word_59732(pc),a1
 		jsr	SetUp_ObjAttributes3(pc)
 		bset	#3,shield_reaction(a0)
-		move.b	#8,x_radius(a0)
+		move.b	#16/2,x_radius(a0)
 		move.l	#loc_5967E,(a0)
 		moveq	#0,d0
 		move.b	subtype(a0),d0
@@ -113672,11 +113672,11 @@ locret_59724:
 ObjDat_StarPointer:
 		dc.l Map_StarPointer
 		dc.w make_art_tile(ArtTile_StarPointer,1,0)
-		dc.w   $280
-		dc.b    8,   8,   0,  $B
+		dc.w $280
+		dc.b 16/2, 16/2, 0,  $B
 word_59732:
-		dc.w   $280
-		dc.b    8,   8,   1, $8B
+		dc.w $280
+		dc.b 16/2, 16/2, 1, $8B
 ChildObjDat_59738:
 		dc.w 4-1
 		dc.l loc_59648
@@ -113973,19 +113973,19 @@ loc_599E8:
 ObjDat_SnaleBlaster:
 		dc.l Map_SnaleBlaster
 		dc.w make_art_tile(ArtTile_SnaleBlaster,1,0)
-		dc.w   $200
-		dc.b  $10, $10,   0,  $B
+		dc.w $200
+		dc.b 32/2, 32/2, 0, $B
 word_59A14:
-		dc.w   $180
-		dc.b    4,  $C,   5,   0
+		dc.w $180
+		dc.b 8/2, 24/2, 5, 0
 word_59A1A:
-		dc.w   $200
-		dc.b    4,   4,   7,   0
+		dc.w $200
+		dc.b 8/2, 8/2, 7, 0
 ObjDat3_59A10:
 		dc.l Map_SnaleBlaster
 		dc.w make_art_tile(ArtTile_SnaleBlaster,0,1)
-		dc.w   $200
-		dc.b    4,   4,   9, $98
+		dc.w $200
+		dc.b 8/2, 8/2, 9, $98
 ChildObjDat_59A1C:
 		dc.w 3-1
 		dc.l loc_59912
@@ -114105,7 +114105,7 @@ off_59B16:
 loc_59B20:
 		lea	word_59D56(pc),a1
 		jsr	SetUp_ObjAttributes3(pc)
-		move.b	#8,y_radius(a0)
+		move.b	#16/2,y_radius(a0)
 		move.b	#-$10,child_dy(a0)
 		move.w	x_pos(a0),$3E(a0)
 		move.w	y_pos(a0),$40(a0)
@@ -114355,14 +114355,14 @@ loc_59D42:
 ObjDat_Ribot:
 		dc.l Map_Ribot
 		dc.w make_art_tile(ArtTile_Ribot,1,0)
-		dc.w   $280
-		dc.b  $10,  $C,   0,  $B
+		dc.w $280
+		dc.b 32/2, 24/2, 0, $B
 word_59D56:
-		dc.w   $200
-		dc.b    8,   8,   7, $97
+		dc.w $200
+		dc.b 16/2, 16/2, 7, $97
 word_59D5C:
-		dc.w   $200
-		dc.b    4,   4,   6,   0
+		dc.w $200
+		dc.b 8/2, 8/2, 6, 0
 ChildObjDat_59D62:
 		dc.w 2-1
 		dc.l loc_59AFA
@@ -114491,11 +114491,11 @@ locret_59E6C:
 ObjDat_Orbinaut:
 		dc.l Map_Orbinaut
 		dc.w make_art_tile(ArtTile_Orbinaut,1,0)
-		dc.w   $280
-		dc.b    8,   8,   0,  $B
+		dc.w $280
+		dc.b 16/2, 16/2, 0, $B
 word_59E7A:
-		dc.w   $280
-		dc.b    8,   8,   1, $8B
+		dc.w $280
+		dc.b 16/2, 16/2, 1, $8B
 ChildObjDat_59E80:
 		dc.w 4-1
 		dc.l loc_59E10
@@ -114697,15 +114697,15 @@ loc_5A05C:
 ObjDat_Corkey:
 		dc.l Map_Corkey
 		dc.w make_art_tile(ArtTile_Corkey,1,0)
-		dc.w   $280
-		dc.b  $10,  $C,   0,  $B
+		dc.w $280
+		dc.b 32/2, 24/2, 0, $B
 word_5A074:
-		dc.w   $280
-		dc.b    8,   4,   1,   0
+		dc.w $280
+		dc.b 16/2, 8/2, 1, 0
 word_5A07A:
 		dc.w make_art_tile(ArtTile_Corkey,0,0)
-		dc.w   $280
-		dc.b    4, $50,   0, $A0
+		dc.w $280
+		dc.b 8/2, 160/2, 0, $A0
 ChildObjDat_5A082:
 		dc.w 1-1
 		dc.l loc_59F5A
@@ -114907,8 +114907,8 @@ ObjSlot_Flybot767:
 		dc.w make_art_tile(ArtTile_Flybot767,1,1)
 		dc.w     $C,     0
 		dc.l Map_Flybot767
-		dc.w   $280
-		dc.b  $10, $10,   0, $1A
+		dc.w $280
+		dc.b 32/2, 32/2, 0, $1A
 DPLCPtr_Flybot767:
 		dc.l ArtUnc_Flybot767
 		dc.l DPLC_Flybot767
@@ -115409,13 +115409,13 @@ locret_5A7E6:
 ObjDat_LBZ1Robotnik:
 		dc.l Map_RobotnikShip
 		dc.w make_art_tile(ArtTile_RobotnikShip,0,0)
-		dc.w   $100
-		dc.b  $20, $20,  $A,  $F
+		dc.w $100
+		dc.b 64/2, 64/2, $A, $F
 ObjDat3_5A7F4:
 		dc.l Map_LBZMinibossBox
 		dc.w make_art_tile(ArtTile_LBZMinibossBox,2,0)
-		dc.w   $100
-		dc.b  $14, $14,   0,   0
+		dc.w $100
+		dc.b 40/2, 40/2, 0, 0
 ChildObjDat_5A800:
 		dc.w 1-1
 		dc.l loc_5A4AA
@@ -115670,8 +115670,8 @@ word_5AAEA:
 ObjDat_LBZ2RobotnikShip:
 		dc.l Map_RobotnikShip
 		dc.w make_art_tile(ArtTile_RobotnikShip,0,1)
-		dc.w    $80
-		dc.b  $20, $20,  $A, $CA
+		dc.w $80
+		dc.b 64/2, 64/2, $A, $CA
 
 		; unused
 		dc.w 1-1
@@ -116399,8 +116399,8 @@ loc_5B708:
 		move.l	(Debug_saved_mappings).w,mappings(a1)
 		move.w	(Debug_saved_art_tile).w,art_tile(a1)
 		bsr.s	sub_5B736
-		move.b	#$13,y_radius(a1)
-		move.b	#9,x_radius(a1)
+		move.b	#38/2,y_radius(a1)
+		move.b	#18/2,x_radius(a1)
 
 locret_5B734:
 		rts
