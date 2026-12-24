@@ -3,6 +3,8 @@
 THIS IS AN EXPERIMENTAL BRANCH, NOT INTENDED FOR USE RIGHT NOW! While it is being actively worked on, until it
 is considered "ready", we'd recommend using the main branch.
 
+You can read the differences from the main disassembly [here](https://github.com/sonicretro/skdisasm/pull/106).
+
 Any and all content presented in this repository is presented for informational and educational purposes only.
 Commercial usage is expressly prohibited. Sonic Retro claims no ownership of any code in these repositories.
 You assume any and all responsibility for using this content responsibly. Sonic Retro claims no responsibiliy or warranty.
