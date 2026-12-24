@@ -1208,8 +1208,8 @@ locretK_556F6:
 locK_556F8:
 		move.l	#locK_5576A,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$18,height_pixels(a0)
-		move.b	#$18,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.w	#make_art_tile(ArtTile_MHZEndBossPillar,3,1),art_tile(a0)
 		move.l	#Map_MHZEndBossMisc,mappings(a0)
@@ -1221,8 +1221,8 @@ locK_556F8:
 locK_55732:
 		move.l	#locK_5576A,(a0)
 		move.b	#$44,render_flags(a0)
-		move.b	#$80,height_pixels(a0)
-		move.b	#$C,width_pixels(a0)
+		move.b	#256/2,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
 		move.w	#$380,priority(a0)
 		move.w	#make_art_tile(ArtTile_MHZEndBossPillar,3,0),art_tile(a0)
 		move.l	#Map_MHZEndBossMisc,mappings(a0)
@@ -1242,8 +1242,8 @@ locK_55776:
 locK_5577C:
 		move.l	#locK_557C8,(a0)
 		move.b	#$44,render_flags(a0)
-		move.b	#$10,height_pixels(a0)
-		move.b	#$10,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
 		move.w	#make_art_tile(ArtTile_MHZEndBossSpikes,1,0),art_tile(a0)
 		move.l	#Map_MHZEndBossMisc,mappings(a0)
 		move.b	#$8B,collision_flags(a0)

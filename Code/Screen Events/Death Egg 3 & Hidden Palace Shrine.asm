@@ -382,7 +382,7 @@ subK_5A79E:
 		lsl.w	#2,d1
 		addi.l	#ArtUnc_DEZFBLaser,d1
 		move.w	#tiles_to_bytes($208),d2
-		move.w	#$40,d3
+		move.w	#$80/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 locretK_5A7C6:
@@ -393,7 +393,7 @@ locretK_5A7C6:
 
 Obj_5A7C8:
 		move.l	#locK_5A7EC,(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$130,x_pos(a0)
 		move.w	#$F0,y_pos(a0)
 		bset	#7,status(a0)
@@ -457,8 +457,8 @@ locK_5A860:
 Obj_5A872:
 		move.l	#locK_5A8B2,(a0)
 		move.b	#$84,render_flags(a0)
-		move.b	#$10,height_pixels(a0)
-		move.b	#$C,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.w	#make_art_tile($001,2,1),art_tile(a0)
 		move.l	#Map_DEZ3Blocks,mappings(a0)
@@ -488,7 +488,7 @@ locK_5A8C4:
 
 Obj_5A8E6:
 		move.l	#locK_5A904,(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$40,x_pos(a0)
 		move.w	#$F0,y_pos(a0)
 		bset	#7,status(a0)

@@ -6,8 +6,8 @@ Obj_Spring:
 		move.l	#Map_Spring,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SpikesSprings+$10,0,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$200,priority(a0)
 		move.w	x_pos(a0),$32(a0)
 		move.w	y_pos(a0),$34(a0)
@@ -34,8 +34,8 @@ subK_22D54:
 		move.l	#Map_Spring,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SpikesSprings+$10,0,0),art_tile(a0)
 		ori.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$200,priority(a0)
 		move.w	x_pos(a0),$32(a0)
 		move.w	y_pos(a0),$34(a0)
@@ -65,7 +65,7 @@ Spring_Horizontal:
 		move.b	#2,anim(a0)
 		move.b	#3,mapping_frame(a0)
 		move.w	#make_art_tile(ArtTile_SpikesSprings+$20,0,0),art_tile(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		move.l	#Obj_Spring_Horizontal,(a0)
 		tst.w	(Competition_mode).w
 		beq.w	Spring_Common
@@ -1074,14 +1074,14 @@ locretK_23B16:
 ; ---------------------------------------------------------------------------
 ; byte3_221A6:
 byteK_23B18:
-		dc.b   $C,   8,   0,   1
-		dc.b   $C,   8,   0,   0
-		dc.b   $C,   8,   0,   1
-		dc.b    8,  $C,   1,   0
-		dc.b   $C,   8,   2,   1
-		dc.b   $C,   8,   3,   1
-		dc.b   $C,   8,   2,   1
-		dc.b   $C,   8,   3,   1
+		dc.b 24/2, 16/2,   0,   1
+		dc.b 24/2, 16/2,   0,   0
+		dc.b 24/2, 16/2,   0,   1
+		dc.b 16/2, 24/2,   1,   0
+		dc.b 24/2, 16/2,   2,   1
+		dc.b 24/2, 16/2,   3,   1
+		dc.b 24/2, 16/2,   2,   1
+		dc.b 24/2, 16/2,   3,   1
 		even
 ; ---------------------------------------------------------------------------
 

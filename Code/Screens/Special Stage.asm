@@ -890,8 +890,8 @@ AllocateObjectAfterCurrent_SpecialStage:
 ; ---------------------------------------------------------------------------
 
 Obj_SStage_8DF8:
-		move.b	#$80,width_pixels(a0)
-		move.b	#$80,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#256/2,height_pixels(a0)
 		move.w	#0,priority(a0)
 		move.l	#Map_SSIcons,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SStage_Icons,2,1),art_tile(a0)
@@ -914,8 +914,8 @@ Obj_SStage_8E40:
 		move.b	#1,mapping_frame(a1)
 ; loc3_7DD4:
 locK_8E5C:
-		move.b	#$80,width_pixels(a0)
-		move.b	#$80,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#256/2,height_pixels(a0)
 		move.w	#0,priority(a0)
 		move.l	#Map_GetBlueSpheres,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SStage_GetBlueSpheres,1,1),art_tile(a0)
@@ -1014,8 +1014,8 @@ Map_GetBlueSpheres:
 
 Obj_SStage_8FAA:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$200,priority(a0)
 		move.l	#Map_SStageSonic,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SStage_Player1,0,1),art_tile(a0)
@@ -1221,8 +1221,8 @@ byteK_9204:
 
 Obj_SStage_9212:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$180,priority(a0)
 		move.l	#Map_SStageTails,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SStage_Player2,1,1),art_tile(a0)
@@ -1435,8 +1435,8 @@ subK_9402:
 
 Obj_SStage_9444:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$100,priority(a0)
 		move.l	#Map_SStageTailstails,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SStage_Player2_Tail,1,1),art_tile(a0)
@@ -1484,8 +1484,8 @@ Obj_SStage_8380:
 
 loc3_8392:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	#$380,priority(a0)
 		move.l	#Map_SStageShadow,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SStage_Shadow,3,1),art_tile(a0)

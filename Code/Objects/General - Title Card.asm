@@ -264,7 +264,7 @@ locK_2D90A:
 		st	$34(a1)
 ; loc3_2CC56:
 locK_2D920:
-		move.b	#$70,height_pixels(a0)
+		move.b	#224/2,height_pixels(a0)
 		jmp	(Draw_Sprite).l
 ; ---------------------------------------------------------------------------
 
@@ -411,21 +411,21 @@ ObjArray_TtlCard:
 		dc.w   $260
 		dc.w    $E0
 		dc.b    4
-		dc.b  $80
+		dc.b  256/2
 		dc.w      3
 		dc.l Obj_TitleCardElement
 		dc.w   $17C
 		dc.w   $2FC
 		dc.w   $100
 		dc.b    3
-		dc.b  $24
+		dc.b  72/2
 		dc.w      5
 		dc.l Obj_TitleCardAct
 		dc.w   $184
 		dc.w   $344
 		dc.w   $120
 		dc.b    2
-		dc.b  $1C
+		dc.b  56/2
 		dc.w      7
 		dc.l Obj_TitleCardRedBanner
 		dc.w    $C0
@@ -440,7 +440,7 @@ ObjArray_TtlCard2:
 		dc.w   $21C
 		dc.w    $BC
 		dc.b  $12
-		dc.b  $80
+		dc.b  256/2
 		dc.w      1
 ObjArray_TtlCardBonus:
 		dc.l Obj_TitleCardElement
@@ -448,12 +448,12 @@ ObjArray_TtlCardBonus:
 		dc.w   $188
 		dc.w    $E8
 		dc.b  $13
-		dc.b  $80
+		dc.b  256/2
 		dc.w      1
 		dc.l Obj_TitleCardElement
 		dc.w   $128
 		dc.w   $1E8
 		dc.w    $E8
 		dc.b  $14
-		dc.b  $80
+		dc.b  256/2
 		dc.w      1

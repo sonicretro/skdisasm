@@ -268,17 +268,17 @@ ObjSlot_Cluckoid:
 		dc.w    $11,     2
 		dc.l Map_Cluckoid
 		dc.w   $280
-		dc.b  $14, $10,   0, $1A
+		dc.b 40/2, 32/2,   0, $1A
 ObjDat3_8E3EA:
 		dc.l Map_CluckoidArrow
 		dc.w make_art_tile(ArtTile_Cluckoid+$22,1,1)
 		dc.w   $280
-		dc.b  $10,  $C,   0,   0
+		dc.b 32/2, 24/2,   0,   0
 ObjDat3_8E3F6:
 		dc.l Map_MHZPollen
 		dc.w make_art_tile(ArtTile_MHZMisc+$1C,3,1)
 		dc.w      0
-		dc.b    8,   8,   0,   0
+		dc.b 16/2,   16/2,   0,   0
 ChildObjDat_8E402:
 		dc.w 1-1
 		dc.l locK_8E2BE

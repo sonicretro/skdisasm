@@ -543,7 +543,7 @@ locretK_59FC2:
 
 Obj_59FC4:
 		move.l	#locK_59FDC,(a0)
-		move.b	#$C0,height_pixels(a0)
+		move.b	#384/2,height_pixels(a0)
 		move.w	#$640,y_pos(a0)
 		bset	#7,status(a0)
 

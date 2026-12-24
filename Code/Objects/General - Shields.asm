@@ -7,8 +7,8 @@ Obj_InstaShield:
 		move.l	#ArtUnc_InstaShield,shield_art(a0)			; Used by PLCLoad_Shields
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.w	#make_art_tile(ArtTile_Shield,0,0),art_tile(a0)
 		move.w	#tiles_to_bytes(ArtTile_Shield),vram_art(a0)	; Used by PLCLoad_Shields
 		btst	#7,(Player_1+art_tile).w
@@ -78,8 +78,8 @@ Obj_FireShield:
 		move.l	#ArtUnc_FireShield,shield_art(a0)			; Used by PLCLoad_Shields
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.w	#make_art_tile(ArtTile_Shield,0,0),art_tile(a0)
 		move.w	#tiles_to_bytes(ArtTile_Shield),vram_art(a0)	; Used by PLCLoad_Shields
 		btst	#7,(Player_1+art_tile).w
@@ -167,8 +167,8 @@ Obj_LightningShield:
 		move.l	#ArtUnc_LightningShield,shield_art(a0)			; Used by PLCLoad_Shields
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.w	#make_art_tile(ArtTile_Shield,0,0),art_tile(a0)
 		move.w	#tiles_to_bytes(ArtTile_Shield),vram_art(a0)	; Used by PLCLoad_Shields
 		btst	#7,(Player_1+art_tile).w
@@ -313,8 +313,8 @@ Obj_LightningShield_CreateSpark_Part2:
 		move.w	art_tile(a0),art_tile(a1)	; (Spark) Inherit art_tile from source object (Lightning Shield, Hyper Sonic Stars)
 		move.b	#4,render_flags(a1)
 		move.w	#$80,priority(a1)
-		move.b	#8,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#16/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 	if Sonic3_Alone
 		move.b	#1,anim(a1)
 	else
@@ -378,8 +378,8 @@ Obj_BubbleShield:
 		move.l	#ArtUnc_BubbleShield,shield_art(a0)			; Used by PLCLoad_Shields
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.w	#make_art_tile(ArtTile_Shield,0,0),art_tile(a0)
 		move.w	#tiles_to_bytes(ArtTile_Shield),vram_art(a0)	; Used by PLCLoad_Shields
 		btst	#7,(Player_1+art_tile).w

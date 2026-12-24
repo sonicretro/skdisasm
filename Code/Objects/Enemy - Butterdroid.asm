@@ -42,7 +42,7 @@ ObjSlot_Butterdroid:
 		dc.w      9,     0
 		dc.l Map_Butterdroid
 		dc.w   $280
-		dc.b   $C,  $C,   0, $17
+		dc.b   24/2,  24/2,   0, $17
 DPLCPtr_Butterdroid:
 		dc.l ArtUnc_Butterdroid
 		dc.l DPLC_Butterdroid

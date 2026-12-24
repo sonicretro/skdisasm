@@ -346,16 +346,16 @@ ObjSlot_SSEntryRing:
 		dc.w make_art_tile(ArtTile_Explosion,1,0)
 		dc.w    $40,     4
 		dc.l Map_SSEntryRing
-		dc.w   $280
-		dc.b  $20, $20,   0,   0
+		dc.w $280
+		dc.b 64/2, 64/2, 0, 0
 
 ObjSlot_SSEntryFlash:
 		dc.w 1-1
 		dc.w make_art_tile(ArtTile_Player_1,1,0)
 		dc.w    $18,     6
 		dc.l Map_SSEntryFlash
-		dc.w   $200
-		dc.b  $20, $20,   0,   0
+		dc.w $200
+		dc.b 64/2, 64/2, 0, 0
 
 	if Sonic3_Alone
 ChildObjDat_44476:

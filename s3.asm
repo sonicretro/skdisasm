@@ -22045,84 +22045,84 @@ ObjArray_LevResults:
 		dc.w  -$220			; X position
 		dc.w    $B8			; Y position
 		dc.b  $13			; Mapping frame
-		dc.b  $48			; Width
+		dc.b  144/2			; Width
 		dc.w      1			; Place in exit queue
 		dc.l Obj_LevResultsGeneral
 		dc.w   $130
 		dc.w  -$1D0
 		dc.w    $B8
 		dc.b  $11
-		dc.b  $30
+		dc.b  96/2
 		dc.w      1
 		dc.l Obj_LevResultsGeneral
 		dc.w    $E8
 		dc.w   $468
 		dc.w    $CC
 		dc.b  $10
-		dc.b  $70
+		dc.b  224/2
 		dc.w      3
 		dc.l Obj_LevResultsGeneral
 		dc.w   $160
 		dc.w   $4E0
 		dc.w    $BC
 		dc.b   $F
-		dc.b  $38
+		dc.b  112/2
 		dc.w      3
 		dc.l Obj_LevResultsGeneral
 		dc.w    $C0
 		dc.w   $4C0
 		dc.w    $F0
 		dc.b   $E
-		dc.b  $20
+		dc.b  64/2
 		dc.w      5
 		dc.l Obj_LevResultsGeneral
 		dc.w    $E8
 		dc.w   $4E8
 		dc.w    $F0
 		dc.b   $C
-		dc.b  $30
+		dc.b  96/2
 		dc.w      5
 		dc.l Obj_LevelResultsTimeBonus
 		dc.w   $178
 		dc.w   $578
 		dc.w    $F0
 		dc.b    1
-		dc.b  $40
+		dc.b  128/2
 		dc.w      5
 		dc.l Obj_LevResultsGeneral
 		dc.w    $C0
 		dc.w   $500
 		dc.w   $100
 		dc.b   $D
-		dc.b  $20
+		dc.b  64/2
 		dc.w      7
 		dc.l Obj_LevResultsGeneral
 		dc.w    $E8
 		dc.w   $528
 		dc.w   $100
 		dc.b   $C
-		dc.b  $30
+		dc.b  96/2
 		dc.w      7
 		dc.l Obj_LevelResultsRingBonus
 		dc.w   $178
 		dc.w   $5B8
 		dc.w   $100
 		dc.b    1
-		dc.b  $40
+		dc.b  128/2
 		dc.w      7
 		dc.l Obj_LevResultsGeneral
 		dc.w    $D4
 		dc.w   $554
 		dc.w   $11C
 		dc.b   $B
-		dc.b  $30
+		dc.b  96/2
 		dc.w      9
 		dc.l Obj_LevelResultsTotal
 		dc.w   $178
 		dc.w   $5F8
 		dc.w   $11C
 		dc.b    1
-		dc.b  $40
+		dc.b  128/2
 		dc.w      9
 ; ---------------------------------------------------------------------------
 
@@ -22407,77 +22407,77 @@ loc_2D5E8:
 ObjDat2_2D5F0:
 		dc.l loc_2D710
 		dc.w   $120,  $4E0,  $100
-		dc.b  $17, $60
+		dc.b  $17, 192/2
 		dc.l loc_2D710
 		dc.w    $C0,  $4C0,  $118
-		dc.b  $18, $58
+		dc.b  $18, 176/2
 		dc.l loc_2D71A
 		dc.w   $178,  $578,  $118
-		dc.b    1, $40
+		dc.b    1, 128/2
 		dc.l loc_2D710
 		dc.w    $C0,  $500,  $128
-		dc.b  $19, $40
+		dc.b  $19, 128/2
 		dc.l loc_2D724
 		dc.w   $178,  $5B8,  $128
-		dc.b    1, $40
+		dc.b    1, 128/2
 		dc.l loc_2D736
 		dc.w    $C0,  $540,  $138
-		dc.b  $1A, $48
+		dc.b  $1A, 144/2
 		dc.l loc_2D74A
 		dc.w   $120,  $120,   $D0
 		dc.b  $1B,   0
 		dc.l loc_2D74A
 		dc.w   $110,  $110,   $E8
-		dc.b  $1C,   1
+		dc.b  $1C,   2/2
 		dc.l loc_2D74A
 		dc.w   $130,  $130,   $E8
-		dc.b  $1D,   2
+		dc.b  $1D,   4/2
 		dc.l loc_2D74A
 		dc.w   $100,  $100,   $D0
-		dc.b  $1E,   3
+		dc.b  $1E,   6/2
 		dc.l loc_2D74A
 		dc.w   $140,  $140,   $D0
-		dc.b  $1F,   4
+		dc.b  $1F,   8/2
 		dc.l loc_2D74A
 		dc.w    $F0,   $F0,   $E8
-		dc.b  $20,   5
+		dc.b  $20,   10/2
 		dc.l loc_2D74A
 		dc.w   $150,  $150,   $E8
-		dc.b  $21,   6
+		dc.b  $21,   12/2
 		dc.l loc_2D76C
 		dc.w   $120,  $460,   $A0
-		dc.b  $22, $60
+		dc.b  $22, 192/2
 		dc.l loc_2D776
 		dc.w    $D4,  $394,   $98
-		dc.b  $13, $48
+		dc.b  $13, 144/2
 		dc.l loc_2D7AC
 		dc.w   $124,  $3E4,   $98
-		dc.b  $23, $48
+		dc.b  $23, 144/2
 		dc.l loc_2D7DE
 		dc.w   $120,  $460,   $B0
-		dc.b  $24, $64
+		dc.b  $24, 200/2
 		dc.l loc_2D800
 		dc.w   $114,  $3D4,   $98
-		dc.b  $25, $20
+		dc.b  $25, 64/2
 		dc.l loc_2D828
 		dc.w   $118,  $458,   $B0
-		dc.b  $26, $10
+		dc.b  $26, 32/2
 ObjDat2_2D6D4:
 		dc.l loc_2D710
 		dc.w   $120,  $420,   $98
-		dc.b  $27, $60
+		dc.b  $27, 192/2
 		dc.l loc_2D710
 		dc.w   $100,  $400,   $98
-		dc.b  $13, $48
+		dc.b  $13, 144/2
 		dc.l loc_2D710
 		dc.w    $C0,  $440,   $B0
-		dc.b  $28, $20
+		dc.b  $28, 64/2
 		dc.l loc_2D710
 		dc.w    $E8,  $468,   $B0
-		dc.b  $12, $50
+		dc.b  $12, 160/2
 		dc.l loc_2D710
 		dc.w   $138,  $4B8,   $B0
-		dc.b  $13, $48
+		dc.b  $13, 144/2
 ; ---------------------------------------------------------------------------
 
 loc_2D710:

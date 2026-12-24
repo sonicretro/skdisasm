@@ -44,14 +44,14 @@ Tails2P_Index:
 ; loc3_13EBC:
 locK_13166:
 		addq.b	#2,routine(a0)
-		move.b	#$B,y_radius(a0)
-		move.b	#5,x_radius(a0)
-		move.b	#$B,default_y_radius(a0)
-		move.b	#5,default_x_radius(a0)
+		move.b	#22/2,y_radius(a0)
+		move.b	#10/2,x_radius(a0)
+		move.b	#22/2,default_y_radius(a0)
+		move.b	#10/2,default_x_radius(a0)
 		move.l	#Map_Tails2P,mappings(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.b	#$84,render_flags(a0)
 		move.b	#1,character_id(a0)
 		lea	(Character_Speeds).l,a1
@@ -390,8 +390,8 @@ locK_134E2:
 ; loc3_14242:
 locK_134EC:
 		bset	#Status_Roll,status(a0)
-		move.b	#7,y_radius(a0)
-		move.b	#3,x_radius(a0)
+		move.b	#14/2,y_radius(a0)
+		move.b	#6/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#4,y_pos(a0)
 		move.w	#sfx_Roll,d0
@@ -438,8 +438,8 @@ locK_13570:
 		move.b	(Ctrl_2_held_logical).w,d0
 		btst	#button_down,d0
 		bne.w	locK_13600
-		move.b	#7,y_radius(a0)
-		move.b	#3,x_radius(a0)
+		move.b	#14/2,y_radius(a0)
+		move.b	#6/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#4,y_pos(a0)
 		move.b	#0,spin_dash_flag(a0)
@@ -574,14 +574,14 @@ Tails_Index:
 
 Tails_Init:
 		addq.b	#2,routine(a0)
-		move.b	#$F,y_radius(a0)
-		move.b	#9,x_radius(a0)
-		move.b	#$F,default_y_radius(a0)
-		move.b	#9,default_x_radius(a0)
+		move.b	#30/2,y_radius(a0)
+		move.b	#18/2,x_radius(a0)
+		move.b	#30/2,default_y_radius(a0)
+		move.b	#18/2,default_x_radius(a0)
 		move.l	#Map_Tails,mappings(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#$84,render_flags(a0)
 		move.b	#1,character_id(a0)
 		move.w	#$600,Max_speed_P2-Max_speed_P2(a4)
@@ -1800,8 +1800,8 @@ locK_14428:
 		move.w	#-$380,y_vel(a1)
 		bset	#Status_InAir,status(a1)
 		move.b	#1,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		bclr	#Status_RollJump,status(a1)
@@ -3186,8 +3186,8 @@ locK_14FBA:
 ; loc3_15B44:
 locK_14FC4:
 		bset	#Status_Roll,status(a0)
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#1,y_pos(a0)
 	if ~~Sonic3_Alone
@@ -3259,8 +3259,8 @@ locK_1504C:
 		move.b	default_x_radius(a0),x_radius(a0)
 		btst	#Status_Roll,status(a0)
 		bne.s	locK_150D2
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		bset	#Status_Roll,status(a0)
 		move.b	y_radius(a0),d0
@@ -3456,8 +3456,8 @@ locK_1527C:
 		move.b	(Ctrl_2_held_logical).w,d0
 		btst	#button_down,d0
 		bne.w	locK_15332
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#1,y_pos(a0)
 	if ~~Sonic3_Alone
@@ -5019,8 +5019,8 @@ Obj_Tails_Tail:
 		move.l	#Map_Tails_Tail,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Player_2_Tail,0,0),art_tile(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.l	#Obj_Tails_Tail_Main,(a0)
 
@@ -5133,8 +5133,8 @@ Obj_Tails2P_Tail:
 ; loc3_16CCC:
 locK_16214:
 		move.w	#$100,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.l	#locK_16232,(a0)
 ; loc3_16CEA:

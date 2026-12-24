@@ -17,7 +17,7 @@ Rockn_Index:
 locK_8EDC0:
 		lea	ObjDat3_8F04E(pc),a1
 		jsr	(SetUp_ObjAttributes).l
-		move.b	#7,y_radius(a0)
+		move.b	#14/2,y_radius(a0)
 		move.b	subtype(a0),d0
 		bne.s	locK_8EDE4
 		clr.w	$3A(a0)
@@ -282,18 +282,18 @@ locK_8F042:
 ObjDat3_8F04E:
 		dc.l Map_Rockn
 		dc.w make_art_tile(ArtTile_Rockn,1,0)
-		dc.w   $280
-		dc.b  $10,   8,   0,   0
+		dc.w $280
+		dc.b 32/2, 16/2, 0, 0
 ObjDat3_8F05A:
 		dc.l Map_SOZBreakableSandRock
 		dc.w make_art_tile(ArtTile_SOZMisc+$10,2,0)
-		dc.w   $200
-		dc.b  $18, $10,   0,   0
+		dc.w $200
+		dc.b 48/2, 32/2, 0, 0
 ObjDat3_8F066:
 		dc.l Map_Rockn
 		dc.w make_art_tile(ArtTile_Rockn,1,0)
-		dc.w   $180
-		dc.b  $18, $10,   4,   0
+		dc.w $180
+		dc.b 48/2, 32/2, 4, 0
 ChildObjDat_8F072:
 		dc.w 1-1
 		dc.l locK_8EF3C

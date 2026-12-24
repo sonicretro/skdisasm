@@ -18,9 +18,9 @@ LBZRideGrapple_Range:
 
 Obj_LBZRideGrapple:
 		move.b	#4,render_flags(a0)
-		move.b	#$10,width_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$20,height_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
 		move.w	x_pos(a0),$38(a0)
 		move.b	subtype(a0),d0
 		andi.w	#$7F,d0
@@ -38,8 +38,8 @@ Obj_LBZRideGrapple:
 		move.b	render_flags(a0),render_flags(a1)
 		move.w	priority(a0),priority(a1)
 		bset	#6,render_flags(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#$20,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#64/2,height_pixels(a1)
 		moveq	#6,d1
 		move.w	d1,mainspr_childsprites(a1)
 		subq.b	#1,d1
@@ -225,8 +225,8 @@ locK_266E6:
 		move.w	#-$380,y_vel(a1)
 		bset	#Status_InAir,status(a1)
 		move.b	#1,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		rts

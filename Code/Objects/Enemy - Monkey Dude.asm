@@ -367,7 +367,7 @@ locK_87480:
 		move.l	#locK_874B6,(a0)
 		move.l	#byteK_876BD,$30(a0)
 		move.l	#locK_874CA,$34(a0)
-		move.b	#8,y_radius(a0)
+		move.b	#16/2,y_radius(a0)
 		move.w	#-$200,x_vel(a0)
 		move.w	#-$400,y_vel(a0)
 		jmp	(Sprite_CheckDeleteTouch3).l
@@ -581,23 +581,23 @@ locK_8764C:
 ObjDat_MonkeyDude:
 		dc.l Map_MonkeyDude
 		dc.w make_art_tile(ArtTile_MonkeyDude,1,0)
-		dc.w   $280
-		dc.b  $20, $20,   0,  $B
+		dc.w $280
+		dc.b 64/2, 64/2, 0, $B
 ; word3_55462:
 wordK_87666:
-		dc.w   $300
-		dc.b    4,   4,   3,   0
+		dc.w $300
+		dc.b 8/2, 8/2, 3, 0
 ; word3_55468:
 wordK_8766C:
 		dc.w make_art_tile(ArtTile_MonkeyDude,1,1)
-		dc.w   $280
-		dc.b  $20, $20,   6,  $B
+		dc.w $280
+		dc.b 64/2, 64/2, 6, $B
 
 ObjDat3_87674:
 		dc.l Map_MonkeyDude
 		dc.w make_art_tile(ArtTile_MonkeyDude,0,0)
-		dc.w   $280
-		dc.b  $20, $20,   6, $98
+		dc.w $280
+		dc.b 64/2, 64/2, 6, $98
 
 ChildObjDat_87680:
 		dc.w 5-1

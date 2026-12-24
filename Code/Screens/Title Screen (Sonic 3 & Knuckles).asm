@@ -747,8 +747,8 @@ Obj_TitleBanner:
 		move.l	#Map_S3TitleBanner,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Title_Banner,3,1),art_tile(a0)	; Origin at $A000
 		move.w	#$80,priority(a0)
-		move.b	#$80,width_pixels(a0)
-		move.b	#$40,height_pixels(a0)
+		move.b	#256/2,width_pixels(a0)
+		move.b	#128/2,height_pixels(a0)
 		move.w	#$120,x_pos(a0)
 		move.w	#$F0,y_pos(a0)
 		move.w	#$400,y_vel(a0)
@@ -827,8 +827,8 @@ Obj_TitleTM:
 		move.w	#$EC,y_pos(a0)
 	endif
 		move.w	#$80,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#4,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#8/2,height_pixels(a0)
 		move.b	#1,mapping_frame(a0)
 		move.l	#Obj_TitleTM_Display,(a0)
 
@@ -850,8 +850,8 @@ Obj_TitleANDKnuckles:
 		move.w	#$120,x_pos(a0)
 		move.w	#$108,y_pos(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$54,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#168/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.l	#Obj_TitleANDKnuckles_Display,(a0)
 
 Obj_TitleANDKnuckles_Display:
@@ -911,8 +911,8 @@ Obj_TitleCopyright:
 		move.w	#$158,x_pos(a0)
 		move.w	#$14C,y_pos(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#4,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#8/2,height_pixels(a0)
 		move.b	#3,mapping_frame(a0)
 		move.l	#Obj_TitleCopyright_Display,(a0)
 
@@ -974,8 +974,8 @@ Obj_TitleSonicFinger:
 		move.w	#$148,x_pos(a0)
 		move.w	#$DC,y_pos(a0)
 		move.w	#$180,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$1C,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#56/2,height_pixels(a0)
 		move.l	#Obj_TitleSonicFinger_Display,(a0)
 
 Obj_TitleSonicFinger_Display:
@@ -998,8 +998,8 @@ Obj_TitleSonicWink:
 		move.w	#$F8,x_pos(a0)
 		move.w	#$C8,y_pos(a0)
 		move.w	#$180,priority(a0)
-		move.b	#$10,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#32/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.l	#Obj_TitleSonicWink_Display,(a0)
 
 Obj_TitleSonicWink_Display:
@@ -1022,8 +1022,8 @@ Obj_TitleTailsPlane:
 		move.w	#0,x_pos(a0)
 		move.w	#$C0,y_pos(a0)
 		move.w	#$380,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.l	#Obj_TitleTailsPlane_Main,(a0)
 
 Obj_TitleTailsPlane_Main:

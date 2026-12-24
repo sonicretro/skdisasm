@@ -608,7 +608,7 @@ locK_510E8:
 		addi.w	#$5BE,d4
 		move.w	d4,x_pos(a0)
 		move.w	#$700,y_pos(a0)
-		move.b	#$40,width_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
 		bset	#7,status(a0)
 		moveq	#$4B,d1
 		move.w	#$100,d2

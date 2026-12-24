@@ -430,8 +430,8 @@ locK_22130:
 locK_22136:
 		bset	#Status_InAir,status(a1)
 		move.b	#1,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		rts

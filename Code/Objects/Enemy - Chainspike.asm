@@ -217,8 +217,8 @@ locK_91E46:
 
 locK_91E5A:
 		move.b	#$98,collision_flags(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.l	#locK_91E72,(a0)
 
 locK_91E72:
@@ -278,10 +278,10 @@ ObjDat_Chainspike:
 		dc.l Map_Chainspike
 		dc.w make_art_tile(ArtTile_Chainspike,1,1)
 		dc.w   $280
-		dc.b  $18,  $C,   0, $1A
+		dc.b  48/2,  24/2,   0, $1A
 wordK_91EE6:
 		dc.w   $280
-		dc.b    8, $80,   2, $98
+		dc.b  16/2, 256/2,   2, $98
 ChildObjDat_91EEC:
 		dc.w 4-1
 		dc.l locK_91D52

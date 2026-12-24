@@ -26,7 +26,7 @@ locK_1880E:
 		move.w	#$80,priority(a1)
 		move.b	#4,render_flags(a1)
 		bset	#6,render_flags(a1)
-		move.b	#$10,width_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
 		move.w	#2,mainspr_childsprites(a1)
 		move.w	parent(a0),parent(a1)
 		move.b	d2,$36(a1)

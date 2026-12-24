@@ -148,8 +148,8 @@ ObjSlot_Flybot767:
 		dc.w make_art_tile(ArtTile_Flybot767,1,1)
 		dc.w     $C,     0
 		dc.l Map_Flybot767
-		dc.w   $280
-		dc.b  $10, $10,   0, $1A
+		dc.w $280
+		dc.b 32/2, 32/2, 0, $1A
 DPLCPtr_Flybot767:
 		dc.l ArtUnc_Flybot767
 		dc.l DPLC_Flybot767

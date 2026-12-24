@@ -224,11 +224,11 @@ byteK_91C0E:
 ObjDat_Spikebonker:
 		dc.l Map_Spikebonker
 		dc.w make_art_tile(ArtTile_Spikebonker,1,1)
-		dc.w   $280
-		dc.b  $10, $14,   0, $1A
+		dc.w $280
+		dc.b 32/2, 40/2, 0, $1A
 wordK_91C26:
-		dc.w   $200
-		dc.b  $10, $10,   1, $9A
+		dc.w $200
+		dc.b 32/2, 32/2, 1, $9A
 ChildObjDat_91C2C:
 		dc.w 1-1
 		dc.l locK_91AD2

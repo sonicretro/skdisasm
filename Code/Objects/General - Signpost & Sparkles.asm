@@ -28,8 +28,8 @@ Obj_EndSignInit:
 locK_837EE:
 	endif
 		move.w	a0,(Signpost_addr).w	; Put RAM address here for use by hidden monitor object
-		move.b	#$18,x_radius(a0)
-		move.b	#$1E,y_radius(a0)
+		move.b	#48/2,x_radius(a0)
+		move.b	#60/2,y_radius(a0)
 		move.l	#AniRaw_EndSigns1,$30(a0)
 	if Sonic3_Alone
 		cmpi.b	#6,(Current_zone).w
@@ -396,7 +396,7 @@ ObjSlot_EndSigns:
 	else
 		dc.w   $300
 	endif
-		dc.b  $18, $10,   0,   0
+		dc.b 48/2, 32/2,   0,   0
 
 ObjDat_SignpostStub:
 		dc.l Map_SignpostStub
@@ -406,7 +406,7 @@ ObjDat_SignpostStub:
 	else
 		dc.w   $300
 	endif
-		dc.b    4,   8,   0,   0
+		dc.b 8/2, 16/2,   0,   0
 
 ObjDat_SignpostSparkle:
 		dc.l Map_Ring
@@ -416,7 +416,7 @@ ObjDat_SignpostSparkle:
 	else
 		dc.w   $280
 	endif
-		dc.b    8,   8,   4,   0
+		dc.b 16/2, 16/2,   4,   0
 
 Child1_EndSignStub:
 		dc.w 1-1

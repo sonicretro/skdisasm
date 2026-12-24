@@ -835,7 +835,7 @@ Obj_AIZTransitionFloor:
 ; loc3_3B1D8:
 locK_4FE4A:
 	if Sonic3_Alone
-		move.b	#$A0,width_pixels(a0)
+		move.b	#320/2,width_pixels(a0)
 		bset	#7,status(a0)
 		move.w	#$A0+$B,d1
 		moveq	#$10,d2
@@ -858,7 +858,7 @@ AIZ_FlameVScroll:
 		dc.b    0,  -1,  -2,  -5,  -8, -$A, -$D, -$E, -$F, -$E, -$D, -$A,  -7,  -5,  -2,  -1
 		even
 	else
-		move.b	#$10,height_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		bset	#7,status(a0)
 		move.w	#$A0,d1
 		moveq	#$10,d2
@@ -1604,8 +1604,8 @@ locretK_50424:
 Obj_BattleshipPropeller:
 		move.l	#Obj_BattleshipPropellerMain,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$20,height_pixels(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#64/2,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.w	#make_art_tile(ArtTile_AIZ2Bombership,0,0),art_tile(a0)
 		move.l	#Map_AIZShipPropeller,mappings(a0)
@@ -1627,7 +1627,7 @@ locK_50466:
 Obj_AIZShipBomb:
 		move.l	#Obj_AIZShipBombMain,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$18,width_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.w	#make_art_tile(ArtTile_AIZ2Bombership,0,0),art_tile(a0)
 		move.l	#Map_AIZ2BombExplode,mappings(a0)
@@ -1739,7 +1739,7 @@ Obj_AIZBombExplosion:
 locK_505B4:
 		move.l	#Obj_AIZBombExplosionAnim,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$20,width_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
 		move.w	#make_art_tile(ArtTile_AIZ2Bombership,0,0),art_tile(a0)
 		move.l	#Map_AIZ2BombExplode,mappings(a0)
 		move.b	#$8B,collision_flags(a0)

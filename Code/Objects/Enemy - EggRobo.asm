@@ -271,7 +271,7 @@ locK_9181C:
 		move.b	#4,render_flags(a0)
 		bset	#0,render_flags(a0)
 		move.w	#$300,priority(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		move.b	#7,anim_frame_timer(a0)
 		move.b	#1,mapping_frame(a0)
 		move.b	$30(a0),d0
@@ -419,27 +419,27 @@ locK_91994:
 ObjDat3_9199A:
 		dc.l Map_ScaledArt
 		dc.w make_art_tile(ArtTile_EggRoboFlyScaled,1,1)
-		dc.w   $280
-		dc.b  $20, $20,   0,   0
+		dc.w $280
+		dc.b 64/2, 64/2, 0, 0
 ObjDat3_919A6:
 		dc.l Map_EggRobo
 		dc.w make_art_tile(ArtTile_EggRoboBadnik,0,1)
-		dc.w   $280
-		dc.b  $14, $18,   1,   6
+		dc.w $280
+		dc.b 40/2, 48/2, 1, 6
 ObjDat3_919B2:
 		dc.l Map_EggRobo
 		dc.w make_art_tile(ArtTile_EggRoboBadnik,0,1)
-		dc.w   $280
-		dc.b    4,   4,   0,   0
+		dc.w $280
+		dc.b 8/2, 8/2, 0, 0
 wordK_919BE:
-		dc.w   $280
-		dc.b   $C, $10,   6,   0
+		dc.w $280
+		dc.b 24/2, 32/2, 6, 0
 wordK_919C4:
-		dc.w   $280
-		dc.b  $10,  $C,   2,   0
+		dc.w $280
+		dc.b 32/2, 24/2, 2, 0
 wordK_919CA:
-		dc.w   $280
-		dc.b  $20,   4,   7,   0
+		dc.w $280
+		dc.b 64/2, 8/2, 7, 0
 ChildObjDat_919D0:
 		dc.w 2-1
 		dc.l locK_916A8

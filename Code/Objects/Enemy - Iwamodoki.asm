@@ -90,11 +90,11 @@ locK_8FBB8:
 ObjDat_Iwamodoki:
 		dc.l Map_Iwamodoki
 		dc.w make_art_tile(ArtTile_Iwamodoki,0,0)
-		dc.w   $280
-		dc.b   $C,  $C,   0,   0
+		dc.w $280
+		dc.b 24/2, 24/2, 0, 0
 wordK_8FBD0:
-		dc.w   $280
-		dc.b    8,   4,   0, $98
+		dc.w $280
+		dc.b 16/2, 8/2, 0, $98
 ChildObjDat_8FBD6:
 		dc.w 4-1
 		dc.l locK_8FB90

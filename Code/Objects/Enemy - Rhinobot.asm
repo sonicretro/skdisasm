@@ -20,8 +20,8 @@ Rhinobot_Index:
 locK_86E7E:
 		lea	ObjSlot_Rhinobot(pc),a1
 		jsr	SetUp_ObjAttributesSlotted(pc)
-		move.b	#8,x_radius(a0)
-		move.b	#$10,y_radius(a0)
+		move.b	#16/2,x_radius(a0)
+		move.b	#32/2,y_radius(a0)
 		move.w	#-$10,d0
 		move.w	#-$300,d1
 		btst	#0,render_flags(a0)
@@ -298,15 +298,15 @@ ObjSlot_Rhinobot:
 		dc.w make_art_tile(ArtTile_Rhinobot,1,0)
 		dc.w    $15,     0
 		dc.l Map_Rhinobot
-		dc.w   $280
-		dc.b  $14, $10,   0,  $B
+		dc.w $280
+		dc.b 40/2, 32/2, 0, $B
 ObjSlot_87110:
 		dc.w 2-1
 		dc.w make_art_tile(ArtTile_Rhinobot-$B6,0,0)
 		dc.w      6,     2
 		dc.l Map_Rhinobot
-		dc.w   $200
-		dc.b   $C,   8,   4,   0
+		dc.w $200
+		dc.b 24/2, 16/2, 4, 0
 ChildObjDat_87122:
 		dc.w 1-1
 		dc.l locK_86EFC

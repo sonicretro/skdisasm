@@ -246,19 +246,19 @@ locK_8ED3E:
 ObjDat_Sandworm:
 		dc.l Map_Sandworm
 		dc.w make_art_tile(ArtTile_Sandworm,1,0)
-		dc.w   $280
-		dc.b    8,  $C,   0,   0
+		dc.w $280
+		dc.b 16/2, 24/2, 0, 0
 wordK_8ED50:
 		dc.w make_art_tile(ArtTile_Sandworm,2,0)
-		dc.w   $200
-		dc.b    8,   4,   3,   0
+		dc.w $200
+		dc.b 16/2, 8/2, 3, 0
 wordK_8ED58:
 		dc.w make_art_tile(ArtTile_Sandworm,2,0)
-		dc.w   $200
-		dc.b    4, $10,   5,   0
+		dc.w $200
+		dc.b 8/2, 32/2, 5, 0
 wordK_8ED60:
-		dc.w   $280
-		dc.b    8,   8,   1,   0
+		dc.w $280
+		dc.b 16/2, 16/2, 1, 0
 ChildObjDat_8ED66:
 		dc.w 5-1
 		dc.l locK_8EB8E

@@ -292,21 +292,21 @@ locK_8C256:
 ObjDat_SnaleBlaster:
 		dc.l Map_SnaleBlaster
 		dc.w make_art_tile(ArtTile_SnaleBlaster,1,0)
-		dc.w   $200
-		dc.b  $10, $10,   0,  $B
+		dc.w $200
+		dc.b 32/2, 32/2, 0, $B
 ; word3_59A14:
 wordK_8C272:
-		dc.w   $180
-		dc.b    4,  $C,   5,   0
+		dc.w $180
+		dc.b 8/2, 24/2, 5, 0
 ; word3_59A1A:
 wordK_8C278:
-		dc.w   $200
-		dc.b    4,   4,   7,   0
+		dc.w $200
+		dc.b 8/2, 8/2, 7, 0
 ObjDat3_8C27E:
 		dc.l Map_SnaleBlaster
 		dc.w make_art_tile(ArtTile_SnaleBlaster,0,1)
-		dc.w   $200
-		dc.b    4,   4,   9, $98
+		dc.w $200
+		dc.b 8/2, 8/2, 9, $98
 ChildObjDat_8C28A:
 		dc.w 3-1
 		dc.l locK_8C17C

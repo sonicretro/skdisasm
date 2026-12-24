@@ -18,8 +18,8 @@ Obj_HyperSonicKnux_Trail:
 	.playingasknux:
 		move.w	#make_art_tile(ArtTile_Player_1,0,0),art_tile(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.l	#Obj_HyperSonicKnux_Trail_Main,(a0)
 

@@ -46,8 +46,8 @@ locK_22654:
 
 subK_22656:
 		move.b	#4,render_flags(a1)
-		move.b	#8,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#16/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 		move.l	#Map_AIZMHZRideVine,mappings(a1)
 		move.w	#make_art_tile(ArtTile_MHZMisc+$10E,0,0),art_tile(a1)
@@ -335,8 +335,8 @@ locK_2298A:
 locK_22990:
 		bset	#Status_InAir,status(a1)
 		move.b	#1,$40(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		rts

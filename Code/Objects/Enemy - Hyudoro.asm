@@ -623,22 +623,22 @@ Hyudoro_init_tbl:
 		dc.w    $12
 		dc.w      0
 		dc.l Map_SOZGhosts
-		dc.w      0
-		dc.b  $10, $14,   0,   0
+		dc.w 0
+		dc.b 32/2, 40/2, 0, 0
 
 ; ObjDat_SOZGhostCapsule:
 SOZ_capsule_init_tbl:
 		dc.l Map_EggCapsule
 		dc.w make_art_tile(ArtTile_SOZGhostCapsule,0,1)
-		dc.w   $180
-		dc.b  $30, $20,   0,   0
+		dc.w $180
+		dc.b 96/2, 64/2, 0, 0
 
 ; ObjDat3_8F63A:
 SOZ_capsule_Hyudoro_init_tbl:
 		dc.l Map_SOZGhosts
 		dc.w make_art_tile(ArtTile_SOZGhosts,1,1)
-		dc.w   $200
-		dc.b  $30, $20,   0,   0
+		dc.w $200
+		dc.b 96/2, 64/2, 0, 0
 
 ; ChildObjDat_8F646:
 SOZ_capsule_switch_set_tbl:

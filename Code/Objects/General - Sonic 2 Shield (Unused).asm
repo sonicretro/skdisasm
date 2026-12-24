@@ -16,7 +16,7 @@ Obj_S2Shield_Init:
 		move.l	#Map_S2Shield,mappings(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$18,width_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
 		move.w	#make_art_tile(ArtTile_Shield,0,0),art_tile(a0)
 
 Obj_S2Shield_Main:

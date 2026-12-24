@@ -21,7 +21,7 @@ Obj_RingInit:
 		move.b	#4,render_flags(a0)
 		move.w	#$100,priority(a0)
 		move.b	#$47,collision_flags(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		tst.w	(Competition_mode).w
 		beq.s	Obj_RingAnimate
 		move.w	#make_art_tile(ArtTile_2PArt_3+$C,3,0),art_tile(a0)
@@ -189,8 +189,8 @@ locK_1A6B6:
 		move.l	d6,(a1)
 	endif
 		addq.b	#2,routine(a1)
-		move.b	#8,y_radius(a1)
-		move.b	#8,x_radius(a1)
+		move.b	#16/2,y_radius(a1)
+		move.b	#16/2,x_radius(a1)
 		move.w	x_pos(a0),x_pos(a1)
 		move.w	y_pos(a0),y_pos(a1)
 		move.l	#Map_Ring,mappings(a1)
@@ -198,7 +198,7 @@ locK_1A6B6:
 		move.b	#$84,render_flags(a1)
 		move.w	#$180,priority(a1)
 		move.b	#$47,collision_flags(a1)
-		move.b	#8,width_pixels(a1)
+		move.b	#16/2,width_pixels(a1)
 		move.b	#-1,(Ring_spill_anim_counter).w
 		tst.w	d4
 		bmi.s	locK_1A728
@@ -342,10 +342,10 @@ Obj_Attracted_Ring:
 		move.b	#4,render_flags(a0)
 		move.w	#$100,priority(a0)
 		move.b	#$47,collision_flags(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
-		move.b	#8,y_radius(a0)
-		move.b	#8,x_radius(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
+		move.b	#16/2,y_radius(a0)
+		move.b	#16/2,x_radius(a0)
 		move.l	#locK_1A88C,(a0)
 ; loc3_18FD2:
 locK_1A88C:

@@ -536,7 +536,7 @@ locretK_55F96:
 locK_55F98:
 		move.l	#locK_55FBE,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$24,width_pixels(a0)
+		move.b	#72/2,width_pixels(a0)
 		move.w	#$200,priority(a0)
 		move.l	#Map_SOZ1EndDoor,mappings(a0)
 		move.w	#$A00,y_pos(a0)
@@ -556,7 +556,7 @@ locK_55FCA:
 locK_55FDA:
 		move.l	#locK_56012,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$24,width_pixels(a0)
+		move.b	#72/2,width_pixels(a0)
 		move.w	#$380,priority(a0)
 		move.w	#make_art_tile($029,2,1),art_tile(a0)
 		move.l	#Map_SOZ1EndDoor,mappings(a0)
@@ -1555,7 +1555,7 @@ locretK_56A32:
 ; ---------------------------------------------------------------------------
 
 locK_56A34:
-		move.b	#$40,width_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
 		bset	#7,status(a0)
 		move.w	subtype(a0),d0
 		lsl.w	#4,d0

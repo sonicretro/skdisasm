@@ -244,23 +244,23 @@ locK_8F9CE:
 ObjDat3_8F9DE:
 		dc.l Map_FirewormSegments
 		dc.w make_art_tile(ArtTile_FirewormSegments,3,1)
-		dc.w   $280
-		dc.b   $C,  $C,   0,   0
+		dc.w $280
+		dc.b 24/2, 24/2, 0, 0
 ObjSlot_Fireworm:
 		dc.w 2-1
 		dc.w make_art_tile(ArtTile_Fireworm,1,1)
 		dc.w      9,     0
 		dc.l Map_Fireworm
-		dc.w   $180
-		dc.b   $C,  $C,   0, $1A
+		dc.w $180
+		dc.b 24/2, 24/2, 0, $1A
 ObjDat3_8F9FC:
 		dc.l Map_FirewormSegments
 		dc.w make_art_tile(ArtTile_FirewormSegments,1,1)
-		dc.w   $200
-		dc.b    8,   8,   1, $98
+		dc.w $200
+		dc.b 16/2, 16/2, 1, $98
 wordK_8FA08:
-		dc.w   $180
-		dc.b    8,   8,   3, $98
+		dc.w $180
+		dc.b 16/2, 16/2, 3, $98
 ChildObjDat_8FA0E:
 		dc.w 1-1
 		dc.l locK_8F7A4

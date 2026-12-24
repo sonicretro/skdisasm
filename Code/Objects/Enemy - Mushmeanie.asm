@@ -186,12 +186,12 @@ locK_8DCC4:
 ObjDat_Mushmeanie:
 		dc.l Map_Mushmeanie
 		dc.w make_art_tile(ArtTile_Mushmeanie,1,0)
-		dc.w   $280
-		dc.b    8,   8,   1, $D7
+		dc.w $280
+		dc.b 16/2, 16/2, 1, $D7
 wordK_8DCD6:
 		dc.w make_art_tile(ArtTile_Mushmeanie,2,0)
-		dc.w   $200
-		dc.b   $C,   8,   0,   0
+		dc.w $200
+		dc.b 24/2, 16/2, 0, 0
 ChildObjDat_8DCDE:
 		dc.w 1-1
 		dc.l locK_8DC14

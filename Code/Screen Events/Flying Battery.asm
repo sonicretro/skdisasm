@@ -1678,7 +1678,7 @@ locK_5327E:
 
 Obj_FBZEndBossEventControl:
 		move.l	#locK_532E0,(a0)
-		move.b	#$11,height_pixels(a0)
+		move.b	#34/2,height_pixels(a0)
 		bset	#7,status(a0)
 		move.w	#$32B8,(Camera_max_X_pos).w		; Set $32B8 as the X end
 		move.w	#$3C,d0
@@ -1766,8 +1766,8 @@ locK_533B8:
 Obj_FBZBossPillar:
 		move.l	#Obj_FBZBossPillarMain,(a0)
 		move.b	#$44,render_flags(a0)		; Set up boss pillar object
-		move.b	#$FF,height_pixels(a0)
-		move.b	#$20,width_pixels(a0)
+		move.b	#510/2,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
 		move.w	#$300,priority(a0)
 		move.w	#make_art_tile(ArtTile_FBZBossPillar,2,1),art_tile(a0)
 		move.l	#Map_FBZ2Preboss,mappings(a0)
@@ -1858,8 +1858,8 @@ FBZBossPillar_CheckPlayerPos:
 Obj_FBZCloud:
 		move.l	#Draw_Sprite,(a0)
 		move.b	#$40,render_flags(a0)		; Multisprite routine
-		move.b	#$C,height_pixels(a0)
-		move.b	#$2C,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
+		move.b	#88/2,width_pixels(a0)
 		move.w	#$380,priority(a0)
 		move.w	#make_art_tile(ArtTile_FBZCloud,3,0),art_tile(a0)
 		move.l	#Map_FBZ2Preboss,mappings(a0)

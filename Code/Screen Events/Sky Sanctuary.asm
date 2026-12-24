@@ -548,7 +548,7 @@ locK_57812:
 		move.l	#locK_57B8E,(a1)
 		move.w	(a5)+,d2
 		move.b	d2,render_flags(a1)
-		move.b	#$80,height_pixels(a1)
+		move.b	#256/2,height_pixels(a1)
 		move.w	(a5)+,x_pos(a1)
 		move.w	(a5)+,y_vel(a1)
 		move.w	(a5)+,$2E(a1)
@@ -887,8 +887,8 @@ locK_57B8E:
 locK_57BB2:
 		move.l	#locK_57BF6,(a0)
 		move.b	#$40,render_flags(a0)
-		move.b	#$10,height_pixels(a0)
-		move.b	#$30,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
+		move.b	#96/2,width_pixels(a0)
 		move.w	#0,priority(a0)
 		move.w	#make_art_tile(ArtTile_SSZMisc+$3C,3,1),art_tile(a0)
 		move.l	#Map_SSZRoamingClouds,mappings(a0)
@@ -922,8 +922,8 @@ locK_57C28:
 		move.w	a1,$3C(a0)
 		move.l	#Obj_TeleporterBeamExpand,(a1)
 		move.b	#$44,render_flags(a1)
-		move.b	#$80,height_pixels(a1)
-		move.b	#$18,width_pixels(a1)
+		move.b	#256/2,height_pixels(a1)
+		move.b	#48/2,width_pixels(a1)
 		move.w	#$80,priority(a1)
 		move.w	#make_art_tile(ArtTile_SSZMisc+$88,3,1),art_tile(a1)
 		move.l	#Map_SSZHPZTeleporter,mappings(a1)
@@ -1451,7 +1451,7 @@ locretK_581F0:
 locK_581F2:
 		move.l	#locK_5821E,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$1C,height_pixels(a0)
+		move.b	#56/2,height_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.w	#make_art_tile(ArtTile_SSZSpiralRamp,2,1),art_tile(a0)
 		move.l	#Map_SSZCollapsingBridge,mappings(a0)
@@ -1468,7 +1468,7 @@ locK_5821E:
 locK_58234:
 		move.l	#locK_58260,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.w	#make_art_tile(ArtTile_SSZMisc+$20,2,1),art_tile(a0)
 		move.l	#Map_SSZCollapsingBridge,mappings(a0)
@@ -1516,7 +1516,7 @@ locK_582A6:
 locK_582AC:
 		move.l	#locK_582D8,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.w	#$200,priority(a0)
 		move.w	#make_art_tile(ArtTile_SSZMisc+$20,2,0),art_tile(a0)
 		move.l	#Map_SSZCollapsingBridge,mappings(a0)
@@ -1558,7 +1558,7 @@ locK_5830A:
 locK_5831E:
 		move.l	#locK_583A6,(a1)
 		move.b	#$84,render_flags(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		move.w	priority(a0),priority(a1)
 		move.w	art_tile(a0),art_tile(a1)
 		move.l	mappings(a0),mappings(a1)
@@ -1575,7 +1575,7 @@ locK_5835A:
 locK_58360:
 		move.l	#locK_5838C,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$1C,height_pixels(a0)
+		move.b	#56/2,height_pixels(a0)
 		move.w	#$100,priority(a0)
 		move.w	#make_art_tile(ArtTile_SSZSpiralRamp,2,1),art_tile(a0)
 		move.l	#Map_SSZCollapsingBridge,mappings(a0)
@@ -1704,7 +1704,7 @@ locK_584A2:
 locK_584BE:
 		move.l	#locK_584DE,(a0)
 		move.b	#$84,render_flags(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.w	#$180,priority(a0)
 		move.l	#Map_SSZSpiralRampPieces,mappings(a0)
 
@@ -2648,7 +2648,7 @@ locretK_591D4:
 locK_591D6:
 		move.l	#locK_59208,(a0)
 		move.b	#$40,render_flags(a0)
-		move.b	#$40,height_pixels(a0)
+		move.b	#128/2,height_pixels(a0)
 		move.w	#$380,priority(a0)
 		move.l	#Map_KnuxEndingIslandMask,mappings(a0)
 		move.w	#$122,x_pos(a0)

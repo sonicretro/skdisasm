@@ -227,14 +227,14 @@ subK_8DF80:
 ObjDat3_8DF96:
 		dc.l Map_Dragonfly
 		dc.w make_art_tile(ArtTile_Dragonfly,1,1)
-		dc.w   $280
-		dc.b    8,   8,   4, $17
+		dc.w $280
+		dc.b 16/2, 16/2, 4, $17
 wordK_8DFA2:
-		dc.w   $280
-		dc.b  $20,   8,   7,   0
+		dc.w $280
+		dc.b 64/2, 16/2, 7, 0
 wordK_8DFA8:
-		dc.w   $280
-		dc.b    4,   4,   5, $98
+		dc.w $280
+		dc.b 8/2, 8/2, 5, $98
 ChildObjDat_8DFAE:
 		dc.w 1-1
 		dc.l locK_8DF3C

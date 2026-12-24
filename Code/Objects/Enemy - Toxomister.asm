@@ -279,11 +279,11 @@ wordK_90020:
 ObjDat_Toxomister:
 		dc.l Map_Toxomister
 		dc.w make_art_tile(ArtTile_Toxomister,1,1)
-		dc.w   $280
-		dc.b    8,   8,   1, $18
+		dc.w $280
+		dc.b 16/2, 16/2, 1, $18
 wordK_9003A:
-		dc.w      0
-		dc.b    8,   8,   2,   0
+		dc.w 0
+		dc.b 16/2, 16/2, 2, 0
 ChildObjDat_90040:
 		dc.w 1-1
 		dc.l locK_8FDBA

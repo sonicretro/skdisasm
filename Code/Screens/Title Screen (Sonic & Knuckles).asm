@@ -12,25 +12,25 @@ SK_Alone_Title_Screen:
 		lsr.w	#1,d3
 		move.l	#RAM_start&$FFFFFF,d1
 		move.w	#tiles_to_bytes($000),d2
-		move.w	#$E20,d3
+		move.w	#$1C40/2,d3
 		jsr	(Add_To_DMA_Queue).l		; DMA the BG first to $0 in VRAM
 		move.l	#RAM_start&$FFFFFF+$1C40,d1
 		move.w	#tiles_to_bytes(ArtTile_SKTitle_Sega),d2
-		move.w	#$1640,d3
+		move.w	#$2C80/2,d3
 		jsr	(Add_To_DMA_Queue).l		; Then DMA the logo and Sonic falling frame to $9380 in VRAM
 		lea	(RAM_start+$4E00).l,a1
 		lea	(ArtKos_SKTitle_DeathEgg).l,a0
 		bsr.w	Kos_Decomp
 		move.l	#RAM_start&$FFFFFF+$4E00,d1
 		move.w	#tiles_to_bytes(ArtTile_SKTitle_DeathEgg),d2
-		move.w	#$720,d3
+		move.w	#$E40/2,d3
 		jsr	(Add_To_DMA_Queue).l		; DMA the Death Egg title screen art to $D000 in VRAM
 		lea	(RAM_start+$5D00).l,a1
 		lea	(ArtKos_SKTitle_Mountain).l,a0
 		bsr.w	Kos_Decomp
 		move.l	#RAM_start&$FFFFFF+$5D00,d1
 		move.w	#tiles_to_bytes(ArtTile_SKTitle_Mountain),d2
-		move.w	#$150,d3
+		move.w	#$2A0/2,d3
 		jsr	(Add_To_DMA_Queue).l		; DMA the little section of mountain that is drawn above the Death Egg
 		lea	(RAM_start+$7400).l,a1
 		lea	(MapEni_SKTitle_Sega).l,a0	; Get the SEGA logo mappings
@@ -377,8 +377,8 @@ Obj_SKTitle_SonicFall:
 		move.w	#$E8,x_pos(a0)
 		move.w	#$16,y_pos(a0)	; Set position of falling Sonic sprite
 		move.w	#$80,priority(a0)
-		move.b	#$68,width_pixels(a0)
-		move.b	#$70,height_pixels(a0)	; Set effective size of sprite
+		move.b	#208/2,width_pixels(a0)
+		move.b	#224/2,height_pixels(a0)	; Set effective size of sprite
 		move.l	#Obj_SKTitle_SonicFallMain,(a0)
 
 Obj_SKTitle_SonicFallMain:
@@ -485,8 +485,8 @@ Obj_SKTitle_DeathEgg:
 		move.w	#$140,x_pos(a0)
 		move.w	#$B0,y_pos(a0)
 		move.w	#$180,priority(a0)
-		move.b	#$40,width_pixels(a0)
-		move.b	#$40,height_pixels(a0)
+		move.b	#128/2,width_pixels(a0)
+		move.b	#128/2,height_pixels(a0)
 		move.l	#Obj_SKTitle_DeathEggMain,(a0)
 
 Obj_SKTitle_DeathEggMain:
@@ -543,8 +543,8 @@ Obj_SKTitle_Mountain:
 		move.l	#Map_SKTitle_Mountain,mappings(a0)	; The top of the mountain is a sprite so it can cover the Death Egg
 		move.w	#make_art_tile(ArtTile_SKTitle_Mountain,3,0),art_tile(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$30,width_pixels(a0)
-		move.b	#8,height_pixels(a0)
+		move.b	#96/2,width_pixels(a0)
+		move.b	#16/2,height_pixels(a0)
 		move.l	#Obj_SKTitle_MountainMain,(a0)
 
 Obj_SKTitle_MountainMain:
@@ -573,8 +573,8 @@ loc_58B0:
 		move.l	#Map_SKTitle_Banner,mappings(a0)
 		move.w	#make_art_tile(ArtTile_SKTitle_Banner,0,1),art_tile(a0)
 		move.w	#0,priority(a0)
-		move.b	#$7C,width_pixels(a0)
-		move.b	#$28,height_pixels(a0)	; Set up sprite size and priority
+		move.b	#248/2,width_pixels(a0)
+		move.b	#80/2,height_pixels(a0)	; Set up sprite size and priority
 		move.w	#$120,x_pos(a0)
 		move.w	#$180,y_pos(a0)	; Position sprite below the screen
 		move.w	#$400,y_vel(a0)	; Set up Y velocity
@@ -628,11 +628,11 @@ Obj_SKTitle_BannerDisplay:
 Obj_SKTitle_HandAnim:
 		move.l	#RAM_start+$4800,d1
 		move.w	#tiles_to_bytes(ArtTile_SKTitle_SonicKnuxStand+1),d2
-		move.w	#$30,d3
+		move.w	#$60/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		move.l	#RAM_start+$4E40,d1
 		move.w	#tiles_to_bytes(ArtTile_SKTitle_SonicKnuxStand+4),d2
-		move.w	#$290,d3
+		move.w	#$520/2,d3
 		jsr	(Add_To_DMA_Queue).l	; Load the correct initial art
 		move.b	#3*60,$30(a0)
 		move.l	#Obj_SKTitle_HandAnimMain,(a0)
@@ -646,7 +646,7 @@ Obj_SKTitle_HandAnimMain:
 		lea	(a1,d0.w),a1
 		move.l	a1,d1
 		move.w	#tiles_to_bytes(ArtTile_SKTitle_SonicKnuxStand+1),d2
-		move.w	#$30,d3
+		move.w	#$60/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 loc_59D0:
@@ -658,7 +658,7 @@ loc_59D0:
 		lea	(a1,d0.w),a1
 		move.l	a1,d1
 		move.w	#tiles_to_bytes(ArtTile_SKTitle_SonicKnuxStand+4),d2
-		move.w	#$290,d3
+		move.w	#$520/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 loc_59FA:
@@ -670,7 +670,7 @@ loc_59FA:
 		lea	(a1,d0.w),a1
 		move.l	a1,d1
 		move.w	#tiles_to_bytes(ArtTile_SKTitle_SonicKnuxStand+$2D),d2
-		move.w	#$2F0,d3
+		move.w	#$5E0/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 loc_5A24:
@@ -682,7 +682,7 @@ loc_5A24:
 		lea	(a1,d0.w),a1
 		move.l	a1,d1
 		move.w	#tiles_to_bytes(ArtTile_SKTitle_SonicKnuxStand+$5C),d2
-		move.w	#$140,d3
+		move.w	#$280/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 locret_5A4E:
@@ -870,8 +870,8 @@ Obj_SKTitle_TM:
 		move.w	#$1A2,x_pos(a0)
 		move.w	#$11D,y_pos(a0)
 		move.w	#$80,priority(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#4,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#8/2,height_pixels(a0)
 		move.l	#Obj_SKTitle_TMDisplay,(a0)
 
 Obj_SKTitle_TMDisplay:
@@ -890,8 +890,8 @@ Obj_SKTitle_Copyright:
 		move.w	#$17F,x_pos(a0)
 		move.w	#$152,y_pos(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$2C,width_pixels(a0)
-		move.b	#4,height_pixels(a0)
+		move.b	#88/2,width_pixels(a0)
+		move.b	#8/2,height_pixels(a0)
 		move.l	#Obj_SKTitle_CopyrightDisplay,(a0)
 
 Obj_SKTitle_CopyrightDisplay:

@@ -44,13 +44,13 @@ Sonic2P_Index:
 ; loc3_11740:
 locK_10628:
 		addq.b	#2,routine(a0)
-		move.b	#$B,y_radius(a0)
-		move.b	#5,x_radius(a0)
-		move.b	#$B,default_y_radius(a0)
-		move.b	#5,default_x_radius(a0)
+		move.b	#22/2,y_radius(a0)
+		move.b	#10/2,x_radius(a0)
+		move.b	#22/2,default_y_radius(a0)
+		move.b	#10/2,default_x_radius(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$C,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#24/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		lea	(Character_Speeds).l,a1
 		moveq	#0,d0
@@ -298,8 +298,8 @@ locK_1090E:
 ; loc3_11A30:
 locK_10918:
 		bset	#Status_Roll,status(a0)
-		move.b	#7,y_radius(a0)
-		move.b	#3,x_radius(a0)
+		move.b	#14/2,y_radius(a0)
+		move.b	#6/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#4,y_pos(a0)
 		move.w	#sfx_Roll,d0
@@ -345,8 +345,8 @@ locK_10998:
 		move.b	(Ctrl_1_logical).w,d0
 		btst	#button_down,d0
 		bne.w	locK_10A38
-		move.b	#7,y_radius(a0)
-		move.b	#3,x_radius(a0)
+		move.b	#14/2,y_radius(a0)
+		move.b	#6/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#4,y_pos(a0)
 		move.b	#0,spin_dash_flag(a0)
@@ -503,14 +503,14 @@ Sonic_Index:
 
 Sonic_Init:	; Routine 0
 		addq.b	#2,routine(a0)		; => Sonic_Control
-		move.b	#$13,y_radius(a0)	; this sets Sonic's collision height (2*pixels)
-		move.b	#9,x_radius(a0)
-		move.b	#$13,default_y_radius(a0)
-		move.b	#9,default_x_radius(a0)
+		move.b	#38/2,y_radius(a0)	; this sets Sonic's collision height (2*pixels)
+		move.b	#18/2,x_radius(a0)
+		move.b	#38/2,default_y_radius(a0)
+		move.b	#18/2,default_x_radius(a0)
 		move.l	#Map_Sonic,mappings(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.b	#0,character_id(a0)
 		move.w	#$600,Max_speed-Max_speed(a4)
@@ -1993,8 +1993,8 @@ Player_ChkRoll:
 
 Player_DoRoll:
 		bset	#Status_Roll,status(a0)
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)	; enter roll animation
 		addq.w	#5,y_pos(a0)
 	if ~~Sonic3_Alone
@@ -2075,8 +2075,8 @@ locK_1182E:
 		move.b	default_x_radius(a0),x_radius(a0)
 		btst	#Status_Roll,status(a0)
 		bne.s	Sonic_RollJump
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)	; use "jumping" animation
 		bset	#Status_Roll,status(a0)
 		move.b	y_radius(a0),d0
@@ -2469,8 +2469,8 @@ locK_11C5E:
 		move.b	(Ctrl_1_held_logical).w,d0
 		btst	#button_down,d0
 		bne.w	locK_11D16
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		addq.w	#5,y_pos(a0)
 	if ~~Sonic3_Alone
@@ -3264,8 +3264,8 @@ locK_12246:
 		bclr	#Status_Push,status(a0)
 		move.b	#1,jumping(a0)
 		clr.b	stick_to_convex(a0)
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		bset	#Status_Roll,status(a0)
 		move.b	y_radius(a0),d0

@@ -682,7 +682,7 @@ offK_6B5D8:
 locK_6B5E6:
 		lea	wordK_6BD38(pc),a1
 		jsr	(SetUp_ObjAttributes3).l
-		move.b	#8,y_radius(a0)
+		move.b	#16/2,y_radius(a0)
 		bsr.w	subK_6B8F0
 		jmp	(Refresh_ChildPositionAdjusted).l
 ; ---------------------------------------------------------------------------
@@ -1542,8 +1542,8 @@ locK_6BCC6:
 		add.w	d3,d0
 		move.w	d0,y_pos(a1)
 		move.w	#$280,priority(a1)
-		move.b	#$18,width_pixels(a1)
-		move.b	#$18,height_pixels(a1)
+		move.b	#48/2,width_pixels(a1)
+		move.b	#48/2,height_pixels(a1)
 		move.w	(a3)+,x_vel(a1)
 		move.w	(a3)+,y_vel(a1)
 		move.b	d1,mapping_frame(a1)

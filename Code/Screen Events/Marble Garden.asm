@@ -817,7 +817,7 @@ locK_51818:
 		move.w	$2E(a0),d0		; Get vertical position
 		add.w	(a1),d0			; Add it to scroll value to get final Y position
 		move.w	d0,y_pos(a0)
-		move.b	#$10,width_pixels(a0)	; Set up width
+		move.b	#32/2,width_pixels(a0)	; Set up width
 		bset	#7,status(a0)		; Make it invisible
 		moveq	#$1B,d1
 		moveq	#$40,d2

@@ -16,8 +16,8 @@ Monitor_Index:
 
 Obj_MonitorInit:
 		addq.b	#2,routine(a0)	; => Obj_MonitorMain
-		move.b	#$F,y_radius(a0)
-		move.b	#$F,x_radius(a0)
+		move.b	#30/2,y_radius(a0)
+		move.b	#30/2,x_radius(a0)
 		move.l	#Map_Monitor,mappings(a0)
 		move.w	#make_art_tile(ArtTile_Monitors,0,0),art_tile(a0)
 	if Sonic3_Alone
@@ -26,8 +26,8 @@ Obj_MonitorInit:
 		ori.b	#4,render_flags(a0)
 	endif
 		move.w	#$180,priority(a0)
-		move.b	#$E,width_pixels(a0)
-		move.b	#$10,height_pixels(a0)
+		move.b	#28/2,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
 		move.w	respawn_addr(a0),d0	; Get address in respawn table
 		beq.s	.notbroken		; If it's zero, it isn't remembered
 		movea.w	d0,a2			; Load address into a2
@@ -310,7 +310,7 @@ locK_1D7CE:
 		ori.b	#$24,render_flags(a0)
 	endif
 		move.w	#$180,priority(a0)
-		move.b	#8,width_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
 		move.w	#-$300,y_vel(a0)
 	if ~~Sonic3_Alone
 		btst	#1,render_flags(a0)

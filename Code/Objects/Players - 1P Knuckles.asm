@@ -45,14 +45,14 @@ Knuckles_Index:
 
 Knuckles_Init:
 		addq.b	#2,routine(a0)
-		move.b	#$13,y_radius(a0)
-		move.b	#9,x_radius(a0)
-		move.b	#$13,default_y_radius(a0)
-		move.b	#9,default_x_radius(a0)
+		move.b	#38/2,y_radius(a0)
+		move.b	#18/2,x_radius(a0)
+		move.b	#38/2,default_y_radius(a0)
+		move.b	#18/2,default_x_radius(a0)
 		move.l	#Map_Knuckles,mappings(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$18,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#48/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.b	#2,character_id(a0)
 		move.w	#$600,Max_speed-Max_speed(a4)
@@ -1120,8 +1120,8 @@ Knuckles_Wall_Climb:
 		bset	#Status_InAir,status(a0)
 		move.b	#1,jumping(a0)
 
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 
 		move.b	#2,anim(a0)
 		bset	#Status_Roll,status(a0)
@@ -2175,8 +2175,8 @@ locK_1775C:
 		move.b	default_x_radius(a0),x_radius(a0)
 		btst	#Status_Roll,status(a0)
 		bne.s	locK_177E2
-		move.b	#$E,y_radius(a0)
-		move.b	#7,x_radius(a0)
+		move.b	#28/2,y_radius(a0)
+		move.b	#14/2,x_radius(a0)
 		move.b	#2,anim(a0)
 		bset	#Status_Roll,status(a0)
 		move.b	y_radius(a0),d0

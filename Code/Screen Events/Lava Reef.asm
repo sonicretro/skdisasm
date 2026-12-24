@@ -345,7 +345,7 @@ locK_56E66:
 
 Obj_56EA0:
 		move.l	#locK_56EC2,(a0)
-		move.b	#$80,height_pixels(a0)
+		move.b	#256/2,height_pixels(a0)
 		move.w	#$1E80,x_pos(a0)
 		bset	#7,status(a0)
 		move.w	#-$4000,$34(a0)
@@ -574,8 +574,8 @@ locK_5711E:
 ; ---------------------------------------------------------------------------
 locK_57130:
 		move.l	#locK_57156,(a0)
-		move.b	#$40,height_pixels(a0)
-		move.b	#$50,width_pixels(a0)
+		move.b	#128/2,height_pixels(a0)
+		move.b	#160/2,width_pixels(a0)
 		move.w	#$380,priority(a0)
 		move.w	#make_art_tile(ArtTile_LRZ2DeathEggBG,3,0),art_tile(a0)
 		move.l	#Map_LRZ2DeathEggBG,mappings(a0)

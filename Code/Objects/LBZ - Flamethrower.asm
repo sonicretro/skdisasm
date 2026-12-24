@@ -5,8 +5,8 @@
 subK_263AA:
 		move.l	#Map_LBZFlameThrower,mappings(a1)
 		move.w	#make_art_tile(ArtTile_LBZMisc-$17,2,0),art_tile(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		ori.b	#4,render_flags(a1)
 		move.w	#$200,priority(a1)
 		rts

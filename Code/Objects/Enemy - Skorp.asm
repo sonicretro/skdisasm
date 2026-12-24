@@ -17,7 +17,7 @@ Skorp_Index:
 locK_8E670:
 		lea	ObjDat_Skorp(pc),a1
 		jsr	(SetUp_ObjAttributes).l
-		move.b	#$B,y_radius(a0)
+		move.b	#22/2,y_radius(a0)
 		move.l	#locK_8E706,$34(a0)
 		move.w	#-$80,d0
 		btst	#0,render_flags(a0)
@@ -437,11 +437,11 @@ locretK_8EA46:
 ObjDat_Skorp:
 		dc.l Map_Skorp
 		dc.w make_art_tile(ArtTile_Skorp,1,0)
-		dc.w   $180
-		dc.b  $10, $14,   0,   6
+		dc.w $180
+		dc.b 32/2, 40/2, 0, 6
 wordK_8EA54:
-		dc.w   $180
-		dc.b  $10, $14,   3,   0
+		dc.w $180
+		dc.b 32/2, 40/2, 3, 0
 ChildObjDat_8EA5A:
 		dc.w 6-1
 		dc.l locK_8E744

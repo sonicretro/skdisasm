@@ -389,7 +389,7 @@ ICZ1_Deform:
 
 Obj_ICZ1BigSnowPile:
 		move.l	#locK_53A4C,(a0)
-		move.b	#$80,height_pixels(a0)
+		move.b	#256/2,height_pixels(a0)
 		move.w	#$3880,x_pos(a0)
 		bset	#7,status(a0)
 
@@ -421,8 +421,8 @@ locK_53A5A:
 		move.w	#-$600,y_vel(a1)
 		bset	#Status_InAir,status(a1)
 		move.b	#1,jumping(a1)
-		move.b	#$E,y_radius(a1)
-		move.b	#7,x_radius(a1)
+		move.b	#28/2,y_radius(a1)
+		move.b	#14/2,x_radius(a1)
 		move.b	#2,anim(a1)
 		bset	#Status_Roll,status(a1)
 		moveq	#signextendB(sfx_Jump),d0
@@ -440,8 +440,8 @@ Obj_ICZTeleporter:
 locK_53ADE:
 		move.l	#Obj_ICZTeleporterMain,(a0)
 		move.b	#4,render_flags(a0)
-		move.b	#$10,height_pixels(a0)
-		move.b	#$20,width_pixels(a0)
+		move.b	#32/2,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
 		move.w	#$80,priority(a0)
 		move.w	#make_art_tile(ArtTile_ICZIntroSprites,1,0),art_tile(a0)
 		move.l	#Map_ICZPlatforms,mappings(a0)		; Attributes for teleporter platform in ICZ
@@ -453,8 +453,8 @@ locK_53ADE:
 		move.l	#Obj_TeleporterBeamExpand,(a1)
 		move.b	#$44,render_flags(a1)
 		st	routine(a1)
-		move.b	#$80,height_pixels(a1)
-		move.b	#$18,width_pixels(a1)
+		move.b	#256/2,height_pixels(a1)
+		move.b	#48/2,width_pixels(a1)
 		move.w	#$80,priority(a1)
 		move.w	#make_art_tile(ArtTile_ICZTeleport-$12,1,0),art_tile(a1)
 		move.l	#Map_SSZHPZTeleporter,mappings(a1)	; Set attributes of beam object

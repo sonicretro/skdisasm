@@ -183,8 +183,8 @@ offK_8D73C:
 locK_8D746:
 		lea	wordK_8D9BA(pc),a1
 		jsr	(SetUp_ObjAttributes3).l
-		move.b	#$18,x_radius(a0)
-		move.b	#8,y_radius(a0)
+		move.b	#48/2,x_radius(a0)
+		move.b	#16/2,y_radius(a0)
 		move.l	#byteK_8D9E7,$30(a0)
 		bra.w	locK_8D89E
 ; ---------------------------------------------------------------------------
@@ -421,14 +421,14 @@ locretK_8D9A6:
 ObjDat_Madmole:
 		dc.l Map_Madmole
 		dc.w make_art_tile(ArtTile_Madmole,0,0)
-		dc.w   $280
-		dc.b  $18,   4,  $D,   0
+		dc.w $280
+		dc.b 48/2, 8/2, $D, 0
 wordK_8D9B4:
-		dc.w   $280
-		dc.b   $C,  $C,   0,  $B
+		dc.w $280
+		dc.b 24/2, 24/2, 0, $B
 wordK_8D9BA:
-		dc.w   $280
-		dc.b    8,   8,   5, $D8
+		dc.w $280
+		dc.b 16/2, 16/2, 5, $D8
 ChildObjDat_8D9C0:
 		dc.w 1-1
 		dc.l locK_8D602
