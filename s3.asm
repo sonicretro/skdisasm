@@ -23727,10 +23727,12 @@ loc_146BA:
 
 
 Tails_CPU_Control:
+		; Did player 2 press anything?
 		move.b	(Ctrl_2_held).w,d0
 		andi.b	#button_up_mask|button_down_mask|button_left_mask|button_right_mask|button_B_mask|button_C_mask|button_A_mask,d0
-		beq.s	loc_146EE
-		move.w	#10*60,(Tails_CPU_idle_timer).w
+		beq.s	loc_146EE	; branch if player 2 didn't press anything
+		
+		move.w	#10*60,(Tails_CPU_idle_timer).w		; give player 2 control for 10 seconds
 
 loc_146EE:
 		lea	(Player_1).w,a1
@@ -23741,13 +23743,13 @@ loc_146EE:
 
 ; ---------------------------------------------------------------------------
 Tails_CPU_Control_Index:
-		dc.w loc_14722-Tails_CPU_Control_Index
+		dc.w Tails_CPU_Init-Tails_CPU_Control_Index
 		dc.w Tails_Catch_Up_Flying-Tails_CPU_Control_Index
 		dc.w Tails_FlySwim_Unknown-Tails_CPU_Control_Index
-		dc.w loc_149E8-Tails_CPU_Control_Index
-		dc.w loc_14BC6-Tails_CPU_Control_Index
+		dc.w Tails_FollowSonic-Tails_CPU_Control_Index
+		dc.w Tails_CPU_Spindash-Tails_CPU_Control_Index
 		dc.w locret_14C46-Tails_CPU_Control_Index
-		dc.w loc_14C48-Tails_CPU_Control_Index
+		dc.w Tails_FlySonic_IntoStage-Tails_CPU_Control_Index
 		dc.w loc_14C80-Tails_CPU_Control_Index
 		dc.w loc_14D10-Tails_CPU_Control_Index
 		dc.w loc_14D4C-Tails_CPU_Control_Index
@@ -23761,11 +23763,11 @@ Tails_CPU_Control_Index:
 		dc.w loc_14F0C-Tails_CPU_Control_Index
 ; ---------------------------------------------------------------------------
 
-loc_14722:
+Tails_CPU_Init:
 		tst.b	(Tails_CPU_star_post_flag).w
 		bne.w	loc_147A8
-		cmpi.w	#0,(Current_zone_and_act).w
-		bne.s	loc_14744
+		cmpi.w	#0,(Current_zone_and_act).w	; Are we in Angel Island Zone act 1?
+		bne.s	loc_14744	; If we aren't, branch
 		bsr.w	sub_14B58
 		move.w	#$A,(Tails_CPU_routine).w
 		move.b	#$83,object_control(a0)
@@ -23773,12 +23775,12 @@ loc_14722:
 ; ---------------------------------------------------------------------------
 
 loc_14744:
-		cmpi.w	#$100,(Current_zone_and_act).w
-		beq.w	loc_147C6
-		cmpi.w	#$200,(Current_zone_and_act).w
-		beq.w	loc_147C6
-		cmpi.w	#$300,(Current_zone_and_act).w
-		bne.s	loc_14786
+		cmpi.w	#$100,(Current_zone_and_act).w	; Are we in Hydrocity Zone act 1?
+		beq.w	loc_147C6	; If we are, branch
+		cmpi.w	#$200,(Current_zone_and_act).w	; Are we in Marble Garden Zone act 1?
+		beq.w	loc_147C6	; If we are, branch
+		cmpi.w	#$300,(Current_zone_and_act).w	; Are we in Carnival Night Zone act 1?
+		bne.s	loc_14786	; If we aren't, branch
 		move.w	#0,(Tails_CPU_idle_timer).w
 		move.w	#0,(Tails_CPU_flight_timer).w
 		move.b	#2,status(a0)
@@ -23789,8 +23791,8 @@ loc_14744:
 ; ---------------------------------------------------------------------------
 
 loc_14786:
-		cmpi.w	#$500,(Current_zone_and_act).w
-		bne.s	loc_147A0
+		cmpi.w	#$500,(Current_zone_and_act).w	; Are we in IceCap Zone act 1?
+		bne.s	loc_147A0	; If we aren't, branch
 		bsr.w	sub_14B58
 		move.w	#$A,(Tails_CPU_routine).w
 		move.b	#$83,object_control(a0)
@@ -23798,8 +23800,8 @@ loc_14786:
 ; ---------------------------------------------------------------------------
 
 loc_147A0:
-		cmpi.w	#$600,(Current_zone_and_act).w
-		beq.s	loc_147C6
+		cmpi.w	#$600,(Current_zone_and_act).w	; Are we in Launch Base Zone act 1?
+		beq.s	loc_147C6	; If we are, branch
 
 loc_147A8:
 		move.b	#0,anim(a0)
@@ -23988,15 +23990,15 @@ locret_149E6:
 		rts
 ; ---------------------------------------------------------------------------
 
-loc_149E8:
-		cmpi.b	#6,(Player_1+routine).w
-		blo.s	loc_14A16
-		move.w	#4,(Tails_CPU_routine).w
-		move.b	#0,spin_dash_flag(a0)
+Tails_FollowSonic:
+		cmpi.b	#6,(Player_1+routine).w	; Is Sonic dead?
+		blo.s	loc_14A16	; if he's not, branch
+		move.w	#4,(Tails_CPU_routine).w	
+		move.b	#0,spin_dash_flag(a0)	; Reset Spindash flag
 		move.w	#0,spin_dash_counter(a0)
-		move.b	#$81,object_control(a0)
-		move.b	#1<<Status_InAir,status(a0)
-		move.b	#$20,anim(a0)
+		move.b	#$81,object_control(a0)	; Lock controls and disable collision with objects
+		move.b	#1<<Status_InAir,status(a0)	; Change Tails's status to being in the Air
+		move.b	#$20,anim(a0)	; Use Flying animation
 		rts
 ; ---------------------------------------------------------------------------
 
@@ -24034,7 +24036,7 @@ loc_14A6E:
 		move.w	(a2,d0.w),d1
 		move.b	2(a2,d0.w),d4
 		move.w	d1,d0
-		btst	#Status_Push,status(a0)
+		btst	#Status_Push,status(a0)	; Is Tails pushing something?
 		beq.s	loc_14A90
 		btst	#5,d4
 		beq.w	loc_14B2A
@@ -24175,7 +24177,7 @@ loc_14BBC:
 
 ; ---------------------------------------------------------------------------
 
-loc_14BC6:
+Tails_CPU_Spindash:
 		bsr.w	sub_14B8A
 		tst.w	(Tails_CPU_idle_timer).w
 		bne.w	locret_14C44
@@ -24227,7 +24229,7 @@ locret_14C46:
 		rts
 ; ---------------------------------------------------------------------------
 
-loc_14C48:
+Tails_FlySonic_IntoStage:
 		move.b	#1,double_jump_flag(a0)
 		move.b	#(8*60)/2,double_jump_property(a0)
 		move.b	#1<<Status_InAir,status(a0)
