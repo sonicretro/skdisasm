@@ -6218,7 +6218,7 @@ SpawnLevelMainSprites:
 		bne.w	locret_4EC6
 		lea	(Player_1).w,a1
 		lea	(Player_2).w,a2
-		cmpi.w	#0,(Current_zone_and_act).w
+		cmpi.w	#0,(Current_zone_and_act).w	; are we in Angel Island Zone act 1?
 		bne.s	loc_4DFE
 		cmpi.w	#2,(Player_mode).w
 		beq.s	locret_4DFC
@@ -6232,7 +6232,7 @@ locret_4DFC:
 ; ---------------------------------------------------------------------------
 
 loc_4DFE:
-		cmpi.w	#$100,(Current_zone_and_act).w
+		cmpi.w	#$100,(Current_zone_and_act).w	; are we in Hydrocity Zone act 1?
 		bne.s	loc_4E36
 		move.b	#$1B,anim(a1)
 		bset	#Status_InAir,status(a1)
@@ -6248,7 +6248,7 @@ loc_4E20:
 		move.b	#1,jumping(a2)
 
 loc_4E36:
-		cmpi.w	#$200,(Current_zone_and_act).w
+		cmpi.w	#$200,(Current_zone_and_act).w	; are we in Marble Garden Zone act 1?
 		bne.s	loc_4E5A
 		move.b	#$1B,anim(a1)
 		bset	#Status_InAir,status(a1)
@@ -6258,7 +6258,7 @@ loc_4E36:
 		bset	#Status_InAir,status(a2)
 
 loc_4E5A:
-		cmpi.w	#$300,(Current_zone_and_act).w
+		cmpi.w	#$300,(Current_zone_and_act).w	; are we in Carnival Night Zone act 1?
 		bne.s	loc_4E94
 		cmpi.w	#1,(Player_mode).w
 		bne.s	loc_4E86
@@ -6275,7 +6275,7 @@ loc_4E86:
 		move.w	#$20,(Tails_CPU_routine).w
 
 loc_4E94:
-		cmpi.w	#$500,(Current_zone_and_act).w
+		cmpi.w	#$500,(Current_zone_and_act).w	; are we in IceCap Zone act 1?
 		bne.s	loc_4EB6
 		cmpi.w	#2,(Player_mode).w
 		blo.s	loc_4EAE
@@ -6287,7 +6287,7 @@ loc_4EAE:
 		move.l	#Obj_LevelIntroICZ1,(Reserved_object_4+(object_size*2)).w
 
 loc_4EB6:
-		cmpi.w	#$600,(Current_zone_and_act).w
+		cmpi.w	#$600,(Current_zone_and_act).w	; are we in Launch Base Zone act 1?
 		bne.s	locret_4EC6
 		move.l	#Obj_LevelIntro_PlayerLaunchFromGround,(Reserved_object_4+(object_size*2)).w
 
@@ -23727,13 +23727,15 @@ loc_146BA:
 
 
 Tails_CPU_Control:
+		; Did player 2 press anything?
 		move.b	(Ctrl_2_held).w,d0
 		andi.b	#button_up_mask|button_down_mask|button_left_mask|button_right_mask|button_B_mask|button_C_mask|button_A_mask,d0
-		beq.s	loc_146EE
-		move.w	#10*60,(Tails_CPU_idle_timer).w
+		beq.s	Tails_CPU_NoPlayer2	; branch if player 2 didn't press anything
+		
+		move.w	#10*60,(Tails_CPU_idle_timer).w		; give player 2 control for 10 seconds
 
-loc_146EE:
-		lea	(Player_1).w,a1
+Tails_CPU_NoPlayer2:
+		lea	(Player_1).w,a1	; Load Sonic into a1
 		move.w	(Tails_CPU_routine).w,d0
 		move.w	Tails_CPU_Control_Index(pc,d0.w),d0
 		jmp	Tails_CPU_Control_Index(pc,d0.w)
@@ -23741,31 +23743,31 @@ loc_146EE:
 
 ; ---------------------------------------------------------------------------
 Tails_CPU_Control_Index:
-		dc.w loc_14722-Tails_CPU_Control_Index
-		dc.w Tails_Catch_Up_Flying-Tails_CPU_Control_Index
-		dc.w Tails_FlySwim_Unknown-Tails_CPU_Control_Index
-		dc.w loc_149E8-Tails_CPU_Control_Index
-		dc.w loc_14BC6-Tails_CPU_Control_Index
-		dc.w locret_14C46-Tails_CPU_Control_Index
-		dc.w loc_14C48-Tails_CPU_Control_Index
-		dc.w loc_14C80-Tails_CPU_Control_Index
-		dc.w loc_14D10-Tails_CPU_Control_Index
-		dc.w loc_14D4C-Tails_CPU_Control_Index
-		dc.w loc_14D54-Tails_CPU_Control_Index
-		dc.w loc_14D8C-Tails_CPU_Control_Index
-		dc.w loc_14DD2-Tails_CPU_Control_Index
-		dc.w loc_14E78-Tails_CPU_Control_Index
-		dc.w loc_14EA2-Tails_CPU_Control_Index
-		dc.w loc_14EDA-Tails_CPU_Control_Index
-		dc.w loc_14EE2-Tails_CPU_Control_Index
-		dc.w loc_14F0C-Tails_CPU_Control_Index
+		dc.w Tails_CPU_Init-Tails_CPU_Control_Index	; $0
+		dc.w Tails_Catch_Up_Flying-Tails_CPU_Control_Index	; $2
+		dc.w Tails_FlySwim_Unknown-Tails_CPU_Control_Index	; $4
+		dc.w Tails_FollowSonic-Tails_CPU_Control_Index	; $6
+		dc.w Tails_CPU_Spindash-Tails_CPU_Control_Index	; $8
+		dc.w Tails_DoNothing-Tails_CPU_Control_Index	; $A
+		dc.w Tails_FlySonic_IntoStage-Tails_CPU_Control_Index	; $C
+		dc.w Tails_CPU_Fly_IntoStage-Tails_CPU_Control_Index	; $E
+		dc.w Tails_FlyAway-Tails_CPU_Control_Index	; $10
+		dc.w Tails_ClearInputs-Tails_CPU_Control_Index	; $12
+		dc.w Tails_CPU_StartFly_MGZBoss-Tails_CPU_Control_Index	; $14
+		dc.w Tails_CPU_FlyUp_MGZBoss-Tails_CPU_Control_Index	; $16
+		dc.w Tails_CarrySonic_MGZ-Tails_CPU_Control_Index	; $18
+		dc.w Tails_StartFly_MGZBoss-Tails_CPU_Control_Index	; $1A
+		dc.w Tails_FlyUp_MGZBoss-Tails_CPU_Control_Index	; $1C
+		dc.w Tails_SetFlyTime_MGZBoss-Tails_CPU_Control_Index	; $1E
+		dc.w Tails_FlyInit_IntoStage-Tails_CPU_Control_Index	; $20
+		dc.w Tails_Fly_IntoStage-Tails_CPU_Control_Index	; $22
 ; ---------------------------------------------------------------------------
 
-loc_14722:
+Tails_CPU_Init:
 		tst.b	(Tails_CPU_star_post_flag).w
 		bne.w	loc_147A8
-		cmpi.w	#0,(Current_zone_and_act).w
-		bne.s	loc_14744
+		cmpi.w	#0,(Current_zone_and_act).w	; Are we in Angel Island Zone act 1?
+		bne.s	loc_14744	; If we aren't, branch
 		bsr.w	sub_14B58
 		move.w	#$A,(Tails_CPU_routine).w
 		move.b	#$83,object_control(a0)
@@ -23773,12 +23775,12 @@ loc_14722:
 ; ---------------------------------------------------------------------------
 
 loc_14744:
-		cmpi.w	#$100,(Current_zone_and_act).w
-		beq.w	loc_147C6
-		cmpi.w	#$200,(Current_zone_and_act).w
-		beq.w	loc_147C6
-		cmpi.w	#$300,(Current_zone_and_act).w
-		bne.s	loc_14786
+		cmpi.w	#$100,(Current_zone_and_act).w	; Are we in Hydrocity Zone act 1?
+		beq.w	loc_147C6	; If we are, branch
+		cmpi.w	#$200,(Current_zone_and_act).w	; Are we in Marble Garden Zone act 1?
+		beq.w	loc_147C6	; If we are, branch
+		cmpi.w	#$300,(Current_zone_and_act).w	; Are we in Carnival Night Zone act 1?
+		bne.s	loc_14786	; If we aren't, branch
 		move.w	#0,(Tails_CPU_idle_timer).w
 		move.w	#0,(Tails_CPU_flight_timer).w
 		move.b	#2,status(a0)
@@ -23789,8 +23791,8 @@ loc_14744:
 ; ---------------------------------------------------------------------------
 
 loc_14786:
-		cmpi.w	#$500,(Current_zone_and_act).w
-		bne.s	loc_147A0
+		cmpi.w	#$500,(Current_zone_and_act).w	; Are we in IceCap Zone act 1?
+		bne.s	loc_147A0	; If we aren't, branch
 		bsr.w	sub_14B58
 		move.w	#$A,(Tails_CPU_routine).w
 		move.b	#$83,object_control(a0)
@@ -23798,8 +23800,8 @@ loc_14786:
 ; ---------------------------------------------------------------------------
 
 loc_147A0:
-		cmpi.w	#$600,(Current_zone_and_act).w
-		beq.s	loc_147C6
+		cmpi.w	#$600,(Current_zone_and_act).w	; Are we in Launch Base Zone act 1?
+		beq.s	loc_147C6	; If we are, branch
 
 loc_147A8:
 		move.b	#0,anim(a0)
@@ -23988,15 +23990,15 @@ locret_149E6:
 		rts
 ; ---------------------------------------------------------------------------
 
-loc_149E8:
-		cmpi.b	#6,(Player_1+routine).w
-		blo.s	loc_14A16
-		move.w	#4,(Tails_CPU_routine).w
-		move.b	#0,spin_dash_flag(a0)
+Tails_FollowSonic:
+		cmpi.b	#6,(Player_1+routine).w	; Is Sonic dead?
+		blo.s	loc_14A16	; if he's not, branch
+		move.w	#4,(Tails_CPU_routine).w	
+		move.b	#0,spin_dash_flag(a0)	; Reset Spindash flag
 		move.w	#0,spin_dash_counter(a0)
-		move.b	#$81,object_control(a0)
-		move.b	#1<<Status_InAir,status(a0)
-		move.b	#$20,anim(a0)
+		move.b	#$81,object_control(a0)	; Lock controls and disable collision with objects
+		move.b	#1<<Status_InAir,status(a0)	; Change Tails's status to being in the Air
+		move.b	#$20,anim(a0)	; Use Flying animation
 		rts
 ; ---------------------------------------------------------------------------
 
@@ -24034,7 +24036,7 @@ loc_14A6E:
 		move.w	(a2,d0.w),d1
 		move.b	2(a2,d0.w),d4
 		move.w	d1,d0
-		btst	#Status_Push,status(a0)
+		btst	#Status_Push,status(a0)	; Is Tails pushing something?
 		beq.s	loc_14A90
 		btst	#5,d4
 		beq.w	loc_14B2A
@@ -24175,7 +24177,7 @@ loc_14BBC:
 
 ; ---------------------------------------------------------------------------
 
-loc_14BC6:
+Tails_CPU_Spindash:
 		bsr.w	sub_14B8A
 		tst.w	(Tails_CPU_idle_timer).w
 		bne.w	locret_14C44
@@ -24223,11 +24225,11 @@ locret_14C44:
 		rts
 ; ---------------------------------------------------------------------------
 
-locret_14C46:
+Tails_DoNothing:
 		rts
 ; ---------------------------------------------------------------------------
 
-loc_14C48:
+Tails_FlySonic_IntoStage:
 		move.b	#1,double_jump_flag(a0)
 		move.b	#(8*60)/2,double_jump_property(a0)
 		move.b	#1<<Status_InAir,status(a0)
@@ -24239,7 +24241,7 @@ loc_14C48:
 		move.b	#1,(Flying_carrying_Sonic_flag).w
 		move.w	#$E,(Tails_CPU_routine).w
 
-loc_14C80:
+Tails_CPU_Fly_IntoStage:
 		move.w	#0,(Tails_CPU_idle_timer).w
 		move.w	#0,(Ctrl_2_logical).w
 		move.b	(Level_frame_counter+1).w,d0
@@ -24250,8 +24252,8 @@ loc_14C80:
 loc_14C9C:
 		lea	(Flying_carrying_Sonic_flag).w,a2
 		lea	(Player_1).w,a1
-		btst	#Status_InAir,status(a1)
-		bne.s	loc_14D08
+		btst	#Status_InAir,status(a1)	; Is Sonic still being carried by Tails?
+		bne.s	loc_14D08	; If he still is, continue carrying sonic
 		move.w	#6,(Tails_CPU_routine).w
 		move.b	#0,object_control(a0)
 		move.b	#0,anim(a0)
@@ -24268,8 +24270,8 @@ loc_14C9C:
 loc_14CEE:
 		move.b	top_solid_bit(a1),top_solid_bit(a0)
 		move.b	lrb_solid_bit(a1),lrb_solid_bit(a0)
-		cmpi.w	#1,(Player_mode).w
-		bne.s	loc_14D08
+		cmpi.w	#1,(Player_mode).w	; Are we Playing as Sonic Alone?
+		bne.s	loc_14D08	; If not, branch
 		move.w	#$10,(Tails_CPU_routine).w
 
 loc_14D08:
@@ -24277,7 +24279,7 @@ loc_14D08:
 		bra.w	Tails_Carry_Sonic
 ; ---------------------------------------------------------------------------
 
-loc_14D10:
+Tails_FlyAway:
 		move.w	#0,(Tails_CPU_idle_timer).w
 		move.b	#(8*60)/2,double_jump_property(a0)
 		move.w	#(0<<8)|0,(Ctrl_2_logical).w
@@ -24297,12 +24299,12 @@ locret_14D4A:
 		rts
 ; ---------------------------------------------------------------------------
 
-loc_14D4C:
-		move.w	#(0<<8)|0,(Ctrl_2_logical).w
+Tails_ClearInputs:
+		move.w	#(0<<8)|0,(Ctrl_2_logical).w	; Clear Tails's inputs
 		rts
 ; ---------------------------------------------------------------------------
 
-loc_14D54:
+Tails_CPU_StartFly_MGZBoss:
 		move.b	#1,double_jump_flag(a0)
 		move.b	#(8*60)/2,double_jump_property(a0)
 		move.b	#1<<Status_InAir,status(a0)
@@ -24314,7 +24316,7 @@ loc_14D54:
 		move.b	#1,(Flying_carrying_Sonic_flag).w
 		move.w	#$16,(Tails_CPU_routine).w
 
-loc_14D8C:
+Tails_CPU_FlyUp_MGZBoss:
 		move.w	#0,(Tails_CPU_idle_timer).w
 		move.b	#(8*60)/2,double_jump_property(a0)
 		move.w	#0,(Ctrl_2_logical).w
@@ -24337,7 +24339,7 @@ loc_14DC2:
 		bra.w	Tails_Carry_Sonic
 ; ---------------------------------------------------------------------------
 
-loc_14DD2:
+Tails_CarrySonic_MGZ:
 		move.b	#(8*60)/2,double_jump_property(a0)
 		tst.w	(Tails_CPU_idle_timer).w
 		beq.s	loc_14DEA
@@ -24392,7 +24394,7 @@ loc_14E68:
 		bra.w	Tails_Carry_Sonic
 ; ---------------------------------------------------------------------------
 
-loc_14E78:
+Tails_StartFly_MGZBoss:
 		move.b	#1,double_jump_flag(a0)
 		move.b	#(8*60)/2,double_jump_property(a0)
 		move.b	#1<<Status_InAir,status(a0)
@@ -24401,7 +24403,7 @@ loc_14E78:
 		move.w	#0,ground_vel(a0)
 		move.w	#$1C,(Tails_CPU_routine).w
 
-loc_14EA2:
+Tails_FlyUp_MGZBoss:
 		move.w	#0,(Tails_CPU_idle_timer).w
 		move.b	#(8*60)/2,double_jump_property(a0)
 		move.w	#0,(Ctrl_2_logical).w
@@ -24421,12 +24423,12 @@ locret_14ED8:
 		rts
 ; ---------------------------------------------------------------------------
 
-loc_14EDA:
+Tails_SetFlyTime_MGZBoss:
 		move.b	#(8*60)/2,double_jump_property(a0)
 		rts
 ; ---------------------------------------------------------------------------
 
-loc_14EE2:
+Tails_FlyInit_IntoStage:
 		move.b	#1,double_jump_flag(a0)
 		move.b	#(8*60)/2,double_jump_property(a0)
 		move.b	#2,status(a0)
@@ -24435,7 +24437,7 @@ loc_14EE2:
 		move.w	#0,ground_vel(a0)
 		move.w	#$22,(Tails_CPU_routine).w
 
-loc_14F0C:
+Tails_Fly_IntoStage:
 		move.w	#0,(Tails_CPU_idle_timer).w
 		move.w	#(0<<8)|0,(Ctrl_2_logical).w
 		move.b	(Level_frame_counter+1).w,d0
